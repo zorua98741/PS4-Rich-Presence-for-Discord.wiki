@@ -1,3 +1,4 @@
+<p class="has-line-data" data-line-start="0" data-line-end="13671">GameID;Name;Region;Release Date;Genre;Developer;Publisher;Players;Aspect;Scan;ESRB;PEGI;CERO;BBFC;DEJUS;ELSPA;ESRA;OFLC;USK;Box Text;Video Mode;Compat Mode;Cheat Engine;VMC0;VMC1;GSM;Hpos;Vpos;SkipVideo;Devices;DMA;CBT;Notes<br>
 SLES54604;!Qu? pasa Neng! El videojuego<br>
 SLPS25527;.hack//Fragment<br>
 SLUS21258;.hack//G.U. Vol.1 - Rebirth<br>
@@ -36,14 +37,14 @@ SLKA25174;.hack//Part 4 - Quarantine<br>
 SLUS29084;.hack//Part 4 - Quarantine [Demo]<br>
 SCPS55029;.hack//Vol.1<br>
 SLPS25121;.hack//Vol.1<br>
-SLPS73230;.hack//Vol.1 & Vol.2 [PlayStation 2 The Best] [Vol.1 Disc]<br>
-SLPS73231;.hack//Vol.1 & Vol.2 [PlayStation 2 The Best] [Vol.2 Disc]<br>
+SLPS73230;.hack//Vol.1 &amp; Vol.2 [PlayStation 2 The Best] [Vol.1 Disc]<br>
+SLPS73231;.hack//Vol.1 &amp; Vol.2 [PlayStation 2 The Best] [Vol.2 Disc]<br>
 SCPS55042;.hack//Vol.2<br>
 SLPS25143;.hack//Vol.2 - Mutation<br>
 SCAJ20004;.hack//Vol.3<br>
 SLPS25158;.hack//Vol.3 - Erosion Pollution<br>
-SLPS73232;.hack//Vol.3 & Vol.4 [PlayStation 2 The Best] [Vol.3 Disc]<br>
-SLPS73233;.hack//Vol.3 & Vol.4 [PlayStation 2 The Best] [Vol.4 Disc]<br>
+SLPS73232;.hack//Vol.3 &amp; Vol.4 [PlayStation 2 The Best] [Vol.3 Disc]<br>
+SLPS73233;.hack//Vol.3 &amp; Vol.4 [PlayStation 2 The Best] [Vol.4 Disc]<br>
 SCAJ20024;.hack//Vol.4<br>
 SLPS25202;.hack//Vol.4 - Zettai Houi<br>
 SLPM55148;007 - Nagusame no Houshuu<br>
@@ -51,8 +52,8 @@ SLPS25203;007 - NightFire<br>
 SLES51258;007 - NightFire [Platinum]<br>
 SLPM65763;007 Goldeneye - Rogue Agent<br>
 SLES52856;10 Most Wanted<br>
-SCES53150;10 Pin - Champions' Alley<br>
-SLES53150;10 Pin - Champions' Alley<br>
+SCES53150;10 Pin - Champions’ Alley<br>
+SLES53150;10 Pin - Champions’ Alley<br>
 SLPM60262;10th Anniversary Memorial Save Data [Disc 2] [PS2 Taiou]<br>
 SLPM60265;10th Anniversary PS1 and PS2 AllSoft Catalogue Special SaveData Collection<br>
 SLPM65843;120en no Haru - 120yen Stories<br>
@@ -67,8 +68,8 @@ SLUS20210;18 Wheeler - American Pro Trucker<br>
 SCES52276;187 - Ride or Die<br>
 SLES52276;187 - Ride or Die<br>
 SLUS21116;187 - Ride or Die<br>
-SCES51741;1945 I & II - The Arcade Games<br>
-SLES51741;1945 I & II - The Arcade Games<br>
+SCES51741;1945 I &amp; II - The Arcade Games<br>
+SLES51741;1945 I &amp; II - The Arcade Games<br>
 SLPM62320;2003nen Kaimaku - Ganbare Kyuukaiou - Iwayuru Pro Yakyuu desu ne<br>
 SLPM62320;2003nen Kaimaku - Ganbare Kyuukaiou - Iwayuru Pro Yakyuu desu ne<br>
 SCED52194;2004 Classics Hitlist<br>
@@ -120,7 +121,7 @@ SLPS25017;ATrain 2001<br>
 SCES51716;ATrain 6<br>
 SLES51716;ATrain 6<br>
 SLPS20006;ATrain 6<br>
-SLPS25829;A.C.E. Another Century's Episode 2 [Special Vocal Version]<br>
+SLPS25829;A.C.E. Another Century’s Episode 2 [Special Vocal Version]<br>
 SLPS25743;Aa Megami Sama<br>
 SLPS25894;Aa Megamisama [Best Collection]<br>
 SLPS25742;AammegamiSama [Limited Edition]<br>
@@ -148,7 +149,7 @@ SLUS20851;Ace Combat 5 - The Unsung War<br>
 SCKA20082;Ace Combat 5 - The Unsung War [BigHits Series]<br>
 SCAJ20136;Ace Combat 5 - The Unsung War [PlayStation 2 The Best]<br>
 SLPS73218;Ace Combat 5 - The Unsung War [PlayStation 2 The Best]<br>
-SCKA20042;Ace Combat 5: The Unsung War <br>
+SCKA20042;Ace Combat 5: The Unsung War<br>
 SCAJ20173;Ace Combat Zero - The Belkan War<br>
 SCKA20070;Ace Combat Zero - The Belkan War<br>
 SLPS25629;Ace Combat Zero - The Belkan War<br>
@@ -166,12 +167,12 @@ SLES50009;Action Replay MAX<br>
 SCES51313;Activision Anthology<br>
 SLES51313;Activision Anthology<br>
 SLUS20588;Activision Anthology<br>
-SCES52521;Adibou & Les Voleurs d'Energie<br>
-SLES52521;Adibou & Les Voleurs d'Energie<br>
+SCES52521;Adibou &amp; Les Voleurs d’Energie<br>
+SLES52521;Adibou &amp; Les Voleurs d’Energie<br>
 SLPS25906;ADK Tamashii<br>
 SLPS25279;Adventure Boy Club Magazine<br>
 SLPM65061;Adventure of Tokyo Disney Sea<br>
-SLUS20170;Adventures of Cookie & Cream, The<br>
+SLUS20170;Adventures of Cookie &amp; Cream, The<br>
 SLUS21592;Adventures of Darwin, The<br>
 SLUS20887;Adventures of Jimmy Neutron, The - Attack of the Twonkies<br>
 SCES53956;Aeon Flux<br>
@@ -194,8 +195,8 @@ SLES53449;AFL Premiership 2005<br>
 SCES54068;AFL Premiership 2006<br>
 SCES54639;AFL Premiership 2007<br>
 SLPM65579;After School Love Beat<br>
-SLPM65482;After...<br>
-SLPM65481;After... [Limited Edition]<br>
+SLPM65482;After…<br>
+SLPM65481;After… [Limited Edition]<br>
 SLUS20446;Agassi - Tennis Generation<br>
 SCES52125;Agassi Tennis Generation<br>
 SLES52125;Agassi Tennis Generation<br>
@@ -267,7 +268,7 @@ SLPM66653;Akudaikan 3<br>
 SLPM55145;Akudaikan 3 [Global the Best]<br>
 SLPM66175;Akumajo Dracula - Yami no Juin<br>
 SLPM66668;Akumajo Dracula - Yami no Juin [Konami the Best]<br>
-SLES54958;Alan Hansen's Sports Challenge<br>
+SLES54958;Alan Hansen’s Sports Challenge<br>
 SCES52063;Alarm for Cobra 11 Autobahn<br>
 SLES52063;Alarm for Cobra 11 Autobahn<br>
 SCES53360;Alarm for Cobra 11 Vol.2 - Hot Pursuit<br>
@@ -281,7 +282,7 @@ SCES51822;Alias<br>
 SLES51821;Alias<br>
 SLES51822;Alias<br>
 SLUS20673;Alias<br>
-SLPM62341;Alice's Adventures in Wonderland<br>
+SLPM62341;Alice’s Adventures in Wonderland<br>
 SLUS21090;Alien Homind<br>
 SCES53139;Alien Humanoid<br>
 SLES53139;Alien Humanoid<br>
@@ -337,11 +338,11 @@ SLPS25702;Amekoushi no Kan<br>
 SLPS25847;Amekoushi no Kan [The Best Price]<br>
 SLPS25106;America Oudan UltraQuiz<br>
 SLPS25229;America Oudan UltraQuiz [DigiCube Best Selection]<br>
-SCES52366;America's 10 Most Wanted<br>
-SCES52367;America's 10 Most Wanted<br>
-SLES52366;America's 10 Most Wanted<br>
-SLES52367;America's 10 Most Wanted<br>
-SLUS21188;America's Army - Rise of a Soldier<br>
+SCES52366;America’s 10 Most Wanted<br>
+SCES52367;America’s 10 Most Wanted<br>
+SLES52366;America’s 10 Most Wanted<br>
+SLES52367;America’s 10 Most Wanted<br>
+SLUS21188;America’s Army - Rise of a Soldier<br>
 SLPS20011;American Arcade<br>
 SCES53108;American Chopper<br>
 SLES53108;American Chopper<br>
@@ -366,9 +367,9 @@ SLPM66709;Angel Profile<br>
 SLPM55085;Angel Profile [Best Hit Selection]<br>
 SLPM65828;Angel Wish<br>
 SLPM65827;ANGEL WISH - KIMI NO EGAO NI CHU! [SPECIAL EDITION]<br>
-SLPM65513;Angel's Feather<br>
-SLPM65943;Angel's Feather<br>
-SLPM65512;Angel's Feather [Limited Edition]<br>
+SLPM65513;Angel’s Feather<br>
+SLPM65943;Angel’s Feather<br>
+SLPM65512;Angel’s Feather [Limited Edition]<br>
 SLPM65239;Angelic Concert<br>
 SLPM65238;Angelic Concert [Limited Edition]<br>
 SLPM65715;Angelique Etoile<br>
@@ -392,10 +393,10 @@ SLPM65029;Anime Eikaiwa - Tondemo Nezumi Daikatsuyaku<br>
 SLPM65028;Anime Eikaiwa - Tottoi<br>
 SLPM65143;Anime Super Remix, The - Ashita no Joe 2<br>
 SLPM65142;Anime Super Remix, The - Kyojin no Hoshi<br>
-SLPS25394;Another Century's Episode<br>
-SLPS73227;Another Century's Episode [PlayStation 2 The Best]<br>
-SLPS25623;Another Century's Episode 2<br>
-SLPS25784;Another Century's Episode 3 - The Final<br>
+SLPS25394;Another Century’s Episode<br>
+SLPS73227;Another Century’s Episode [PlayStation 2 The Best]<br>
+SLPS25623;Another Century’s Episode 2<br>
+SLPS25784;Another Century’s Episode 3 - The Final<br>
 SCES54152;Ant Bully<br>
 SCES54178;Ant Bully<br>
 SLES54152;Ant Bully, The<br>
@@ -423,8 +424,8 @@ SLPM66958;Aoishiro [Limited Edition]<br>
 SLPM55165;Aoishiro [SuperLite 2000 Adventure]<br>
 SCAJ20178;Ape Escape - Million Monkeys<br>
 SCPS19325;Ape Escape - Million Monkeys [PlayStation 2 The Best]<br>
-SCCS40016;Ape Escape - Pumped & Primed<br>
-SLUS21096;Ape Escape - Pumped & Primed<br>
+SCCS40016;Ape Escape - Pumped &amp; Primed<br>
+SLUS21096;Ape Escape - Pumped &amp; Primed<br>
 SCCS40001;Ape Escape 2<br>
 SCED51366;Ape Escape 2<br>
 SCES50885;Ape Escape 2<br>
@@ -572,7 +573,7 @@ SLPS25169;Armored Core 3 - Silent Line<br>
 SLPS73420;Armored Core 3 - Silent Line [PlayStation 2 The Best]<br>
 SLPS73417;Armored Core 3 [PlayStation 2 The Best]<br>
 SLPM65229;Arms Men - Air Attack 2<br>
-SLES50233;Army Men - Air Attack - Blade's Revenge<br>
+SLES50233;Army Men - Air Attack - Blade’s Revenge<br>
 SLUS20004;Army Men - Air Attack 2<br>
 SCES50191;Army Men - Green Rogue<br>
 SLES50191;Army Men - Green Rogue<br>
@@ -584,9 +585,9 @@ SCES50706;Army Men - Real Time Strategy<br>
 SLES50434;Army Men - Real Time Strategy<br>
 SLES50706;Army Men - Real Time Strategy<br>
 SLUS20206;Army Men - RTS<br>
-SLUS20132;Army Men - Sarge's Heroes 2<br>
-SCES52587;Army Men - Sarge's War<br>
-SLES52587;Army Men - Sarge's War<br>
+SLUS20132;Army Men - Sarge’s Heroes 2<br>
+SCES52587;Army Men - Sarge’s War<br>
+SLES52587;Army Men - Sarge’s War<br>
 SCES50192;Army Men - Sarges Heroes 2<br>
 SLES50192;Army Men - Sarges Heroes 2<br>
 SLUS21831;Army Men - Soldiers of Misfortune<br>
@@ -596,8 +597,8 @@ SLES54790;Art of Fighting Anthology<br>
 SLUS21487;Art of Fighting Anthology<br>
 SLPS25790;Art of Fighting Collection [NeoGeo Online Collection the Best]<br>
 SLUS21305;Arthur and the Invisibles<br>
-SCES54420;Arthus & The Minimoys<br>
-SLES54420;Arthus & The Minimoys<br>
+SCES54420;Arthus &amp; The Minimoys<br>
+SLES54420;Arthus &amp; The Minimoys<br>
 SLPM65441;Ashita no Joe - Masshiro ni Moetsukuru<br>
 SLPM65625;Ashita no Joe Masshiro ni Moetsukuru [Konami The Best]<br>
 SLPM66457;Asobi ni Iku Yo!<br>
@@ -605,16 +606,16 @@ SLPM66456;Asobi ni Iku Yo! [Limited Edition]<br>
 SLES53233;Assault Suits Valken<br>
 SLKA15023;Assault Suits Valken<br>
 SLPM62501;Assault Suits Valken Zero<br>
-SLUS20866;Asterix & Obelix XXL - Kick Buttix<br>
-SCES53060;Asterix & Obelix XXL 2 - Mission Las Vegum<br>
-SLES53060;Asterix & Obelix XXL 2 - Mission Las Vegum<br>
-SCES51838;Asterix & Obelix XXL2<br>
-SCES53725;Asterix & Obelix XXL2<br>
-SCES53849;Asterix & Obelix XXL2<br>
-SLES51838;Asterix & Obelix XXL2<br>
-SLES53725;Asterix & Obelix XXL2<br>
-SLES53849;Asterix & Obelix XXL2<br>
-SLUS29111;Asterix & Obilex XXL - Kick Buttix [Demo]<br>
+SLUS20866;Asterix &amp; Obelix XXL - Kick Buttix<br>
+SCES53060;Asterix &amp; Obelix XXL 2 - Mission Las Vegum<br>
+SLES53060;Asterix &amp; Obelix XXL 2 - Mission Las Vegum<br>
+SCES51838;Asterix &amp; Obelix XXL2<br>
+SCES53725;Asterix &amp; Obelix XXL2<br>
+SCES53849;Asterix &amp; Obelix XXL2<br>
+SLES51838;Asterix &amp; Obelix XXL2<br>
+SLES53725;Asterix &amp; Obelix XXL2<br>
+SLES53849;Asterix &amp; Obelix XXL2<br>
+SLUS29111;Asterix &amp; Obilex XXL - Kick Buttix [Demo]<br>
 SLES55035;Asterix at the Olympic Games<br>
 SCES51085;Aston Villa - Club Football<br>
 SLES51085;Aston Villa - Club Football<br>
@@ -645,12 +646,12 @@ SLUS21327;Atelier Iris 2 - The Azoth of Destiny<br>
 SLES54822;Atelier Iris 3 - Grand Phantasm<br>
 SLUS21564;Atelier Iris 3 - Grand Phantasm<br>
 SLPS25045;Atelier Lilie<br>
-SLPM66140;Atelier Marie + Elie - Atelier of Salburg 1&2<br>
+SLPM66140;Atelier Marie + Elie - Atelier of Salburg 1&amp;2<br>
 GUST00006;Atelier Marie + Elie [Limited Edition]<br>
 SLPM65594;Atelier no Iris - Eternal Mana<br>
 SLPM66081;Atelier no Iris - Eternal Mana [Gust Best Price]<br>
-SCES52411;Athens '04<br>
-SLES52411;Athens '04<br>
+SCES52411;Athens ‘04<br>
+SLES52411;Athens ‘04<br>
 SCAJ20089;Athens 2004<br>
 SCED52491;Athens 2004<br>
 SCUS97379;Athens 2004<br>
@@ -703,24 +704,24 @@ SLPM66862;Ayaka Shibito [Best Selection]<br>
 SLPM65086;Ayumi Hamasaki Dome Tour 2001 - A Visual Mix [Disc 1]<br>
 SLPM65087;Ayumi Hamasaki Dome Tour 2001 - A Visual Mix [Disc 2]<br>
 SLPS25465;Azumi<br>
-SLES54695;Azur & Asmar<br>
+SLES54695;Azur &amp; Asmar<br>
 SCES53960;BBoy<br>
 SLES53960;BBoy<br>
 SLUS21761;BBoy<br>
 SLES54380;Babe<br>
 SLUS20865;Backyard Baseball<br>
-SLUS21403;Backyard Baseball '07<br>
+SLUS21403;Backyard Baseball ‘07<br>
 SLUS21884;Backyard Baseball 2010<br>
 SLUS20704;Backyard Basketball<br>
-SLUS21485;Backyard Basketball '07<br>
+SLUS21485;Backyard Basketball ‘07<br>
 SLUS20876;Backyard Football 2006<br>
 SLUS21670;Backyard Football 2008<br>
 SLUS21751;Backyard Football 2009<br>
 SLUS21809;Backyard Football 2009<br>
-SCES51986;Backyard Wrestling - Don't Try This At Home<br>
-SLES51986;Backyard Wrestling - Don't Try This At Home<br>
-SLPS25341;Backyard Wrestling - Don't Try This at Home<br>
-SLUS20638;Backyard Wrestling - Don't Try This At Home<br>
+SCES51986;Backyard Wrestling - Don’t Try This At Home<br>
+SLES51986;Backyard Wrestling - Don’t Try This At Home<br>
+SLPS25341;Backyard Wrestling - Don’t Try This at Home<br>
+SLUS20638;Backyard Wrestling - Don’t Try This At Home<br>
 SCES52686;Backyard Wrestling - There Goes the Neighborhood<br>
 SLES52686;Backyard Wrestling - There Goes the Neighborhood<br>
 SLPS25493;Backyard Wrestling 2 - There Goes the Neighborhood<br>
@@ -756,18 +757,18 @@ SLPM65904;Baldr Force EXE<br>
 SLPM66356;Baldr Force EXE [Alchemist Best]<br>
 ALCH00002;Baldr Force EXE [Mega Box]<br>
 ALCH00006;Baldr Force EXE [Simalcrum Pack Alchemist Best]<br>
-SCES50672;Baldur's Gate - Dark Alliance<br>
-SLES50672;Baldur's Gate - Dark Alliance<br>
-SLPS25139;Baldur's Gate - Dark Alliance<br>
-SLPS25140;Baldur's Gate - Dark Alliance<br>
-SLUS20035;Baldur's Gate - Dark Alliance<br>
-SLPS25291;Baldur's Gate - Dark Alliance [PCCW The Best]<br>
-SCES52187;Baldur's Gate - Dark Alliance 2<br>
-SCES52188;Baldur's Gate - Dark Alliance 2<br>
-SLES52187;Baldur's Gate - Dark Alliance 2<br>
-SLES52188;Baldur's Gate - Dark Alliance 2<br>
-SLUS20675;Baldur's Gate - Dark Alliance 2<br>
-SLPM65845;Baldur's Gate - Dark Alliance II<br>
+SCES50672;Baldur’s Gate - Dark Alliance<br>
+SLES50672;Baldur’s Gate - Dark Alliance<br>
+SLPS25139;Baldur’s Gate - Dark Alliance<br>
+SLPS25140;Baldur’s Gate - Dark Alliance<br>
+SLUS20035;Baldur’s Gate - Dark Alliance<br>
+SLPS25291;Baldur’s Gate - Dark Alliance [PCCW The Best]<br>
+SCES52187;Baldur’s Gate - Dark Alliance 2<br>
+SCES52188;Baldur’s Gate - Dark Alliance 2<br>
+SLES52187;Baldur’s Gate - Dark Alliance 2<br>
+SLES52188;Baldur’s Gate - Dark Alliance 2<br>
+SLUS20675;Baldur’s Gate - Dark Alliance 2<br>
+SLPM65845;Baldur’s Gate - Dark Alliance II<br>
 SCES51978;Baphomets Fluch - Der Schlafende Drache<br>
 SLES51978;Baphomets Fluch - Der Schlafende Drache<br>
 SCES50972;Barbarian<br>
@@ -785,9 +786,9 @@ SCES54608;Barbie in The 12 Dancing Princesses<br>
 SLES54566;Barbie in The 12 Dancing Princesses<br>
 SLES54608;Barbie in The 12 Dancing Princesses<br>
 SLUS21579;Barbie in The 12 Dancing Princesses<br>
-SCES53154;Bard's Tale<br>
-SLES53154;Bard's Tale<br>
-SLUS20803;Bard's Tale, The<br>
+SCES53154;Bard’s Tale<br>
+SLES53154;Bard’s Tale<br>
+SLUS20803;Bard’s Tale, The<br>
 SCES54376;Barnyard<br>
 SCKA20096;Barnyard<br>
 SLES54376;Barnyard<br>
@@ -976,9 +977,9 @@ SLUS29180;Black [Demo]<br>
 SLPM66731;Black [EA Best Hits]<br>
 SLPM66961;Black [EASY! 1980]<br>
 SLES53886;Black [Review]<br>
-SLUS20506;Black & Bruised<br>
-SLUS29045;Black & Bruised [Demo]<br>
-SLUS28027;Black & Bruised [Trade Demo]<br>
+SLUS20506;Black &amp; Bruised<br>
+SLUS29045;Black &amp; Bruised [Demo]<br>
+SLUS28027;Black &amp; Bruised [Trade Demo]<br>
 SCES51620;Black and Bruised<br>
 SLES51620;Black and Bruised<br>
 SLES54213;Black Buccaneer<br>
@@ -1019,8 +1020,8 @@ SLES51474;Blood Rayne<br>
 SCES52755;Blood Will Tell<br>
 SLES52755;Blood Will Tell<br>
 SLUS20782;Blood Will Tell<br>
-SLKA25225;Blood Will Tell: Tezuka Osamu's Dororo<br>
-SLPM60248;Blood Will Tell: Tezuka Osamu's Dororo<br>
+SLKA25225;Blood Will Tell: Tezuka Osamu’s Dororo<br>
+SLPM60248;Blood Will Tell: Tezuka Osamu’s Dororo<br>
 SLPS25677;Blood+ One Night Kiss<br>
 SCPS15112;Blood+ Souyoku Battle Rinbukyoku<br>
 SLPM65665;BloodRayne<br>
@@ -1119,7 +1120,7 @@ SLES50241;Bouncer<br>
 SLUS20069;Bouncer<br>
 SCES50241;Bouncer, The<br>
 SLPS25023;Bouncer, The<br>
-SLUS20606;Bounty Hunter - Seek & Destroy<br>
+SLUS20606;Bounty Hunter - Seek &amp; Destroy<br>
 SCES51861;Bowling Xciting<br>
 SLES51861;Bowling Xciting<br>
 SCES51717;Boxing Champions<br>
@@ -1168,17 +1169,17 @@ SLES51496;Breath of Fire - Dragon Quarter<br>
 SLUS20499;Breath of Fire - Dragon Quarter<br>
 SLPM74410;Breath of Fire 5 [PlayStation 2 The Best]<br>
 SLPM65196;Breath of Fire V - Dragon Quarter<br>
-SLUS21195;Breeders' Cup - World Thoroughbred Championships<br>
+SLUS21195;Breeders’ Cup - World Thoroughbred Championships<br>
 SCES52717;Brian Lara Cricket 2005<br>
 SLES52717;Brian Lara Cricket 2005<br>
-SCES50946;Britney's Dance Beat<br>
-SCES50947;Britney's Dance Beat<br>
-SCES50948;Britney's Dance Beat<br>
-SLES50946;Britney's Dance Beat<br>
-SLES50947;Britney's Dance Beat<br>
-SLES50948;Britney's Dance Beat<br>
-SLPM65174;Britney's Dance Beat<br>
-SLUS20402;Britney's Dance Beat<br>
+SCES50946;Britney’s Dance Beat<br>
+SCES50947;Britney’s Dance Beat<br>
+SCES50948;Britney’s Dance Beat<br>
+SLES50946;Britney’s Dance Beat<br>
+SLES50947;Britney’s Dance Beat<br>
+SLES50948;Britney’s Dance Beat<br>
+SLPM65174;Britney’s Dance Beat<br>
+SLUS20402;Britney’s Dance Beat<br>
 SLPS25356;Broken Sword - Nenereru Ryuu no Densetsu<br>
 SCES51557;Broken Sword - The Sleeping Dragon<br>
 SLES51557;Broken Sword - The Sleeping Dragon<br>
@@ -1360,25 +1361,25 @@ SCES52648;BVB 09 - Club Football 2005 - Borussia Dortmund<br>
 SLES52648;BVB 09 - Club Football 2005 - Borussia Dortmund<br>
 SLPM65879;C1 Grand Prix Racing Battle<br>
 SLPM65897;C1 Grand Prix Racing Battle<br>
-SLUS21056;Cabal, The ~~CANCELLED~~<br>
-SLUS21379;Cabela's African Safari<br>
-SLUS21384;Cabela's Alaskan Adventures<br>
-SCES51590;Cabela's Big Game Hunter<br>
-SLES51590;Cabela's Big Game Hunter<br>
-SLUS20534;Cabela's Big Game Hunter<br>
-SLUS21011;Cabela's Big Game Hunter - 2005 Adventures<br>
-SLUS21625;Cabela's Big Game Hunter III<br>
-SLES55331;Cabela's Dangerous Adventures<br>
-SCES52106;Cabela's Dangerous Hunts<br>
-SLES52106;Cabela's Dangerous Hunts<br>
-SLUS20736;Cabela's Dangerous Hunts<br>
-SLUS21350;Cabela's Dangerous Hunts 2<br>
-SLUS20665;Cabela's Deer Hunt - 2004 Season<br>
-SLUS21021;Cabela's Deer Hunt - 2005 Season<br>
-SLUS21789;Cabela's Legendary Adventures<br>
-SLUS21715;Cabela's Moster Bass<br>
-SLUS21192;Cabela's Outdoor Adventures 2006<br>
-SLUS21624;Cabela's Trophy Bucks<br>
+SLUS21056;Cabal, The <s>CANCELLED</s><br>
+SLUS21379;Cabela’s African Safari<br>
+SLUS21384;Cabela’s Alaskan Adventures<br>
+SCES51590;Cabela’s Big Game Hunter<br>
+SLES51590;Cabela’s Big Game Hunter<br>
+SLUS20534;Cabela’s Big Game Hunter<br>
+SLUS21011;Cabela’s Big Game Hunter - 2005 Adventures<br>
+SLUS21625;Cabela’s Big Game Hunter III<br>
+SLES55331;Cabela’s Dangerous Adventures<br>
+SCES52106;Cabela’s Dangerous Hunts<br>
+SLES52106;Cabela’s Dangerous Hunts<br>
+SLUS20736;Cabela’s Dangerous Hunts<br>
+SLUS21350;Cabela’s Dangerous Hunts 2<br>
+SLUS20665;Cabela’s Deer Hunt - 2004 Season<br>
+SLUS21021;Cabela’s Deer Hunt - 2005 Season<br>
+SLUS21789;Cabela’s Legendary Adventures<br>
+SLUS21715;Cabela’s Moster Bass<br>
+SLUS21192;Cabela’s Outdoor Adventures 2006<br>
+SLUS21624;Cabela’s Trophy Bucks<br>
 SLPM65911;Cafe Lindbergh - Summer Season<br>
 SLPM65910;Cafe Lindbergh - Summer Season [Sweet Box]<br>
 SLPM65295;Cafe Little Wish - Mahou no Recipe<br>
@@ -1401,9 +1402,9 @@ SLES53416;Call of Duty 2 - Big Red One<br>
 SLES53417;Call of Duty 2 - Big Red One<br>
 SLPM66328;Call of Duty 2 - Big Red One<br>
 SLUS21228;Call of Duty 2 - Big Red One<br>
-SCES53722;Call of Duty 2 - Big Red One [Collector's Edition]<br>
-SLES53722;Call of Duty 2 - Big Red One [Collector's Edition]<br>
-SLUS21318;Call of Duty 2 - Big Red One [Collector's Edition]<br>
+SCES53722;Call of Duty 2 - Big Red One [Collector’s Edition]<br>
+SLES53722;Call of Duty 2 - Big Red One [Collector’s Edition]<br>
+SLUS21318;Call of Duty 2 - Big Red One [Collector’s Edition]<br>
 SCES54166;Call of Duty 3<br>
 SCES54167;Call of Duty 3<br>
 SCES54168;Call of Duty 3<br>
@@ -1412,7 +1413,7 @@ SLES54167;Call of Duty 3<br>
 SLES54168;Call of Duty 3<br>
 SLUS21426;Call of Duty 3<br>
 SLPS20418;CamStation<br>
-SLPS20406;CamStation [with EyeToy & USB Headset]<br>
+SLPS20406;CamStation [with EyeToy &amp; USB Headset]<br>
 SLPM65448;Cambrian QTS - Kaseki Ninattemo<br>
 SLPS25219;Canary<br>
 SCES53561;Canis Canem Edit<br>
@@ -1471,7 +1472,7 @@ SCES54426;Casper and The Ghostly Trio<br>
 SLES54383;Casper and The Ghostly Trio<br>
 SLES54426;Casper and The Ghostly Trio<br>
 SLUS20205;Casper Spirit Dimensions<br>
-SLES55074;Casper's Scare School<br>
+SLES55074;Casper’s Scare School<br>
 SLPM65899;Castle Fantasia<br>
 SLPM66605;Castle Fantasia - Arihato Senki<br>
 SLPM66989;Castle Fantasia - Arihato Senki [Best Version]<br>
@@ -1539,9 +1540,9 @@ SLUS21722;Chaos Wars<br>
 SCES53386;Charlie and the Chocolate Factory<br>
 SLES53386;Charlie and the Chocolate Factory<br>
 SLUS21246;Charlie and the Chocolate Factory<br>
-SCES51750;Charlie's Angels<br>
-SLES51750;Charlie's Angels<br>
-SLES54657;Charlotte's Web<br>
+SCES51750;Charlie’s Angels<br>
+SLES51750;Charlie’s Angels<br>
+SLES54657;Charlotte’s Web<br>
 SCPS11011;CheckiTV<br>
 SCPS11015;CheckiTV<br>
 SLPM65219;Cheerful Party<br>
@@ -1549,7 +1550,7 @@ SLPM65220;Cheerful Party<br>
 SLES54957;Cheggers Party Quiz<br>
 SCES52663;Chelsea FC - Club Football 2005<br>
 SLES52663;Chelsea FC - Club Football 2005<br>
-SLPS20132;Chenuen no San Goku Shi [Chen Wen's Romance of the Three Kingdoms]<br>
+SLPS20132;Chenuen no San Goku Shi [Chen Wen’s Romance of the Three Kingdoms]<br>
 SLPS25444;Cherry Blossom<br>
 SLPM62539;Chess Champion [SuperLite 2000 Series]<br>
 SCES51504;Chessmaster<br>
@@ -1558,8 +1559,8 @@ SLUS20637;Chessmaster [Online]<br>
 SCES51436;Chessmaster 9000<br>
 SLES51436;Chessmaster 9000<br>
 SLPS25580;Chicken Little<br>
-SCES54452;Chicken Little - 'As' en Accion<br>
-SLES54452;Chicken Little - 'As' en Accion<br>
+SCES54452;Chicken Little - ‘As’ en Accion<br>
+SLES54452;Chicken Little - ‘As’ en Accion<br>
 SCES54449;Chicken Little - Ace in Action<br>
 SCES54453;Chicken Little - Ace in Action<br>
 SLES54449;Chicken Little - Ace in Action<br>
@@ -1606,7 +1607,7 @@ SLUS21756;Chronicles of Narnia, The - Prince Caspian<br>
 SLPS25626;Chronicles of Narnia, The - The Lion, The Witch and The Wardrobe<br>
 SLUS21082;Chronicles of Narnia, The - The Lion, The Witch and The Wardrobe<br>
 SLPS25416;Chu Kana Janshi Tenho PaiNyan<br>
-SLPS25415;ChuKana Janshi [Collector's Edition]<br>
+SLPS25415;ChuKana Janshi [Collector’s Edition]<br>
 SLPS20230;Chulip<br>
 SLUS20742;Chulip<br>
 SLPS20471;Chulip [Super Best Collection]<br>
@@ -1639,10 +1640,10 @@ SLUS20633;Clock Tower 3<br>
 SLPM55281;Clock Zero - Shuuen no Ichibyou<br>
 CZP201101;Clock Zero - Shuuen no Ichibyou [Limited Edition]<br>
 SLPS25257;Close To<br>
-SLPM66137;Clover Heart's Looking for Happiness [The Best]<br>
+SLPM66137;Clover Heart’s Looking for Happiness [The Best]<br>
 SLPM55255;Clover no Kuni no Alice<br>
-SLPS25391;Clover's Heart - Looking for Happiness<br>
-SLPS25390;Clover's Heart - Looking for Happiness [Limited Edition]<br>
+SLPS25391;Clover’s Heart - Looking for Happiness<br>
+SLPS25390;Clover’s Heart - Looking for Happiness [Limited Edition]<br>
 SCES51089;Club Football - Arsenal<br>
 SLES51089;Club Football - Arsenal<br>
 SCES51086;Club Football - Chelsea<br>
@@ -1690,8 +1691,8 @@ SLES52963;Cold Winter<br>
 SLES53093;Cold Winter<br>
 SLUS20845;Cold Winter<br>
 SLED53327;Cold Winter [Demo]<br>
-SCES51824;Colin McRae Rally '04<br>
-SLES51824;Colin McRae Rally '04<br>
+SCES51824;Colin McRae Rally ‘04<br>
+SLES51824;Colin McRae Rally ‘04<br>
 SCES52636;Colin McRae Rally 2005<br>
 SLES52636;Colin McRae Rally 2005<br>
 SCES51117;Colin McRae Rally 3<br>
@@ -1776,7 +1777,7 @@ SLES51785;Cool Shot<br>
 SLPS20256;Cool Shot - Yukawa Keiko<br>
 SLES55470;Coraline<br>
 SLUS21854;Coraline<br>
-SLPM65567;Corda D'Oro, La<br>
+SLPM65567;Corda D’Oro, La<br>
 SCES52219;Corvette<br>
 SLES52219;Corvette<br>
 SLUS20858;Corvette 50th Anniversary<br>
@@ -1795,11 +1796,11 @@ SLPS25869;CR Shinseiki Evangelion - Shito, Futatabi<br>
 SLES54865;Crabby Adventure<br>
 SLES55204;Crash - Mind Over Mutant<br>
 SLUS21728;Crash - Mind over Mutant<br>
-SCES52339;Crash 'n Burn<br>
-SLES52339;Crash 'n Burn<br>
-SLUS21013;Crash 'N' Burn<br>
-TLES52339;Crash 'n' Burn<br>
-SLUS29130;Crash 'N' Burn [Public Beta Vol.1.0]<br>
+SCES52339;Crash ‘n Burn<br>
+SLES52339;Crash ‘n Burn<br>
+SLUS21013;Crash ‘N’ Burn<br>
+TLES52339;Crash ‘n’ Burn<br>
+SLUS29130;Crash ‘N’ Burn [Public Beta Vol.1.0]<br>
 SLPM65580;Crash Bandicoot - Bakuso! Nitro Kart<br>
 SLPM66067;Crash Bandicoot - Bakusou! Nitro Kart<br>
 SLUS20649;Crash Bandicoot - Nitro Kart<br>
@@ -1824,10 +1825,10 @@ SLUS21191;Crash Tag Team Racing<br>
 SLPM66090;Crash Tag Team Wrestling<br>
 SCES52568;Crash Twinsanity<br>
 SLES52568;Crash Twinsanity<br>
-SLUS29101;Crash Twinsanity & Spyro - A Hero's Tail [Demo]<br>
+SLUS29101;Crash Twinsanity &amp; Spyro - A Hero’s Tail [Demo]<br>
 SCES50843;Crashed<br>
 SLES50843;Crashed<br>
-SLPM62188;Crazy Bump's - Kattobi Car Battle!<br>
+SLPM62188;Crazy Bump’s - Kattobi Car Battle!<br>
 SLPS20067;Crazy Bumps<br>
 SCES54468;Crazy Chicken X<br>
 SLES54468;Crazy Chicken X<br>
@@ -1939,7 +1940,7 @@ SCES54031;Da Vinci Code<br>
 SCES54118;Da Vinci Code<br>
 SLES54031;Da Vinci Code, The<br>
 SLES54118;Da Vinci Code, The<br>
-SLPM65420;Dabitsuku 3 - Let's Become a Derby Owner<br>
+SLPM65420;Dabitsuku 3 - Let’s Become a Derby Owner<br>
 SLES53652;Daemon Summoner<br>
 SLUS21352;Dai Senryaku VII Exceed<br>
 SLPM62458;Daisan Teikoku Koubouki - Aufstieg und Fall des dritten Reiches<br>
@@ -2001,7 +2002,7 @@ SLES55197;Dancing Stage SuperNOVA 2<br>
 SLUS21676;Dancing with the Stars<br>
 SCES51333;Dark Angel<br>
 SLES51333;Dark Angel<br>
-SLUS20379;Dark Angel - James Cameron's<br>
+SLUS20379;Dark Angel - James Cameron’s<br>
 SLUS20131;Dark Angel - Vampire Apocalypse<br>
 PAPX90506;Dark Chronicle<br>
 SCES51190;Dark Chronicle<br>
@@ -2188,10 +2189,10 @@ SLPM55259;Desert Kingdom<br>
 SLPS25392;Desire<br>
 SLPM66138;Desire [Best Version]<br>
 SLES55625;Despicable Me<br>
-PSXC00201;DESR7000/DESR5000 Sen'you - PSX Update Disc Ver. 1.10<br>
-PSXC00202;DESR7000/DESR5000 Sen'you - PSX Update Disc Ver. 1.20<br>
-PSXC00203;DESR7000/DESR5000/DESR7100/DESR5100 Sen'you - PSX Update Disc Ver. 1.31<br>
-PSXC00204;DESR7000/DESR5000/DESR7100/DESR5100 Sen'you - PSX Update Disc Ver. 2.11<br>
+PSXC00201;DESR7000/DESR5000 Sen’you - PSX Update Disc Ver. 1.10<br>
+PSXC00202;DESR7000/DESR5000 Sen’you - PSX Update Disc Ver. 1.20<br>
+PSXC00203;DESR7000/DESR5000/DESR7100/DESR5100 Sen’you - PSX Update Disc Ver. 1.31<br>
+PSXC00204;DESR7000/DESR5000/DESR7100/DESR5100 Sen’you - PSX Update Disc Ver. 2.11<br>
 SLPM66284;Dessert Love - Sweet Plus<br>
 SLPM66661;Dessert Love - Sweet Plus [Best Collection]<br>
 SCES54384;Destroy All Humans 2 - Make War not Love<br>
@@ -2209,7 +2210,7 @@ SLPM55141;Destroy All Humans! [THQ Collection]<br>
 SLUS21439;Destroy All Humans! 2<br>
 SLUS29196;Destroy All Humans! 2 [Demo]<br>
 SLES50781;Destruction Derby Arena [Beta<br>
-SCES50781;Destruction Derby Arena [Beta, Promo, & Full Retail]<br>
+SCES50781;Destruction Derby Arena [Beta, Promo, &amp; Full Retail]<br>
 SCED52098;Destruction Derby Arenas<br>
 SLUS20855;Destruction Derby Arenas<br>
 SLPS25426;Detective Conan - Inheritance of Britain<br>
@@ -2256,11 +2257,11 @@ SLPM65233;Devil May Cry 2 [Lucia Disc]<br>
 SLKA25265;Devil May Cry 3<br>
 SLPM65880;Devil May Cry 3<br>
 SLUS20964;Devil May Cry 3<br>
-SCES53038;Devil May Cry 3 - Dante's Awakening<br>
-SLES53038;Devil May Cry 3 - Dante's Awakening<br>
-SCES54186;Devil May Cry 3 - Dante's Awakening [Special Edition]<br>
-SLES54186;Devil May Cry 3 - Dante's Awakening [Special Edition]<br>
-SLUS21361;Devil May Cry 3 - Dante's Awakening [Special Edition]<br>
+SCES53038;Devil May Cry 3 - Dante’s Awakening<br>
+SLES53038;Devil May Cry 3 - Dante’s Awakening<br>
+SCES54186;Devil May Cry 3 - Dante’s Awakening [Special Edition]<br>
+SLES54186;Devil May Cry 3 - Dante’s Awakening [Special Edition]<br>
+SLUS21361;Devil May Cry 3 - Dante’s Awakening [Special Edition]<br>
 SLPM74268;Devil May Cry 3 - Special Edition [PlayStation 2 the Best Reprint]<br>
 SLPM66160;Devil May Cry 3 [Special Edition]<br>
 SLPM74242;Devil May Cry 3 [Special Edition] [PlayStation 2 the Best]<br>
@@ -2335,130 +2336,130 @@ SLES55392;Disney Sing It<br>
 SLUS21920;Disney Sing It - Pop Hits<br>
 SLES55396;Disney Sing It! High School Musical 3 - Senior Year<br>
 SLES55394;Disney TH!NK Fast<br>
-SCES53624;DisneyPixar's Cars<br>
-SCES54004;DisneyPixar's Cars<br>
-SCES54006;DisneyPixar's Cars<br>
-SCES54007;DisneyPixar's Cars<br>
-SCES54010;DisneyPixar's Cars<br>
-SCES54011;DisneyPixar's Cars<br>
-SCES54012;DisneyPixar's Cars<br>
-SCES54015;DisneyPixar's Cars<br>
-SLES53624;DisneyPixar's Cars<br>
-SLES54004;DisneyPixar's Cars<br>
-SLES54006;DisneyPixar's Cars<br>
-SLES54007;DisneyPixar's Cars<br>
-SLES54010;DisneyPixar's Cars<br>
-SLES54011;DisneyPixar's Cars<br>
-SLES54012;DisneyPixar's Cars<br>
-SLES54015;DisneyPixar's Cars<br>
-SLUS21151;DisneyPixar's Cars<br>
-SLUS21637;DisneyPixar's Cars - MaterNational<br>
-SCES51755;DisneyPixar's Finding Nemo<br>
-SCES51871;DisneyPixar's Finding Nemo<br>
-SLES51755;DisneyPixar's Finding Nemo<br>
-SLES51871;DisneyPixar's Finding Nemo<br>
-SLPS25310;DisneyPixar's Finding Nemo<br>
-SCES50595;DisneyPixar's Monsters Inc.<br>
-SLES50595;DisneyPixar's Monsters Inc.<br>
-SLPM66807;DisneyPixar's Remy no Oishii Restaurant [Ratatouille]<br>
-SCES52812;DisneyPixar's The Incredibles<br>
-SCES52815;DisneyPixar's The Incredibles<br>
-SLES52812;DisneyPixar's The Incredibles<br>
-SLES52815;DisneyPixar's The Incredibles<br>
-SCES53658;DisneyPixar's The Incredibles - Rise of the Underminer<br>
-SLES53658;DisneyPixar's The Incredibles - Rise of the Underminer<br>
-SLUS21864;DisneyPixar's Up<br>
-SLPM66462;DisneyPixer's Cars<br>
-SLUS21844;Disney's Bolt<br>
-SCES53738;Disney's Chicken Little<br>
-SCES53739;Disney's Chicken Little<br>
-SCES53740;Disney's Chicken Little<br>
-SCES53741;Disney's Chicken Little<br>
-SCES53743;Disney's Chicken Little<br>
-SCES53744;Disney's Chicken Little<br>
-SLES53738;Disney's Chicken Little<br>
-SLES53739;Disney's Chicken Little<br>
-SLES53740;Disney's Chicken Little<br>
-SLES53741;Disney's Chicken Little<br>
-SLES53743;Disney's Chicken Little<br>
-SLES53744;Disney's Chicken Little<br>
-SLUS21088;Disney's Chicken Little<br>
-SLUS21420;Disney's Chicken Little - Ace in Action<br>
-SLUS21054;Disney's Classics - Treasure Planet<br>
-SCES50042;Disney's Dinosaur<br>
-SCES50043;Disney's Dinosaur<br>
-SLES50042;Disney's Dinosaur<br>
-SLES50043;Disney's Dinosaur<br>
-SCES51720;Disney's Extreme Skate Adventure<br>
-SLES51720;Disney's Extreme Skate Adventure<br>
-SLUS20607;Disney's Extreme Skate Adventure<br>
-SLUS20628;Disney's Finding Nemo<br>
-SLUS20532;Disney's Golf<br>
-SCES50045;Disney's Jungle Book - Groove Party<br>
-SLES50045;Disney's Jungle Book - Groove Party<br>
-SLUS20075;Disney's Jungle Book - Rhythm & Groove<br>
-SLUS21437;Disney's Kim Possible - What's the Switch<br>
-SLPM66830;Disney's Lewis to Mirai Dorobou [Meet the Robinsons]<br>
-SLUS21453;Disney's Meet the Robinsons<br>
-SCES52292;Disney's Mighty Mulan<br>
-SLES52292;Disney's Mighty Mulan<br>
-SCES50600;Disney's Monster Inc. - Scare Island<br>
-SLES50600;Disney's Monster Inc. - Scare Island<br>
-SCUS97123;Disney's Monsters Inc.<br>
-SLUS21052;Disney's Monsters Inc.<br>
-SCES50522;Disney's Peter Pan - Adventures in Neverland<br>
-SLES50522;Disney's Peter Pan - Adventures in Neverland<br>
-SCES51594;Disney's Piglet's Big Game<br>
-SLES51594;Disney's Piglet's Big Game<br>
-SLUS20478;Disney's PK - Out of the Shadows<br>
-SLUS21826;Disney's Sing It!<br>
-SLUS21861;Disney's Sing It! High School Musical 3 - Senior Year<br>
-SCES52293;Disney's Son of the Lion King<br>
-SLES52293;Disney's Son of the Lion King<br>
-SCES50966;Disney's Stitch - Experiment 626<br>
-SCUS97145;Disney's Stitch - Experiment 626<br>
-SLES50966;Disney's Stitch - Experiment 626<br>
-SLUS21053;Disney's Stitch 926<br>
-SCES50350;Disney's Tarzan - Freeride<br>
-SLES50350;Disney's Tarzan - Freeride<br>
-SLPS20160;Disney's Tarzan - Freeride<br>
-SLUS20076;Disney's Tarzan Untamed<br>
-SCES53706;Disney's The Chronicles of Narnia - The Lion<br>
-SCES53707;Disney's The Chronicles of Narnia - The Lion<br>
-SCES53708;Disney's The Chronicles of Narnia - The Lion<br>
-SCES53709;Disney's The Chronicles of Narnia - The Lion<br>
-SCES53710;Disney's The Chronicles of Narnia - The Lion<br>
-SCES53712;Disney's The Chronicles of Narnia - The Lion<br>
-SCES53713;Disney's The Chronicles of Narnia - The Lion<br>
-SCES53715;Disney's The Chronicles of Narnia - The Lion<br>
-SLES53706;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SLES53707;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SLES53708;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SLES53709;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SLES53710;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SLES53712;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SLES53713;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SLES53715;Disney's The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
-SCES52214;Disney's The Haunted Mansion<br>
-SCES52216;Disney's The Haunted Mansion<br>
-SLES52214;Disney's The Haunted Mansion<br>
-SLES52216;Disney's The Haunted Mansion<br>
-SLUS20681;Disney's The Haunted Mansion<br>
-SLUS21814;Disney's Think Fast<br>
-SCES51176;Disney's Treasure Planet<br>
-SCUS97146;Disney's Treasure Planet<br>
-SLES51176;Disney's Treasure Planet<br>
-SCES52889;Disney's Winnie the Pooh Rumbly Tumbly Adventure<br>
-SLES52889;Disney's Winnie the Pooh Rumbly Tumbly Adventure<br>
+SCES53624;DisneyPixar’s Cars<br>
+SCES54004;DisneyPixar’s Cars<br>
+SCES54006;DisneyPixar’s Cars<br>
+SCES54007;DisneyPixar’s Cars<br>
+SCES54010;DisneyPixar’s Cars<br>
+SCES54011;DisneyPixar’s Cars<br>
+SCES54012;DisneyPixar’s Cars<br>
+SCES54015;DisneyPixar’s Cars<br>
+SLES53624;DisneyPixar’s Cars<br>
+SLES54004;DisneyPixar’s Cars<br>
+SLES54006;DisneyPixar’s Cars<br>
+SLES54007;DisneyPixar’s Cars<br>
+SLES54010;DisneyPixar’s Cars<br>
+SLES54011;DisneyPixar’s Cars<br>
+SLES54012;DisneyPixar’s Cars<br>
+SLES54015;DisneyPixar’s Cars<br>
+SLUS21151;DisneyPixar’s Cars<br>
+SLUS21637;DisneyPixar’s Cars - MaterNational<br>
+SCES51755;DisneyPixar’s Finding Nemo<br>
+SCES51871;DisneyPixar’s Finding Nemo<br>
+SLES51755;DisneyPixar’s Finding Nemo<br>
+SLES51871;DisneyPixar’s Finding Nemo<br>
+SLPS25310;DisneyPixar’s Finding Nemo<br>
+SCES50595;DisneyPixar’s Monsters Inc.<br>
+SLES50595;DisneyPixar’s Monsters Inc.<br>
+SLPM66807;DisneyPixar’s Remy no Oishii Restaurant [Ratatouille]<br>
+SCES52812;DisneyPixar’s The Incredibles<br>
+SCES52815;DisneyPixar’s The Incredibles<br>
+SLES52812;DisneyPixar’s The Incredibles<br>
+SLES52815;DisneyPixar’s The Incredibles<br>
+SCES53658;DisneyPixar’s The Incredibles - Rise of the Underminer<br>
+SLES53658;DisneyPixar’s The Incredibles - Rise of the Underminer<br>
+SLUS21864;DisneyPixar’s Up<br>
+SLPM66462;DisneyPixer’s Cars<br>
+SLUS21844;Disney’s Bolt<br>
+SCES53738;Disney’s Chicken Little<br>
+SCES53739;Disney’s Chicken Little<br>
+SCES53740;Disney’s Chicken Little<br>
+SCES53741;Disney’s Chicken Little<br>
+SCES53743;Disney’s Chicken Little<br>
+SCES53744;Disney’s Chicken Little<br>
+SLES53738;Disney’s Chicken Little<br>
+SLES53739;Disney’s Chicken Little<br>
+SLES53740;Disney’s Chicken Little<br>
+SLES53741;Disney’s Chicken Little<br>
+SLES53743;Disney’s Chicken Little<br>
+SLES53744;Disney’s Chicken Little<br>
+SLUS21088;Disney’s Chicken Little<br>
+SLUS21420;Disney’s Chicken Little - Ace in Action<br>
+SLUS21054;Disney’s Classics - Treasure Planet<br>
+SCES50042;Disney’s Dinosaur<br>
+SCES50043;Disney’s Dinosaur<br>
+SLES50042;Disney’s Dinosaur<br>
+SLES50043;Disney’s Dinosaur<br>
+SCES51720;Disney’s Extreme Skate Adventure<br>
+SLES51720;Disney’s Extreme Skate Adventure<br>
+SLUS20607;Disney’s Extreme Skate Adventure<br>
+SLUS20628;Disney’s Finding Nemo<br>
+SLUS20532;Disney’s Golf<br>
+SCES50045;Disney’s Jungle Book - Groove Party<br>
+SLES50045;Disney’s Jungle Book - Groove Party<br>
+SLUS20075;Disney’s Jungle Book - Rhythm &amp; Groove<br>
+SLUS21437;Disney’s Kim Possible - What’s the Switch<br>
+SLPM66830;Disney’s Lewis to Mirai Dorobou [Meet the Robinsons]<br>
+SLUS21453;Disney’s Meet the Robinsons<br>
+SCES52292;Disney’s Mighty Mulan<br>
+SLES52292;Disney’s Mighty Mulan<br>
+SCES50600;Disney’s Monster Inc. - Scare Island<br>
+SLES50600;Disney’s Monster Inc. - Scare Island<br>
+SCUS97123;Disney’s Monsters Inc.<br>
+SLUS21052;Disney’s Monsters Inc.<br>
+SCES50522;Disney’s Peter Pan - Adventures in Neverland<br>
+SLES50522;Disney’s Peter Pan - Adventures in Neverland<br>
+SCES51594;Disney’s Piglet’s Big Game<br>
+SLES51594;Disney’s Piglet’s Big Game<br>
+SLUS20478;Disney’s PK - Out of the Shadows<br>
+SLUS21826;Disney’s Sing It!<br>
+SLUS21861;Disney’s Sing It! High School Musical 3 - Senior Year<br>
+SCES52293;Disney’s Son of the Lion King<br>
+SLES52293;Disney’s Son of the Lion King<br>
+SCES50966;Disney’s Stitch - Experiment 626<br>
+SCUS97145;Disney’s Stitch - Experiment 626<br>
+SLES50966;Disney’s Stitch - Experiment 626<br>
+SLUS21053;Disney’s Stitch 926<br>
+SCES50350;Disney’s Tarzan - Freeride<br>
+SLES50350;Disney’s Tarzan - Freeride<br>
+SLPS20160;Disney’s Tarzan - Freeride<br>
+SLUS20076;Disney’s Tarzan Untamed<br>
+SCES53706;Disney’s The Chronicles of Narnia - The Lion<br>
+SCES53707;Disney’s The Chronicles of Narnia - The Lion<br>
+SCES53708;Disney’s The Chronicles of Narnia - The Lion<br>
+SCES53709;Disney’s The Chronicles of Narnia - The Lion<br>
+SCES53710;Disney’s The Chronicles of Narnia - The Lion<br>
+SCES53712;Disney’s The Chronicles of Narnia - The Lion<br>
+SCES53713;Disney’s The Chronicles of Narnia - The Lion<br>
+SCES53715;Disney’s The Chronicles of Narnia - The Lion<br>
+SLES53706;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SLES53707;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SLES53708;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SLES53709;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SLES53710;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SLES53712;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SLES53713;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SLES53715;Disney’s The Chronicles of Narnia - The Lion, The Witch, and The Wardrobe<br>
+SCES52214;Disney’s The Haunted Mansion<br>
+SCES52216;Disney’s The Haunted Mansion<br>
+SLES52214;Disney’s The Haunted Mansion<br>
+SLES52216;Disney’s The Haunted Mansion<br>
+SLUS20681;Disney’s The Haunted Mansion<br>
+SLUS21814;Disney’s Think Fast<br>
+SCES51176;Disney’s Treasure Planet<br>
+SCUS97146;Disney’s Treasure Planet<br>
+SLES51176;Disney’s Treasure Planet<br>
+SCES52889;Disney’s Winnie the Pooh Rumbly Tumbly Adventure<br>
+SLES52889;Disney’s Winnie the Pooh Rumbly Tumbly Adventure<br>
 SLES54733;Disney/Pixar Ratatouille<br>
-SCED52723;DJ - Decks & FX<br>
-SCES52405;DJ - Decks & FX [House Edition]<br>
+SCED52723;DJ - Decks &amp; FX<br>
+SCES52405;DJ - Decks &amp; FX [House Edition]<br>
 SCPS15082;DJ Box<br>
 SCPS15075;DJ Box [Premium Kit]<br>
-SCES52762;DJ Decks & FX<br>
-SLES52762;DJ Decks & FX<br>
-SCES52763;DJ Decks & FX Vol.1<br>
-SLES52763;DJ Decks & FX Vol.1<br>
+SCES52762;DJ Decks &amp; FX<br>
+SLES52762;DJ Decks &amp; FX<br>
+SCES52763;DJ Decks &amp; FX Vol.1<br>
+SLES52763;DJ Decks &amp; FX Vol.1<br>
 SCES50202;DNA - Dark Native Apostle<br>
 SLES50202;DNA - Dark Native Apostle<br>
 SLPM62056;DNA - Dark Native Apostle<br>
@@ -2470,11 +2471,11 @@ SLUS21551;Dog Island, The<br>
 SLPM66662;Dog Island, The - Hitsotsuno no Hana no Monogatari<br>
 SLPM62203;Dog of Bay<br>
 SLPS20057;Dog of Bay<br>
-SCED52049;Dog's Life<br>
-SCES51248;Dog's Life<br>
-SLES51248;Dog's Life<br>
-SLPM65995;Dog's Life<br>
-SLUS21018;Dog's Life<br>
+SCED52049;Dog’s Life<br>
+SCES51248;Dog’s Life<br>
+SLES51248;Dog’s Life<br>
+SLPM65995;Dog’s Life<br>
+SLUS21018;Dog’s Life<br>
 SLPM62260;DogStation<br>
 SLPM62261;DogStation<br>
 SLES54947;Dogz<br>
@@ -2492,7 +2493,7 @@ SCPS15047;Dokodemo Issyo - Watashi na Ehon<br>
 SCES50048;Donald Duck - Quack Attack<br>
 SLES50048;Donald Duck - Quack Attack<br>
 SLPS20070;Donald Duck - Rescue Daisakusen!!<br>
-SLUS20077;Donald Duck Goin' Quackers<br>
+SLUS20077;Donald Duck Goin’ Quackers<br>
 SCES50773;Donald Duck Phantomias Platyrhynchos Kineticus<br>
 SLES50773;Donald Duck Phantomias Platyrhynchos Kineticus<br>
 SLES54838;Donkey Xote<br>
@@ -2528,9 +2529,9 @@ SCES50710;Dr. Muto<br>
 SLES50710;Dr. Muto<br>
 SLUS20458;Dr. Muto<br>
 SLUS29040;Dr. Muto [Demo]<br>
-SCES52034;Dr. Seuss' Cat in the Hat<br>
-SLES52034;Dr. Seuss' Cat in the Hat<br>
-SLUS20797;Dr. Seuss' The Cat in the Hat<br>
+SCES52034;Dr. Seuss’ Cat in the Hat<br>
+SLES52034;Dr. Seuss’ Cat in the Hat<br>
+SLUS20797;Dr. Seuss’ The Cat in the Hat<br>
 SCAJ20132;DragOn Dragon 2 - Fuuin no Kurenai [Love Red, Ambivalence Black]<br>
 SCAJ20020;Dragon Dragoon<br>
 SLPM65266;Dragon Dragoon<br>
@@ -2548,9 +2549,9 @@ SLES53874;Dragon Blaze<br>
 SCAJ20175;Dragon Quest - Shonen Yangus to Fushigi no Dungeon<br>
 SLPM66781;Dragon Quest - Shonen Yangus to Fushigi no Dungeon [Ultimate Hits]<br>
 SLPM66363;Dragon Quest - Shounen Yangus no Fushigi na Daibouken<br>
-SCAJ20113;Dragon Quest & Final Fantasy in Itadaki Street<br>
-SLPM65797;Dragon Quest & Final Fantasy in Itadaki Street<br>
-SLPM55023;Dragon Quest & Final Fantasy in Itadaki Street Special [Ultimate Hits]<br>
+SCAJ20113;Dragon Quest &amp; Final Fantasy in Itadaki Street<br>
+SLPM65797;Dragon Quest &amp; Final Fantasy in Itadaki Street<br>
+SLPM55023;Dragon Quest &amp; Final Fantasy in Itadaki Street Special [Ultimate Hits]<br>
 SLPM62199;Dragon Quest Characters - Toruneko no Daibouken 3<br>
 SCAJ20075;Dragon Quest V - Bride of the Sky<br>
 SLPM65555;Dragon Quest V - Bride of the Sky<br>
@@ -2572,8 +2573,8 @@ SLES50632;Dragon Rage<br>
 SLUS20195;Dragon Rage<br>
 SLPS25735;Dragon Shadow Spell<br>
 SLES54460;Dragon Sisters<br>
-SCES51696;Dragon's Lair 3D - Special Edition<br>
-SLES51696;Dragon's Lair 3D - Special Edition<br>
+SCES51696;Dragon’s Lair 3D - Special Edition<br>
+SLES51696;Dragon’s Lair 3D - Special Edition<br>
 SCES51233;DragonBall Z - Budokai<br>
 SLES51233;DragonBall Z - Budokai<br>
 SLPS25174;DragonBall Z - Budokai<br>
@@ -2586,8 +2587,8 @@ SLPM68513;DragonBall Z - Budokai 2 V<br>
 SCES52730;DragonBall Z - Budokai 3<br>
 SLES52730;DragonBall Z - Budokai 3<br>
 SLUS20998;DragonBall Z - Budokai 3<br>
-SCES53346;DragonBall Z - Budokai 3 [Collector's Edition]<br>
-SLES53346;DragonBall Z - Budokai 3 [Collector's Edition]<br>
+SCES53346;DragonBall Z - Budokai 3 [Collector’s Edition]<br>
+SLES53346;DragonBall Z - Budokai 3 [Collector’s Edition]<br>
 SLUS21123;DragonBall Z - Budokai 3 [Limited Edition]<br>
 SCES53200;DragonBall Z - Budokai Tenkaichi<br>
 SLES53200;DragonBall Z - Budokai Tenkaichi<br>
@@ -2607,10 +2608,10 @@ SLPS73235;DragonBall Z 3 [PlayStation 2 The Best]<br>
 SCES54164;DragonBall Z Budokai - Tenkaichi 2<br>
 SLES54164;DragonBall Z Budokai - Tenkaichi 2<br>
 SLPS25815;DragonBall Z Sparking! Meteor<br>
-SCES50006;Drakan - The Ancients' Gates<br>
-SCUS97128;Drakan - The Ancients' Gates<br>
-SLES50006;Drakan - The Ancients' Gates<br>
-SCUS97169;Drakan - The Ancients' Gates [Demo]<br>
+SCES50006;Drakan - The Ancients’ Gates<br>
+SCUS97128;Drakan - The Ancients’ Gates<br>
+SLES50006;Drakan - The Ancients’ Gates<br>
+SCUS97169;Drakan - The Ancients’ Gates [Demo]<br>
 SCES52322;Drakengard<br>
 SLES52322;Drakengard<br>
 SLUS20732;Drakengard<br>
@@ -2628,12 +2629,12 @@ SLPS20140;Dream Audition Super Hit [Disc 1]<br>
 SLPS20141;Dream Audition Super Hit [Disc 2]<br>
 SLPM65384;Dream Mix TV World Fighters<br>
 SLPM65980;Dream Mix TV World Fighters [Hudson the Best]<br>
-SLUS21870;Dreamwork's Monster's vs Aliens<br>
+SLUS21870;Dreamwork’s Monster’s vs Aliens<br>
 SLES54770;DreamWorks Shrek the Third<br>
-SCES53225;Dreamworks' Madagascar<br>
-SCES53226;Dreamworks' Madagascar<br>
-SLES53225;Dreamworks' Madagascar<br>
-SLES53226;Dreamworks' Madagascar<br>
+SCES53225;Dreamworks’ Madagascar<br>
+SCES53226;Dreamworks’ Madagascar<br>
+SLES53225;Dreamworks’ Madagascar<br>
+SLES53226;Dreamworks’ Madagascar<br>
 SLPM65071;Drift Champ<br>
 SLPM55139;Drift Nights - Juiced 2 [THQ Collection]<br>
 SLUS21109;Drive to Survive<br>
@@ -2692,7 +2693,7 @@ SCES52747;Dukes of Hazzard<br>
 SLUS20959;Dukes of Hazzard, The - Return of the General Lee<br>
 SLES52747;Dukes of Hazzard, The - The Return of General Lee<br>
 SCES50654;Dune<br>
-SLES50654;Dune, Frank Herbert's<br>
+SLES50654;Dune, Frank Herbert’s<br>
 SLAJ25047;Duo Luo Luo<br>
 PBPX95206;DVD Player Version 2.01<br>
 PBPX95207;DVD Player Version 2.10<br>
@@ -2928,9 +2929,9 @@ SLUS20728;ESPN - NHL Hockey<br>
 SLUS20089;ESPN - Winter X Games - Snowboarding<br>
 SLUS20321;ESPN - Winter X Games - Snowboarding 2002<br>
 SLUS20237;ESPN - X Games Skateboarding<br>
-SCES50036;ESPN International Track & Field<br>
-SLES50036;ESPN International Track & Field<br>
-SLUS20041;ESPN International Track & Field<br>
+SCES50036;ESPN International Track &amp; Field<br>
+SLES50036;ESPN International Track &amp; Field<br>
+SLUS20041;ESPN International Track &amp; Field<br>
 SCES50356;ESPN International Winter Sports<br>
 SLES50356;ESPN International Winter Sports<br>
 SLUS29016;ESPN International Winter Sports [Demo]<br>
@@ -3034,12 +3035,12 @@ SLUS28020;Everquest Online Adventures [Beta Vol.1.0]<br>
 SLUS28021;Everquest Online Adventures [Beta Vol.2.0]<br>
 SLUS28026;Everquest Online Adventures [Beta Vol.3.0]<br>
 SLUS29050;Everquest Online Adventures [Demo]<br>
-SCES52582;Everybody's Golf<br>
-SLES52582;Everybody's Golf<br>
-TCES52582;Everybody's Golf<br>
-SCES54535;Everybody's Tennis<br>
-SLES54535;Everybody's Tennis<br>
-SCAJ20198;Everybody's Tennis [PlayStation 2 the Best]<br>
+SCES52582;Everybody’s Golf<br>
+SLES52582;Everybody’s Golf<br>
+TCES52582;Everybody’s Golf<br>
+SCES54535;Everybody’s Tennis<br>
+SLES54535;Everybody’s Tennis<br>
+SCAJ20198;Everybody’s Tennis [PlayStation 2 the Best]<br>
 SCES51806;Evil Dead - A Fistful of Boomstick<br>
 SLES51806;Evil Dead - A Fistful of Boomstick<br>
 SLUS20403;Evil Dead - A Fistful of Boomstick<br>
@@ -3049,8 +3050,8 @@ SCES53457;Evil Dead - Regeneration<br>
 SLES53457;Evil Dead - Regeneration<br>
 SLKA25306;Evil Dead - Regeneration<br>
 SLUS21048;Evil Dead - Regeneration<br>
-SCES50201;Evil Twin - Cyprien's Chronicles<br>
-SLES50201;Evil Twin - Cyprien's Chronicles<br>
+SCES50201;Evil Twin - Cyprien’s Chronicles<br>
+SLES50201;Evil Twin - Cyprien’s Chronicles<br>
 SCES53976;Evolution GT<br>
 SCES54254;Evolution GT<br>
 SLES53976;Evolution GT<br>
@@ -3084,9 +3085,9 @@ SLPS25083;Exciting Pro Wrestling 3 [Limited Edition]<br>
 SLPS20223;Exciting Pro Wrestling 3 [PlayStation 2 the Best]<br>
 SLPS25210;Exciting Pro Wrestling 4<br>
 SLPS25327;Exciting Pro Wrestling 5<br>
-SLPM65779;Exciting Pro Wrestling 5 [Yuke's the Best]<br>
-SLPM66187;Exciting Pro Wrestling 6 - SmackDown vs RAW [Yuke's the Best]<br>
-SLUS10010 ;Explosion Royale <br>
+SLPM65779;Exciting Pro Wrestling 5 [Yuke’s the Best]<br>
+SLPM66187;Exciting Pro Wrestling 6 - SmackDown vs RAW [Yuke’s the Best]<br>
+SLUS10010 ;Explosion Royale<br>
 PAPX90211;Extermination<br>
 SCES50240;Extermination<br>
 SCPS15011;Extermination<br>
@@ -3157,11 +3158,11 @@ SCUS97378;EyeToy and EyeToy Play [Demo]<br>
 SCES54538;EyeToy Play - Astro Zoo<br>
 SCES55038;EyeToy Play - Hero<br>
 SCES55083;EyeToy Play - PomPom Party<br>
-SLPM62516;EyeToy Sports - Let's Play Sports!<br>
+SLPM62516;EyeToy Sports - Let’s Play Sports!<br>
 SLPM65297;F Fanatic<br>
 SLPM65296;F Fanatic [Limited Edition]<br>
 SCES53950;F1 '06<br>
-SLES53950;F1 '06<br>
+SLES53950;F1 ‘06<br>
 SLUS20103;F1 2000 Championship Edition<br>
 SCES50423;F1 2001<br>
 SCES50431;F1 2001<br>
@@ -3192,7 +3193,7 @@ SLES53539;Fahrenheit<br>
 SLES53540;Fahrenheit<br>
 SLPM66193;Fahrenheit<br>
 SCES52857;Fairly Odd Parents<br>
-SLUS20661;Fairly Odd Parents, The - Breakin' Da Rules<br>
+SLUS20661;Fairly Odd Parents, The - Breakin’ Da Rules<br>
 SLES52857;Fairly Odd Parents, The - Shadow Showdown<br>
 SLUS20880;Fairly Odd Parents, The - Shadow Showdown<br>
 SLES54795;Falling Stars<br>
@@ -3501,8 +3502,8 @@ SCUS97272;Final Fantasy XI - Online [Beta Version] [Disc 2]<br>
 SLPM62135;Final Fantasy XI - Online [Beta]<br>
 SCUS97380;Final Fantasy XI - Online [Demo]<br>
 SLUS21404;Final Fantasy XI - Treasures of Aht Urhgan<br>
-SLPM66893;Final Fantasy XI - Vana'diel Collection<br>
-SLPM55229;Final Fantasy XI - Vana'diel Collection 2<br>
+SLPM66893;Final Fantasy XI - Vana’diel Collection<br>
+SLPM55229;Final Fantasy XI - Vana’diel Collection 2<br>
 SLPM66894;Final Fantasy XI - Wings of the Goddess<br>
 SLUS21694;Final Fantasy XI - Wings of the Goddess<br>
 SCUS97266;Final Fantasy XI [Disc 1]<br>
@@ -3526,7 +3527,7 @@ SLES54358;Final Fantasy XII<br>
 SLPM66320;Final Fantasy XII<br>
 SLUS20963;Final Fantasy XII<br>
 SCAJ20188;Final Fantasy XII - International - Zodiac Job System<br>
-SLUS21475;Final Fantasy XII [Collector's Edition]<br>
+SLUS21475;Final Fantasy XII [Collector’s Edition]<br>
 SLUS29171;Final Fantasy XII [Demo]<br>
 SLPM55022;Final Fantasy XII [Ultimate Hits]<br>
 SLPM66750;Final Fantasy XII International - Zodiac Job System [with Bonus DVD]<br>
@@ -3539,8 +3540,8 @@ SLUS29096;Final Night 2004 [Demo]<br>
 SLPM66254;Finalist<br>
 SLPM66253;Finalist [Limited First Edition]<br>
 SLPM66911;Finalist [Princess Soft Collection]<br>
-SLPM65655;Finding Nemo [Yuke's The Best]<br>
-SLUS21072;Finny the Fish & The Seven Waters<br>
+SLPM65655;Finding Nemo [Yuke’s The Best]<br>
+SLUS21072;Finny the Fish &amp; The Seven Waters<br>
 SLUS20198;Fire Blade<br>
 SLUS29030;Fire Blade [Demo]<br>
 SCES53237;Fire Heroes<br>
@@ -3563,17 +3564,17 @@ SLPM65470;Firefighter F.D. 18<br>
 SLPM66017;Firefighter F.D. 18 [Konami Dendou Collection]<br>
 SLPM65744;Firefighter F.D. 18 [Konami The Best]<br>
 SLUS20724;Firefighter FD 18<br>
-SLPM65313;First Kiss Story 1&2<br>
-SLPM65256;First Kiss Story 1&2 [Limited Edition]<br>
+SLPM65313;First Kiss Story 1&amp;2<br>
+SLPM65256;First Kiss Story 1&amp;2 [Limited Edition]<br>
 SCPS55030;First Step Victorious Boxers [PlayStation 2 The Best]<br>
 SCPS15069;Fish - Legend of Seven Waters and Gods<br>
 SLPS20291;Fish Eyes 3<br>
 SLPS20377;Fish Eyes 3 [Best Collection]<br>
 SLPS20477;Fish Eyes 3 [Super Best Collection]<br>
-SLUS20428;Fisherman's Bass Club<br>
-SCES51418;Fisherman's Challenge<br>
-SLES51418;Fisherman's Challenge<br>
-SLUS20553;Fisherman's Challenge<br>
+SLUS20428;Fisherman’s Bass Club<br>
+SCES51418;Fisherman’s Challenge<br>
+SLES51418;Fisherman’s Challenge<br>
+SLUS20553;Fisherman’s Challenge<br>
 SCES52983;Fitness Fun<br>
 SLES52983;Fitness Fun<br>
 SLPS20505;FIVB Volleyball World Cup - Venus Evolution [Spike the Best]<br>
@@ -3621,7 +3622,7 @@ SCES51460;Football Manager 2004<br>
 SLES51460;Football Manager 2004<br>
 SCES50549;Football Manager Campionato 2002<br>
 SLES50549;Football Manager Campionato 2002<br>
-SLPS25506;For Symphony - With All One's Heart<br>
+SLPS25506;For Symphony - With All One’s Heart<br>
 SCED52260;Forbidden Siren<br>
 SCES51920;Forbidden Siren<br>
 SCES52327;Forbidden Siren<br>
@@ -3736,7 +3737,7 @@ SLUS20257;Frogger - The Great Quest<br>
 SLPM65570;Frogger [Konami Palace Collection]<br>
 SCES51409;Frogger Beyond<br>
 SLES51409;Frogger Beyond<br>
-SLUS20734;Frogger's Adventures - The Rescue<br>
+SLUS20734;Frogger’s Adventures - The Rescue<br>
 SLKA25299;From TV Animation - One Piece - Grand Battle! Combat Rush<br>
 SLPS25584;From TV Animation - One Piece - Pirates Carnival [with Multitap for new models]<br>
 SLKA25208;From TV Animation - One Piece - Round the Land!<br>
@@ -3783,9 +3784,9 @@ SLKA25368;Full Spectrum Warrior - Ten Hammers<br>
 SLPM66427;Full Spectrum Warrior - Ten Hammers<br>
 SLUS21250;Full Spectrum Warrior - Ten Hammers<br>
 SLUS20785;Funkmaster Flex - Digital Hitz Factory<br>
-SCES50106;Fur Fighters - Viggo's Revenge<br>
-SLES50106;Fur Fighters - Viggo's Revenge<br>
-SLUS20088;Fur Fighters - Viggo's Revenge<br>
+SCES50106;Fur Fighters - Viggo’s Revenge<br>
+SLES50106;Fur Fighters - Viggo’s Revenge<br>
+SLUS20088;Fur Fighters - Viggo’s Revenge<br>
 SCES52824;Furry Tales<br>
 SLES52824;Furry Tales<br>
 SLPM66111;Fushigi no Umi no Nadia - Dennou Battle - Miss Nautilus Contest<br>
@@ -3876,8 +3877,8 @@ SLPM65716;Gaika no Gouhou - Air Land Force [Koei The Best]<br>
 SLPS25471;Gakkou o Tsukurou - Happy Days!!<br>
 SLPS25598;Gakkou o Tsukurou - Happy Days!! [Best Collection]<br>
 SLPM66293;Gakuen Alice - KiraKira Memory Kiss<br>
-SLPM66519;Gakuen Heaven - Boy's Love Scramble! [Best Version]<br>
-SLPS25381;Gakuen Heaven - Boy's Love Scramble! Type B<br>
+SLPM66519;Gakuen Heaven - Boy’s Love Scramble! [Best Version]<br>
+SLPS25381;Gakuen Heaven - Boy’s Love Scramble! Type B<br>
 SLPM62597;Gakuen Heaven - Okawari!<br>
 SLPM62238;Gakuen Toshi Vara Noir<br>
 SLPM62237;Gakuen Toshi Vara Noir [Limited Edition]<br>
@@ -4084,8 +4085,8 @@ SLPS25809;Gintama GinSan to Issho! Boku no Kabuki Machi Nikki<br>
 SLPS25212;Giren no Yabou - Zeon Dokuritsu Sensouden<br>
 SCES53190;Girl Zone<br>
 SLES53190;Girl Zone<br>
-SLPM65856;Girls Bravo - Romance 15's<br>
-SLPM65855;Girls Bravo - Romance 15's [Deluxe Pack]<br>
+SLPM65856;Girls Bravo - Romance 15’s<br>
+SLPM65855;Girls Bravo - Romance 15’s [Deluxe Pack]<br>
 SCES50633;Gitaroo Man<br>
 SCES50653;Gitaroo Man<br>
 SLES50633;Gitaroo Man<br>
@@ -4172,7 +4173,7 @@ SLES53970;Godfather, The<br>
 SLES53971;Godfather, The<br>
 SLPM66710;Godfather, The<br>
 SLUS21385;Godfather, The<br>
-SLUS21406;Godfather, The - Collector's Edition<br>
+SLUS21406;Godfather, The - Collector’s Edition<br>
 SLPM66966;Godfather, The [EASY! 1980]<br>
 SLES53968;Godfather, The [Le Parrain]<br>
 SCES52766;Godzilla - Save The Earth<br>
@@ -4217,12 +4218,12 @@ SLPM62035;Got to Do! Hot Spring Table Tennis<br>
 SLPM62297;Got To Do! Hot Spring Table Tennis<br>
 SCES54181;Gottlieb Pinball Classics<br>
 SLES54181;Gottlieb Pinball Classics<br>
-SCES50038;Gradius III & IV<br>
-SLES50038;Gradius III & IV<br>
-SLPM62007;Gradius III & IV<br>
-SLUS20040;Gradius III & IV<br>
-SLPM62530;Gradius III & IV [Konami Dendou Collection]<br>
-SLPM62063;Gradius III & IV [Konami The Best]<br>
+SCES50038;Gradius III &amp; IV<br>
+SLES50038;Gradius III &amp; IV<br>
+SLPM62007;Gradius III &amp; IV<br>
+SLUS20040;Gradius III &amp; IV<br>
+SLPM62530;Gradius III &amp; IV [Konami Dendou Collection]<br>
+SLPM62063;Gradius III &amp; IV [Konami The Best]<br>
 SCES52095;Gradius V<br>
 SLES52095;Gradius V<br>
 SLKA15032;Gradius V<br>
@@ -4357,7 +4358,7 @@ SLPM65281;Green Green - Sound of the Ring Dynamic<br>
 SLPM65280;Green Green - Sound of the Ring Dynamic [Limited Edition]<br>
 SLPM65283;Green Green - Sound of the Ring Romantic<br>
 SLPM65282;Green Green - Sound of the Ring Romantic [Limited Edition]<br>
-SLUS21539;Greg Hastings Tournament Paintball Max'd<br>
+SLUS21539;Greg Hastings Tournament Paintball Max’d<br>
 SCES51933;Gregory Horror Show<br>
 SLES51933;Gregory Horror Show<br>
 SLKA25033;Gregory Horror Show<br>
@@ -4366,7 +4367,7 @@ SLPM65324;Gregory Horror Show - Soul Collector<br>
 SCUS97466;Gretzky NHL '06<br>
 SCUS97506;Gretzky NHL '06 [Demo]<br>
 SCUS97409;Gretzky NHL 2005<br>
-SLUS21451;Grim Adventures of Billy & Mandy, The<br>
+SLUS21451;Grim Adventures of Billy &amp; Mandy, The<br>
 SLES54897;Grim Grimoire<br>
 SLPS25771;Grim Grimoire<br>
 SLPS25772;Grim Grimoire [First Print Limited Edition]<br>
@@ -4435,11 +4436,11 @@ SLPS25261;Guilty Gear XX #Reload<br>
 SLPM66720;Guilty Gear XX #Slash [Sega the Best]<br>
 SLPM66333;Guilty Gear XX Slash<br>
 SLPM65886;Guisard Revolution<br>
-SLPM66484;Guitar Freaks & Drummania - Masterpiece Silver<br>
+SLPM66484;Guitar Freaks &amp; Drummania - Masterpiece Silver<br>
 SLPM65011;Guitar Freaks 3rd Mix and DrumMania 2nd Mix<br>
-SLPM65052;Guitar Freaks 4th Mix & Drummania 3rd Mix<br>
-SLPM66313;Guitar Freaks V & DrumMania V<br>
-SLPM66575;Guitar Freaks V2 & Drummania V2<br>
+SLPM65052;Guitar Freaks 4th Mix &amp; Drummania 3rd Mix<br>
+SLPM66313;Guitar Freaks V &amp; DrumMania V<br>
+SLPM66575;Guitar Freaks V2 &amp; Drummania V2<br>
 SCES54093;Guitar Hero<br>
 SCES54132;Guitar Hero<br>
 SLES54093;Guitar Hero<br>
@@ -4463,8 +4464,8 @@ SLES54962;Guitar Hero III - Legends of Rock<br>
 SLPS25890;Guitar Hero III - Legends of Rock<br>
 SLUS21672;Guitar Hero III - Legends of Rock<br>
 SLPS25840;Guitar Hero III - Legends of Rock [with Guitar]<br>
-SLPM66686;GuitarFreaks & DrumMania Masterpiece Gold<br>
-SLPM66822;GuitarFreaks V3 & DrumMania V3<br>
+SLPM66686;GuitarFreaks &amp; DrumMania Masterpiece Gold<br>
+SLPM66822;GuitarFreaks V3 &amp; DrumMania V3<br>
 SCES50984;Gumball 3000<br>
 SCES50985;Gumball 3000<br>
 SLES50984;Gumball 3000<br>
@@ -4486,14 +4487,14 @@ SLPS20089;GunHeats<br>
 SCAJ20006;Gunbarl Collection with Time Crisis<br>
 SCES53021;Gunbird - Special Edition<br>
 SLES53021;Gunbird - Special Edition<br>
-SLPM62469;Gunbird 1&2<br>
+SLPM62469;Gunbird 1&amp;2<br>
 SCES52620;Guncom 2<br>
 SLES52620;Guncom 2<br>
 SLPM65076;Gundam - Federation vs Zeon DX<br>
 SLPM66506;Gundam - Federation vs Zeon DX [Mega Hits]<br>
 SLUS20929;Gundam Battle Assault 3 featuring Gundam Seed<br>
-SLPS25120;Gundam Gihren's Ambition<br>
-SCPS55026;Gundam Giren's Ambition<br>
+SLPS25120;Gundam Gihren’s Ambition<br>
+SCPS55026;Gundam Giren’s Ambition<br>
 SLPM55122;Gundam Musou 2<br>
 SLPM74276;Gundam Musou 2 [PlayStation 2 the Best]<br>
 SLPM66940;Gundam Musou Special<br>
@@ -4538,7 +4539,7 @@ SCPS15103;Gunparade Orchestra - Shiro no Shou - Aomori Penguin Densetsu [Limited
 SLPS25343;Gunslinger Girl Vol.1<br>
 SLPS25373;Gunslinger Girl Vol.2<br>
 SLPS25388;Gunslinger Girl Vol.3<br>
-SLPS25181;Gunvari Collection & Time Crisis<br>
+SLPS25181;Gunvari Collection &amp; Time Crisis<br>
 SLPS25165;Gunvari Collection + Time Crisis<br>
 SLUS21074;Guy Game, The<br>
 SCES50559;Guy Roux Manager 2002<br>
@@ -4624,7 +4625,7 @@ SLES52677;Hardware - Online Arena<br>
 SCES51977;Hardware Online Arena<br>
 SLES51977;Hardware Online Arena<br>
 SLES51593;Hardware Online Arena [Beta<br>
-SCES51593;Hardware Online Arena [Beta, Promo & Full Release]<br>
+SCES51593;Hardware Online Arena [Beta, Promo &amp; Full Release]<br>
 SCES54606;HarleyDavidson - Race to the Rally<br>
 SCES54631;HarleyDavidson - Race to the Rally<br>
 SLES54606;HarleyDavidson - Race to the Rally<br>
@@ -4653,18 +4654,18 @@ SLUS21808;Harry Potter and the HalfBlood Prince<br>
 SLES54778;Harry Potter and the Order of the Phoenix<br>
 SLPM66886;Harry Potter and the Order of the Phoenix<br>
 SLUS21619;Harry Potter and The Order of the Phoenix<br>
-SCES52055;Harry Potter and the Philosopher's Stone<br>
-SCES52056;Harry Potter and The Philosopher's Stone<br>
-SLES52055;Harry Potter and the Philosopher's Stone<br>
-SLES52056;Harry Potter and The Philosopher's Stone<br>
+SCES52055;Harry Potter and the Philosopher’s Stone<br>
+SCES52056;Harry Potter and The Philosopher’s Stone<br>
+SLES52055;Harry Potter and the Philosopher’s Stone<br>
+SLES52056;Harry Potter and The Philosopher’s Stone<br>
 SCES52440;Harry Potter and the Prisoner of Azkaban<br>
 SCES52600;Harry Potter and The Prisoner of Azkaban<br>
 SLES52440;Harry Potter and the Prisoner of Azkaban<br>
 SLES52600;Harry Potter and The Prisoner of Azkaban<br>
 SLPM65612;Harry Potter and The Prisoner of Azkaban<br>
 SLUS20926;Harry Potter and The Prisoner of Azkaban<br>
-SLPM65650;Harry Potter and The Sorcerer's Stone [EA Best Hits]<br>
-SLUS20826;Harry Potter and The Sorceror's Stone<br>
+SLPM65650;Harry Potter and The Sorcerer’s Stone [EA Best Hits]<br>
+SLUS20826;Harry Potter and The Sorceror’s Stone<br>
 SCES52527;Harry Potter og Fangen fra Azkaban<br>
 SLES52527;Harry Potter og Fangen fra Azkaban<br>
 SLPS20234;Harry Potter to Himitsu no Heya<br>
@@ -4706,7 +4707,7 @@ KOEI00023;Harukanaru Toki no Naka de 3 [Premium Box with HTnNd2]<br>
 KOEI00024;Harukanaru Toki no Naka de 3 [Premium Box]<br>
 SLPM65849;Harukanaru Toki no Naka de 3 [Premium Box]<br>
 KOEI00048;Harukanaru Toki no Naka de 3 [Twin Pack]<br>
-SLPM65850;Harukanaru Toki no Naka de 3 & 2 Twin Pack<br>
+SLPM65850;Harukanaru Toki no Naka de 3 &amp; 2 Twin Pack<br>
 SLPM55296;Harukanaru Toki no Naka de 4 [Koei Tecmo the Best]<br>
 KOEI20148;Harukanaru Toki no Naka de 4 [Premium Box]<br>
 KOEI20149;Harukanaru Toki no Naka de 4 [Treasure Box]<br>
@@ -4817,7 +4818,7 @@ SLPS25721;HimeHibi - Princess Days<br>
 SCES54451;Himmel und Huhn - Ace in Action<br>
 SLES54451;Himmel und Huhn - Ace in Action<br>
 SLPM62109;Hippa Linda<br>
-SLPM62407;Hisako Takahashi's Let's Marathon!<br>
+SLPM62407;Hisako Takahashi’s Let’s Marathon!<br>
 SLPS20051;Hissatsu Pachinko Station V<br>
 SLPS20412;Hissatsu Pachinko Station v10<br>
 SLPS25556;Hissatsu Pachinko Station V11<br>
@@ -4832,24 +4833,24 @@ SLPS20411;Hissatsu Pachinko Station v9<br>
 SLPS20457;Hissatsu Pachislo Evolution 2 - Oso MatsuKun<br>
 SLPS20429;Hissatsu Pachislot Ninja Hattori Kun V<br>
 SLPM66113;Hissatsu UraKagyou<br>
-SLPS25862;Hisshou Pachinko - PachiSlot Kouryoku Series Vol.05 - CR Neon Genesis Evangelion Sekandoinpakuto & Pachislot Neon Genesis Evangelion [Special Price Edition]<br>
+SLPS25862;Hisshou Pachinko - PachiSlot Kouryoku Series Vol.05 - CR Neon Genesis Evangelion Sekandoinpakuto &amp; Pachislot Neon Genesis Evangelion [Special Price Edition]<br>
 SLPS25861;Hisshou Pachinko - PachiSlot Kouryoku Series Vol.10 [Special Price Edition]<br>
 SLPS25813;Hisshou Pachinko - PachiSlot Kouryoku Series Vol.11 - Shinseiki Evangelion - Magokoro o, Kimi ni<br>
 SLPS25565;Hisshou Pachinko Kouryoku Series Vol.1 - CR Shinseiki Evangelion<br>
 SLPS25745;Hisshou PachinkoPachislot Kouryoku Series Vol.1 - CR Shinseiki Evangelion<br>
 SLPS25786;Hisshou PachinkoPachislot Kouryoku Series Vol.10 - CR Shinseiki Evangelion - Kiseki no Hachi Ha<br>
-SLPS25602;Hisshou PachinkoPachislot Kouryoku Series Vol.2 - Bomber Powerful & Yume Yume World DX<br>
+SLPS25602;Hisshou PachinkoPachislot Kouryoku Series Vol.2 - Bomber Powerful &amp; Yume Yume World DX<br>
 SLPS25620;Hisshou PachinkoPachislot Kouryoku Series Vol.3 - CR Marilyn Monroe<br>
 SLPS25645;Hisshou PachinkoPachislot Kouryoku Series Vol.4 - CR Ashita Gaarusa Yoshimoto World<br>
-SLPS25648;Hisshou PachinkoPachislot Kouryoku Series Vol.5 - CR Shinseiki Evangelion Second Impact & Pachisuro Shinseiki Evangelion<br>
+SLPS25648;Hisshou PachinkoPachislot Kouryoku Series Vol.5 - CR Shinseiki Evangelion Second Impact &amp; Pachisuro Shinseiki Evangelion<br>
 SLPS25699;Hisshou PachinkoPachislot Kouryoku Series Vol.8<br>
-SLPS25909;Hisshou Pachinko*PachiSlot Kouryaku Series Vol.13 - Shinseiki Evangelion - Yakusoku no Toki<br>
-SLPS25942;Hisshou Pachinko*PachiSlot Kouryaku Series Vol.14 - CR Shinseiki Evangelion - Saigo no Mono<br>
-SLPS25943;Hisshou Pachinko*PachiSlot Kouryaku Series Vol.14 - CR Shinseiki Evangelion - Saigo no Mono [Limited Special Box]<br>
-SLPS25911;Hisshou Pachinko*PachiSlot Kouryoku Series Vol.11 - Shinseiki Evangelion - Magokoro o<br>
+SLPS25909;Hisshou Pachinko<em>PachiSlot Kouryaku Series Vol.13 - Shinseiki Evangelion - Yakusoku no Toki<br>
+SLPS25942;Hisshou Pachinko</em>PachiSlot Kouryaku Series Vol.14 - CR Shinseiki Evangelion - Saigo no Mono<br>
+SLPS25943;Hisshou Pachinko<em>PachiSlot Kouryaku Series Vol.14 - CR Shinseiki Evangelion - Saigo no Mono [Limited Special Box]<br>
+SLPS25911;Hisshou Pachinko</em>PachiSlot Kouryoku Series Vol.11 - Shinseiki Evangelion - Magokoro o<br>
 SLUS21712;History Channel - Battle for the Pacific<br>
 SLUS21474;History Channel - Civil War - A Nation Divided<br>
-SLUS21835;History Channel's Civil War - Secret Mission<br>
+SLUS21835;History Channel’s Civil War - Secret Mission<br>
 SCES53028;Hitman - Blood Money<br>
 SCES53029;Hitman - Blood Money<br>
 SCES53030;Hitman - Blood Money<br>
@@ -4859,7 +4860,7 @@ SLES53029;Hitman - Blood Money<br>
 SLES53030;Hitman - Blood Money<br>
 SLES53031;Hitman - Blood Money<br>
 SLUS21108;Hitman - Blood Money<br>
-SLUS29191;Hitman - Blood Money & Urban Chaos [Demo]<br>
+SLUS29191;Hitman - Blood Money &amp; Urban Chaos [Demo]<br>
 SCES52132;Hitman - Contracts<br>
 SCES52133;Hitman - Contracts<br>
 SCES52135;Hitman - Contracts<br>
@@ -4923,7 +4924,7 @@ SLPM62594;Hot Gimmick Cosplay Mahjong - Pure<br>
 SLPM62480;Hot Gimmick Cosplay Mahjong [Limited Edition]<br>
 SCUS97130;Hot Shots Golf 3<br>
 SCKA20035;Hot Shots Golf 3 [BigHits Series]<br>
-SCUS97208;Hot Shots Golf 3 & Parappa the Rapper 2 [Demo]<br>
+SCUS97208;Hot Shots Golf 3 &amp; Parappa the Rapper 2 [Demo]<br>
 SCUS97401;Hot Shots Golf FORE!<br>
 SCUS97430;Hot Shots Golf FORE! [Demo]<br>
 SCUS97515;Hot Shots Golf FORE! [Greatest Hits]<br>
@@ -4973,7 +4974,7 @@ SLPM62278;Hunter x Hunter<br>
 SLPM62067;Hunter X Hunter - Ryumyaku no Saidan<br>
 SLPM65493;Hurrah! Sailor<br>
 SLPM65523;Hurrah! Sailor<br>
-SLUS21335;Hustle, The - Detroit Streets - Kat's Story<br>
+SLUS21335;Hustle, The - Detroit Streets - Kat’s Story<br>
 SLPM55159;Hyakko - Yorozuya Jikenbo!<br>
 SLPM65405;Hyper Dimension Fortress Macross<br>
 SLPM62126;Hyper Sports 2002 Winter<br>
@@ -4998,7 +4999,7 @@ PAPX90202;I.Q Remix+ - Intelligent Qube<br>
 PCPX96301;I.Q Remix+ - Intelligent Qube<br>
 SCPS11001;I.Q. Remix<br>
 SLKA25060;I.Q. Remix+ - Intelligent Qube<br>
-SLPM66570;I's Pure<br>
+SLPM66570;I’s Pure<br>
 SLPM66301;Ibara<br>
 TCPS10131;Ibara<br>
 SLUS21878;Ice Age - Dawn of the Dinosaurs<br>
@@ -5079,17 +5080,17 @@ SLUS20905;Incredibles, The<br>
 SLES53473;Incredibles, The - Rise of the Underminer<br>
 SLES53474;Incredibles, The - Rise of the Underminer<br>
 SLUS21217;Incredibles, The - Rise of the Underminers<br>
-SCES50836;Indiana Jones and The Emperor's Tomb<br>
-SCES50837;Indiana Jones and The Emperor's Tomb<br>
-SCES50838;Indiana Jones and The Emperor's Tomb<br>
-SCES50839;Indiana Jones and The Emperor's Tomb<br>
-SCES50840;Indiana Jones and The Emperor's Tomb<br>
-SLES50836;Indiana Jones and The Emperor's Tomb<br>
-SLES50837;Indiana Jones and The Emperor's Tomb<br>
-SLES50838;Indiana Jones and The Emperor's Tomb<br>
-SLES50839;Indiana Jones and The Emperor's Tomb<br>
-SLES50840;Indiana Jones and The Emperor's Tomb<br>
-SLUS20508;Indiana Jones and the Emperor's Tomb<br>
+SCES50836;Indiana Jones and The Emperor’s Tomb<br>
+SCES50837;Indiana Jones and The Emperor’s Tomb<br>
+SCES50838;Indiana Jones and The Emperor’s Tomb<br>
+SCES50839;Indiana Jones and The Emperor’s Tomb<br>
+SCES50840;Indiana Jones and The Emperor’s Tomb<br>
+SLES50836;Indiana Jones and The Emperor’s Tomb<br>
+SLES50837;Indiana Jones and The Emperor’s Tomb<br>
+SLES50838;Indiana Jones and The Emperor’s Tomb<br>
+SLES50839;Indiana Jones and The Emperor’s Tomb<br>
+SLES50840;Indiana Jones and The Emperor’s Tomb<br>
+SLUS20508;Indiana Jones and the Emperor’s Tomb<br>
 SLUS21885;Indiana Jones and the Staff of Kings<br>
 SLKA25309;INDIGO PROPHECY<br>
 SLUS21196;Indigo Prophecy<br>
@@ -5198,7 +5199,7 @@ SLPM65530;JLeague Pro Soccer Club - Tsukuku 2004<br>
 SLPM65227;JLeague Pro Soccer Club - Tsukuku! 3<br>
 SLPM66644;JLeague Pro Soccer Club o Tsukurou 5<br>
 SLPM65109;JLeague Sakatsuku 2002<br>
-SLPM66595;JLeague Winning Eleven 10 - Europa League '06'07<br>
+SLPM66595;JLeague Winning Eleven 10 - Europa League '06’07<br>
 SLPM62088;JLeague Winning Eleven 5<br>
 SLPM65740;JLeague Winning Eleven 8 - Asia Championship<br>
 SLPM66169;JLeague Winning Eleven 9 - Asia Championship<br>
@@ -5211,8 +5212,8 @@ SLPM66810;J.League Winning Eleven 2007 Club Championship<br>
 SLPM55033;J.League Winning Eleven 2008 Club Championship<br>
 SLPM55182;J.League Winning Eleven 2009 - Club Championship<br>
 SLPM55262;J.League Winning Eleven 2010 Club Championship<br>
-SCPS55004;Jack & Dexter - The Precursor Legacy<br>
-SCPS19210;Jack & Dexter [PlayStation 2 The Best]<br>
+SCPS55004;Jack &amp; Dexter - The Precursor Legacy<br>
+SCPS19210;Jack &amp; Dexter [PlayStation 2 The Best]<br>
 SLUS21627;Jackass - The Game<br>
 SCES53778;Jacked<br>
 SLES53778;Jacked<br>
@@ -5223,12 +5224,12 @@ SLES54018;Jackpot Madness<br>
 SCES50735;Jade Cocoon 2<br>
 SLES50735;Jade Cocoon 2<br>
 SLUS20309;Jade Cocoon 2<br>
-SCES50614;Jak & Daxter - The Precursor Legacy<br>
-SLES50614;Jak & Daxter - The Precursor Legacy<br>
-SCPS15021;Jak & Daxter 2<br>
-SCPS15057;Jak & Daxter 2<br>
-SCES51608;Jak & Daxter 2 - Renegade<br>
-SLES51608;Jak & Daxter 2 - Renegade<br>
+SCES50614;Jak &amp; Daxter - The Precursor Legacy<br>
+SLES50614;Jak &amp; Daxter - The Precursor Legacy<br>
+SCPS15021;Jak &amp; Daxter 2<br>
+SCPS15057;Jak &amp; Daxter 2<br>
+SCES51608;Jak &amp; Daxter 2 - Renegade<br>
+SLES51608;Jak &amp; Daxter 2 - Renegade<br>
 SCED52952;Jak 3<br>
 SCES52460;Jak 3<br>
 SCKA20040;Jak 3<br>
@@ -5258,7 +5259,7 @@ SCUS97429;Jak X - Combat Racing<br>
 SLES53286;Jak X - Combat Racing<br>
 SCUS97486;Jak X - Combat Racing [Demo]<br>
 SCUS97488;Jak X - Combat Racing [Public Beta v.1]<br>
-SCED53660;Jak X & Ratchet - Gladiator<br>
+SCED53660;Jak X &amp; Ratchet - Gladiator<br>
 PAPX90223;Jak x Daxter - Kyuu Sekai no Isan<br>
 SLES55345;James Bond - Quantum of Solace<br>
 SCES50539;James Bond 007 - Agent Under Fire<br>
@@ -5272,7 +5273,7 @@ SCES52046;James Bond 007 - Everything or Nothing [Alles oder Nichts]<br>
 SLES52046;James Bond 007 - Everything or Nothing [Alles oder Nichts]<br>
 SLUS29095;James Bond 007 - Everything or Nothing [Demo]<br>
 SLPM65725;James Bond 007 - Everything or Nothing [EA Best Hits]<br>
-SLPM66615;James Bond 007 - Everything or Nothing & Nightfire [EA Best Hits]<br>
+SLPM66615;James Bond 007 - Everything or Nothing &amp; Nightfire [EA Best Hits]<br>
 SCES53553;James Bond 007 - From Russia with Love<br>
 SLES53553;James Bond 007 - From Russia with Love<br>
 SLPM66322;James Bond 007 - From Russia With Love<br>
@@ -5320,7 +5321,7 @@ SCES50209;Jeremy McGrath Supercross World<br>
 SLES50209;Jeremy McGrath Supercross World<br>
 SCPS55016;Jet de Go! 2<br>
 SLPM65108;Jet de Go! 2<br>
-TCPS10061;Jet de Go! 2 - Let's Go By Airliner [PlayStation 2 the Best]<br>
+TCPS10061;Jet de Go! 2 - Let’s Go By Airliner [PlayStation 2 the Best]<br>
 SLPM74407;Jet de Go! 2 [PlayStation 2 The Best]<br>
 SCES50544;Jet Ion GP<br>
 SLES50544;Jet Ion GP<br>
@@ -5385,9 +5386,9 @@ SLPM62722;Jissen PachiSlot Hisshouhou! Ore no Sora<br>
 SLPM66476;Jissen PachiSlot Hisshouhou! Salaryman Kintarou<br>
 SLPS20268;Jissen PachiSlot Hisshouhou! Salaryman Kintarou<br>
 SLPS20267;Jissen PachiSlot Hisshouhou! Salaryman Kintarou [Limited Edition]<br>
-SLPS20193;Jissen PachiSlot Hisshouhou! Sammy's Collection<br>
-SLPS20340;Jissen PachiSlot Hisshouhou! Sammy's Collection 2<br>
-SLPS20339;Jissen PachiSlot Hisshouhou! Sammy's Collection 2 DX<br>
+SLPS20193;Jissen PachiSlot Hisshouhou! Sammy’s Collection<br>
+SLPS20340;Jissen PachiSlot Hisshouhou! Sammy’s Collection 2<br>
+SLPS20339;Jissen PachiSlot Hisshouhou! Sammy’s Collection 2 DX<br>
 SLPS20293;Jissen PachiSlot Hisshouhou! Savanna Park<br>
 SLPS20292;Jissen PachiSlot Hisshouhou! Savanna Park DX<br>
 SLPM62774;Jissen PachiSlot Hisshouhou! Selection - Salaryman Kintarou - Slotter Kintarou - Ore no Sora<br>
@@ -5398,14 +5399,14 @@ SLPM66820;Jissen Pachinko Hisshouhou! CR Sakura Taisen<br>
 SLPM62576;Jissen PaciSlot Hisho Kata - Fist of North Star Plus<br>
 SLPS25686;Jojo no Kimyou na Bouken - Phantom Blood<br>
 SLPM66853;Jojo no Kimyouna Bouken - Ougon no Kaze [Best Price]<br>
-SLPM65140;Jojo's Bizarre Adventure 5<br>
+SLPM65140;Jojo’s Bizarre Adventure 5<br>
 SLUS20229;Jonny Moseley - Mad Trix<br>
 SCES50362;Jonny Moseley Mad Trix<br>
 SCES50619;Jonny Moseley Mad Trix<br>
 SLES50362;Jonny Moseley Mad Trix<br>
 SLES50619;Jonny Moseley Mad Trix<br>
-SLPM66495;Joshikousei Game's High!<br>
-SLPM66494;Joshikousei Game's High! [Limited Edition]<br>
+SLPM66495;Joshikousei Game’s High!<br>
+SLPM66494;Joshikousei Game’s High! [Limited Edition]<br>
 SCES51650;Judge Dredd - Dredd vs Death<br>
 SLES51650;Judge Dredd - Dredd vs Death<br>
 SLUS20869;Judge Dredd - Dredd vs Death<br>
@@ -5467,7 +5468,7 @@ SLUS20682;K1 World Grand Prix<br>
 PAPX90215;Ka<br>
 PCPX96317;Ka<br>
 SCPS11009;Ka [Mosquito]<br>
-SCPS15045;Ka [Mosquito] - Let's Go Hawaiian<br>
+SCPS15045;Ka [Mosquito] - Let’s Go Hawaiian<br>
 SCES52179;Kaan Barbarian Blade<br>
 SLES52179;Kaan Barbarian Blade<br>
 SCAJ20080;Kaena<br>
@@ -5526,7 +5527,7 @@ SLPM65629;Kappa no KaiKata - How to Breed Kappas<br>
 SLPM65970;Kappa no KaiKata - How to Breed Kappas [Konami Palace Selection]<br>
 SLUS20781;Karaoke Revolution<br>
 SLPM62450;Karaoke Revolution - Anime Song Selection<br>
-SLPM62414;Karaoke Revolution - Dreams & Memories<br>
+SLPM62414;Karaoke Revolution - Dreams &amp; Memories<br>
 SLPM62369;Karaoke Revolution - JPop Vol.1<br>
 SLPM62379;Karaoke Revolution - JPop Vol.2<br>
 SLPM62380;Karaoke Revolution - JPop Vol.3<br>
@@ -5539,9 +5540,9 @@ SLPM62479;Karaoke Revolution - JPop Vol.9<br>
 SLPM62529;Karaoke Revolution - Kazoku Idol Sengen<br>
 SLPM62528;Karaoke Revolution - Kazoku Idol Sengen [with Microphone]<br>
 SLPM62492;Karaoke Revolution - Kids Song Selection<br>
-SLPM62382;Karaoke Revolution - Love & Ballad<br>
+SLPM62382;Karaoke Revolution - Love &amp; Ballad<br>
 SLPM62383;Karaoke Revolution - Night Selection 2003<br>
-SLPM62457;Karaoke Revolution - Snow & Party<br>
+SLPM62457;Karaoke Revolution - Snow &amp; Party<br>
 SLUS20968;Karaoke Revolution 2<br>
 SLUS21329;Karaoke Revolution Country - CMT Presents<br>
 SLUS21223;Karaoke Revolution Party<br>
@@ -5568,8 +5569,8 @@ SLPS73210;Katamari Damacy [PlayStation 2 The Best]<br>
 SLPS73240;Katamari Damacy [PlayStation 2 The Best]<br>
 SLPS20114;Katei no Igaku TV Ware Series<br>
 SLPS25806;Kateikyoushi Hitman Reborn! Dream Hyper Battle<br>
-SLPS25820;Kateikyoushi Hitman Reborn!! Let's Ansatsu! Nerawareta 10 Daime!<br>
-SLPS25899;Kateikyoushi Hitman Reborn!! Let's Ansatsu!? Nerawareta 10 Daime! [Best Collection]<br>
+SLPS25820;Kateikyoushi Hitman Reborn!! Let’s Ansatsu! Nerawareta 10 Daime!<br>
+SLPS25899;Kateikyoushi Hitman Reborn!! Let’s Ansatsu!? Nerawareta 10 Daime! [Best Collection]<br>
 SLPS25883;Katekyoo Hitman Reborn Nerae!? Ring x Bongole Returns<br>
 SLPS25931;Katekyoo Hitman Reborn Nerae!? Ring x Bongole Returns [Best Collection]<br>
 SLPS25910;Katekyoo Hitman Reborn! Dream Hyper Battle! [Best Collection]<br>
@@ -5585,12 +5586,12 @@ SLPM65889;Kazoku Keikaku - Kokoro no Kizuna<br>
 SLPM62346;KEIEI SIMULATION - JURASSIC PARK<br>
 SLPM62512;Keiei Simulation - Jurassic Park [Konami The Best]<br>
 SLPM62097;Keisusaikan, The - Shinjuku 24 Hours<br>
-SCES51200;Kelly Slater's Pro Surfer<br>
-SCES51201;Kelly Slater's Pro Surfer<br>
-SLES51200;Kelly Slater's Pro Surfer<br>
-SLES51201;Kelly Slater's Pro Surfer<br>
-SLUS20334;Kelly Slater's Pro Surfer<br>
-SLPM65418;Kelly Slater's Pro Surfer 2003<br>
+SCES51200;Kelly Slater’s Pro Surfer<br>
+SCES51201;Kelly Slater’s Pro Surfer<br>
+SLES51200;Kelly Slater’s Pro Surfer<br>
+SLES51201;Kelly Slater’s Pro Surfer<br>
+SLUS20334;Kelly Slater’s Pro Surfer<br>
+SLPM65418;Kelly Slater’s Pro Surfer 2003<br>
 SLPS20058;Kengo<br>
 SCES50114;Kengo - Master of Bushido<br>
 SLES50114;Kengo - Master of Bushido<br>
@@ -5651,7 +5652,7 @@ SLPM74231;Kessen III [PlayStation 2 The Best]<br>
 KOEI00021;Kessen III [Treasure Box]<br>
 SLPM65780;Kessen III [Treasure Box]<br>
 SLPM62012;Keyboard Mania<br>
-SLPM65094;Keyboardmania 2nd & 3rd Mix<br>
+SLPM65094;Keyboardmania 2nd &amp; 3rd Mix<br>
 SLPS25914;Kidou Senshi Gundam - Giren no Yabou - Axis no Kyoui V<br>
 SLPS25959;Kidou Senshi Gundam - Giren no Yabou - Axis no Kyoui V [Gundam 30th Anniversary Collection]<br>
 SLPS73268;Kidou Senshi Gundam - Giren no Yabou - Axis no Kyoui V [PlayStation 2 the Best]<br>
@@ -5703,8 +5704,8 @@ SCED52899;Killzone [Bonus Disc]<br>
 SCUS97432;Killzone [Demo]<br>
 SCUS97517;Killzone [Greatest Hits]<br>
 SCUS97431;Killzone Public Beta V1.0<br>
-SCES54388;Kim Possible - What's the Switch<br>
-SLES54388;Kim Possible - What's the Switch<br>
+SCES54388;Kim Possible - What’s the Switch<br>
+SLES54388;Kim Possible - What’s the Switch<br>
 SLPM65381;Kimagure Strawberry Cafe<br>
 SLPM66934;Kimi ga Aruji de Shitsuji ga Oro de - Oshie Nikki<br>
 SLPM66933;Kimi ga Aruji de Shitsuji ga Oro de - Oshie Nikki [Limited Edition]<br>
@@ -5721,11 +5722,11 @@ SLUS21046;King Arthur<br>
 SCES53703;King Kong<br>
 SCES53704;King Kong<br>
 SCES53705;King Kong<br>
-SLES53703;King Kong, Peter Jackson's - The Official Game of the Movie<br>
-SLES53704;King Kong, Peter Jackson's - The Official Game of the Movie<br>
-SLES53705;King Kong, Peter Jackson's - The Official Game of the Movie<br>
-SLPM66211;King Kong, Peter Jackson's - The Official Game of the Movie<br>
-SLUS21311;King Kong, Peter Jackson's - The Official Game of the Movie<br>
+SLES53703;King Kong, Peter Jackson’s - The Official Game of the Movie<br>
+SLES53704;King Kong, Peter Jackson’s - The Official Game of the Movie<br>
+SLES53705;King Kong, Peter Jackson’s - The Official Game of the Movie<br>
+SLPM66211;King Kong, Peter Jackson’s - The Official Game of the Movie<br>
+SLUS21311;King Kong, Peter Jackson’s - The Official Game of the Movie<br>
 SLES54731;King of Clubs<br>
 SLPM65206;King of Colosseum - Green<br>
 SLPM65176;King of Colosseum - Red<br>
@@ -5738,9 +5739,9 @@ SLES54255;King of Fighters - Maximum Impact 2<br>
 SLPS25449;King of Fighters '94, The - Rebout<br>
 SLPS25448;King of Fighters '94, The - Rebout [Special Pack]<br>
 SLPS25783;King of Fighters '98, The - Ultimate Match<br>
-SLUS21816;King of Fighters '98, The - Ultimate Match<br>
-SLUS20834;King of Fighters 2000 & 2001 [Disc 1]<br>
-SLUS20839;King of Fighters 2000 & 2001 [Disc 2]<br>
+SLUS21816;King of Fighters ‘98, The - Ultimate Match<br>
+SLUS20834;King of Fighters 2000 &amp; 2001 [Disc 1]<br>
+SLUS20839;King of Fighters 2000 &amp; 2001 [Disc 2]<br>
 SCES52876;King of Fighters 20002001<br>
 SLES52876;King of Fighters 20002001<br>
 SCPS55049;King of Fighters 2000, The<br>
@@ -5751,8 +5752,8 @@ SLKA25112;King of Fighters 2001, The<br>
 SLPS25266;King of Fighters 2001, The<br>
 SLPS25458;King of Fighters 2001, The [SNK Best Collection]<br>
 SLES53381;King of Fighters 2002<br>
-SLUS20995;King of Fighters 2002 & 2003 [Disc 1]<br>
-SLUS20996;King of Fighters 2002 & 2003 [Disc 2]<br>
+SLUS20995;King of Fighters 2002 &amp; 2003 [Disc 1]<br>
+SLUS20996;King of Fighters 2002 &amp; 2003 [Disc 2]<br>
 SLKA25275;King of Fighters 20022003, The<br>
 SCAJ20074;King of Fighters 2002, The<br>
 SLPS25347;King of Fighters 2002, The<br>
@@ -5785,12 +5786,12 @@ SLPS25791;King of Fighters, The - Orochi Collection [NeoGeo Online Collection th
 SCES51615;King of Route 66<br>
 SLUS20522;King of Route 66<br>
 SLES51615;King of Route 66, The<br>
-SLPS25725;King's Field - Dark Side Box<br>
-SLPS25057;King's Field 4<br>
-SCES50920;King's Field IV<br>
-SLES50920;King's Field IV<br>
-SLUS20318;King's Field IV<br>
-SLUS20353;King's Field IV - The Ancient City<br>
+SLPS25725;King’s Field - Dark Side Box<br>
+SLPS25057;King’s Field 4<br>
+SCES50920;King’s Field IV<br>
+SLES50920;King’s Field IV<br>
+SLUS20318;King’s Field IV<br>
+SLUS20353;King’s Field IV - The Ancient City<br>
 SCED51314;Kingdom Hearts<br>
 SCES50967;Kingdom Hearts<br>
 SCES50968;Kingdom Hearts<br>
@@ -5830,7 +5831,7 @@ SLPM66675;Kingdom Hearts II - Final Mix +<br>
 SLPM55020;Kingdom Hearts II - Final Mix + [Ultimate Hits]<br>
 SLPM55019;Kingdom Hearts II [Ultimate Hits]<br>
 SCPS55018;Kingdom of Scribbling<br>
-SLPM55233;Kiniro no Corda - La Corda d'Oro [Koei Teiban Series]<br>
+SLPM55233;Kiniro no Corda - La Corda d’Oro [Koei Teiban Series]<br>
 SLPM55249;Kiniro no Corda 2 [Koei the Best]<br>
 KOEI20122;Kiniro no Corda 2 [Premium Box]<br>
 KOEI20136;Kiniro no Corda 2 [Twin Pack with Encore]<br>
@@ -5867,8 +5868,8 @@ SCUS97557;Kiosk Demo Disc Q2Q3 2006<br>
 SCUS97428;Kiosk Demo Disc Q3Q4 2004<br>
 SCUS97424;Kiosk Demo Disc Q3Q4 2005<br>
 SCUS97421;Kiosk Demo Disc Q42004 - Q12005<br>
-SLPM55133;Kira * Kira - Rock 'n' Roll Show<br>
-SLPM55132;Kira * Kira - Rock 'n' Roll Show [First Print Limited Edition]<br>
+SLPM55133;Kira * Kira - Rock ‘n’ Roll Show<br>
+SLPM55132;Kira * Kira - Rock ‘n’ Roll Show [First Print Limited Edition]<br>
 SLPM66735;Kiruto - Anata to Tsumugu Yume to Koi no Dress<br>
 SLPM66734;Kiruto - Anata to Tsumugu Yume to Koi no Dress [Limited Edition]<br>
 SLPM66379;Kishin Houkou Demon Bane [Kadokawa The Best]<br>
@@ -5877,11 +5878,11 @@ SLPM65734;Kita He - Diamond Dust [Hudson The Best]<br>
 SLPM65569;Kita He - Diamond Dust + Kiss is Beginning<br>
 SLPM62428;Kiwame Mahjong DXII - The 4th Mondo 21 Cup Competition<br>
 SLPM62521;Kiwame Mahjong DXII - The 4th Mondo 21 Cup Competition [Athena Best Collection]<br>
-SCEE50354;Klonoa 2 - Lunatea's Veil<br>
-SCES50354;Klonoa 2 - Lunatea's Veil<br>
-SLES50354;Klonoa 2 - Lunatea's Veil<br>
-SLUS20151;Klonoa 2 - Lunatea's Veil<br>
-SLUS28004;Klonoa 2 - Lunatea's Veil [Trade Demo]<br>
+SCEE50354;Klonoa 2 - Lunatea’s Veil<br>
+SCES50354;Klonoa 2 - Lunatea’s Veil<br>
+SLES50354;Klonoa 2 - Lunatea’s Veil<br>
+SLUS20151;Klonoa 2 - Lunatea’s Veil<br>
+SLUS28004;Klonoa 2 - Lunatea’s Veil [Trade Demo]<br>
 SLPS73404;Klonoa 2 [PlayStation 2 The Best]<br>
 SCES51011;Knight Rider - The Game<br>
 SLES51011;Knight Rider - The Game<br>
@@ -5917,8 +5918,8 @@ SLPS25348;Kokoro no Tobira [Limited Edition]<br>
 SLPM65646;Komorebi no Namikimichi - Utsurikawaru Kisetsu no Naka de<br>
 SLUS29200;Konami Kids Playground<br>
 SLUS21559;Konami Kids Playground - Alphabet Circus<br>
-SLUS21556;Konami Kids Playground - Dinosaur Shapes & Colors<br>
-SLUS21557;Konami Kids Playground - Frogger Hop, Skip & Jumpin' Fun<br>
+SLUS21556;Konami Kids Playground - Dinosaur Shapes &amp; Colors<br>
+SLUS21557;Konami Kids Playground - Frogger Hop, Skip &amp; Jumpin’ Fun<br>
 SLUS21558;Konami Kids Playground - Toy Pals Fun with Numbers<br>
 SLPM60104;Konami PlayStation 2 Taikenban [PlayStation Festival 2000]<br>
 SLUS29125;Konami Preview Disc<br>
@@ -6004,12 +6005,12 @@ SLPM66919;Kyuuketsu Kitan Moonties<br>
 SLPM66511;Kyuuryuu Youma Gakuenki Recharge<br>
 SLPM55009;L no Kisetsu 2 - Invisible Memories<br>
 SLUS21112;L.A. Rush<br>
-SCES53221;l'Entraineur 5<br>
-SLES53221;l'Entraineur 5<br>
+SCES53221;l’Entraineur 5<br>
+SLES53221;l’Entraineur 5<br>
 SLPM55191;L2 - Love x Loop<br>
 SLPM55190;L2 - Love x Loop [Limited Edition]<br>
-SLPM66424;La Corda D'oro [Koei the Best]<br>
-SLPM65566;La Corda d'Oro [Premium Box]<br>
+SLPM66424;La Corda D’oro [Koei the Best]<br>
+SLPM65566;La Corda d’Oro [Premium Box]<br>
 SLPS20165;La Pucelle<br>
 SLPS20167;La Pucelle<br>
 SLPM64522;La Pucelle<br>
@@ -6128,22 +6129,22 @@ SCES54145;Lemmings<br>
 SLES54145;Lemmings<br>
 SCES52809;Lemony Snicket - Schauriger Schlamassel<br>
 SLES52809;Lemony Snicket - Schauriger Schlamassel<br>
-SCES52807;Lemony Snicket's A Series of Unfortunate Events<br>
-SCES52808;Lemony Snicket's A Series of Unfortunate Events<br>
-SCES52825;Lemony Snicket's A Series of Unfortunate Events<br>
-SLES52807;Lemony Snicket's A Series of Unfortunate Events<br>
-SLES52808;Lemony Snicket's A Series of Unfortunate Events<br>
-SLES52825;Lemony Snicket's A Series of Unfortunate Events<br>
-SLUS21078;Lemony Snicket's A Series of Unfortunate Events<br>
-SCES52810;Lemony Snicket's Una Serie Disfortunati Eventi<br>
-SLES52810;Lemony Snicket's Una Serie Disfortunati Eventi<br>
+SCES52807;Lemony Snicket’s A Series of Unfortunate Events<br>
+SCES52808;Lemony Snicket’s A Series of Unfortunate Events<br>
+SCES52825;Lemony Snicket’s A Series of Unfortunate Events<br>
+SLES52807;Lemony Snicket’s A Series of Unfortunate Events<br>
+SLES52808;Lemony Snicket’s A Series of Unfortunate Events<br>
+SLES52825;Lemony Snicket’s A Series of Unfortunate Events<br>
+SLUS21078;Lemony Snicket’s A Series of Unfortunate Events<br>
+SCES52810;Lemony Snicket’s Una Serie Disfortunati Eventi<br>
+SLES52810;Lemony Snicket’s Una Serie Disfortunati Eventi<br>
 SCES52015;Les Chevaliers de Baphomet<br>
 SLES52015;Les Chevaliers de Baphomet<br>
-SCPS11028;Let's Bravo Music<br>
-SLPM65853;Let's Make a Baseball Team 3<br>
-SCES54151;Let's Make a Soccer Team!<br>
-SLES54151;Let's Make a Soccer Team!<br>
-SLUS21309;Let's Ride - Silver Buckle Stables<br>
+SCPS11028;Let’s Bravo Music<br>
+SLPM65853;Let’s Make a Baseball Team 3<br>
+SCES54151;Let’s Make a Soccer Team!<br>
+SLES54151;Let’s Make a Soccer Team!<br>
+SLUS21309;Let’s Ride - Silver Buckle Stables<br>
 SLUS20386;Lethal Skies - Elite Pilot - Team SW<br>
 SCES51886;Lethal Skies 2<br>
 SLES51886;Lethal Skies 2<br>
@@ -6225,7 +6226,7 @@ SCES52804;Lord of the Rings<br>
 SCES52805;Lord of the Rings<br>
 SLAJ25051;Lord of the Rings - The Third Age<br>
 SLPM67546;Lord of the Rings - The Two Towers<br>
-SLPS29003;Lord of the Rings - The Two Towers [Collector's Box]<br>
+SLPS29003;Lord of the Rings - The Two Towers [Collector’s Box]<br>
 SLES52017;Lord of the Rings, The - Return of the King<br>
 SLES52019;Lord of the Rings, The - Return of the King<br>
 SLES52018;Lord of the Rings, The - Return of the King [Der Herr der Ringe, Die Ruckkehr des Konigs]<br>
@@ -6277,9 +6278,9 @@ SLPM65968;Lovely Doll - Lovely Idol [Limited Edition]<br>
 SLPM55149;Loveroot Zero - Kiss Kiss * Labyrinth<br>
 SLPS20245;Low Rider<br>
 SLUS20676;Lowrider<br>
-SLPM55257;Lucian Bee's - Evil Violet<br>
-SLPM55256;Lucian Bee's - Justice Yellow<br>
-SLPM55194;Lucian Bee's - Resurrection Supernova<br>
+SLPM55257;Lucian Bee’s - Evil Violet<br>
+SLPM55256;Lucian Bee’s - Justice Yellow<br>
+SLPM55194;Lucian Bee’s - Resurrection Supernova<br>
 SLPM66874;Lucky Star<br>
 SLPM60282;Lucky Star - RAvish Romance<br>
 SLPM66873;Lucky Star [DX Pack]<br>
@@ -6293,8 +6294,8 @@ SLPS25740;Lupin III - Lupin ni wa Shi o, Zenigata ni wa Koi o<br>
 SLPS25171;Lupin III - Majutsu no Isan<br>
 SLPS73419;Lupin III - MajutsuOu no Isan [PlayStation 2 The Best]<br>
 SLUS20683;Lupin the 3rd - Treasure of the Sorcerer King<br>
-SLUS21703;Luxor - Pharaoh's Challenge<br>
-SLUS21875;M&M's Adventure<br>
+SLUS21703;Luxor - Pharaoh’s Challenge<br>
+SLUS21875;M&amp;M’s Adventure<br>
 SLUS21411;M2 Rock<br>
 SLPM65941;Mabino Style<br>
 SLPM66489;Mabino Style [2800 Collection]<br>
@@ -6419,7 +6420,7 @@ SLPS20244;Magical Sports 2000 Koushien [NewPrice]<br>
 SLPS20204;Magical Sports 2001 Koushien [NewPrice]<br>
 SLPM65965;Magical Tale - Chitchana Mahoutsukai<br>
 SLPM65964;Magical Tale - Chitchana Mahoutsukai [Limited Edition]<br>
-SLPS25775;Magician's Academy, The<br>
+SLPS25775;Magician’s Academy, The<br>
 SLUS20609;Magix Music Maker<br>
 SLUS21034;Magix Music Maker [Deluxe Edition]<br>
 SCES53767;Magna Carta<br>
@@ -6529,10 +6530,10 @@ SLUS20827;Manhunt<br>
 SLES54819;Manhunt 2<br>
 SLUS21613;Manhunt 2<br>
 SLPM65934;Maple Colors<br>
-SCES53459;Marc Ecko's Getting Up - Contents Under Pressure<br>
-SLES53459;Marc Ecko's Getting Up - Contents Under Pressure<br>
-SLKA25331;Marc Ecko's Getting Up - Contents Under Pressure<br>
-SLUS21032;Marc Ecko's Getting Up - Contents Under Pressure<br>
+SCES53459;Marc Ecko’s Getting Up - Contents Under Pressure<br>
+SLES53459;Marc Ecko’s Getting Up - Contents Under Pressure<br>
+SLKA25331;Marc Ecko’s Getting Up - Contents Under Pressure<br>
+SLUS21032;Marc Ecko’s Getting Up - Contents Under Pressure<br>
 SCES50853;Marcel DeSaily Pro Football<br>
 SLES50853;Marcel DeSaily Pro Football<br>
 SLPM66630;Marheaven - Arm Fight Dream [Konami the Best]<br>
@@ -6540,7 +6541,7 @@ SLPM66156;Marheaven Arm Fight Dream<br>
 SCES51749;Mark Davis Pro Bass Challenge<br>
 SLES51749;Mark Davis Pro Bass Challenge<br>
 SLUS20646;Mark Davis Pro Bass Challenge<br>
-SLUS21294;Mark Ecko's Getting Up - Contents Under Pressure [Special Edition]<br>
+SLUS21294;Mark Ecko’s Getting Up - Contents Under Pressure [Special Edition]<br>
 SLES51164;Mark of Kri<br>
 SCUS97222;Mark of Kri [Demo]<br>
 SCES51164;Mark of Kri, The<br>
@@ -6566,7 +6567,7 @@ SLPM62227;Marvel vs Capcom 2<br>
 SLPM64523;Marvel vs Capcom 2<br>
 SLUS20486;Marvel vs Capcom 2<br>
 CPCS01004;Marvel vs Capcom 2 [Modem Pack]<br>
-SLUS20603;MaryKate & Ashley - Sweet Sixteen - Licensed to Drive<br>
+SLUS20603;MaryKate &amp; Ashley - Sweet Sixteen - Licensed to Drive<br>
 SCES50882;MaryKate and Ashley - Sweet 16<br>
 SLES50882;MaryKate and Ashley - Sweet 16<br>
 SCES52446;Mashed<br>
@@ -6580,13 +6581,13 @@ SCES50906;Master Rally<br>
 SLES50906;Master Rally<br>
 SCES53035;Masters of the Universe - HeMan - Defender of Greyskull<br>
 SLES53035;Masters of the Universe - HeMan - Defender of Greyskull<br>
-SCES50870;Mat Hoffman's Pro BMX 2<br>
-SCES50871;Mat Hoffman's Pro BMX 2<br>
-SCES50872;Mat Hoffman's Pro BMX 2<br>
-SLES50870;Mat Hoffman's Pro BMX 2<br>
-SLES50871;Mat Hoffman's Pro BMX 2<br>
-SLES50872;Mat Hoffman's Pro BMX 2<br>
-SLPM65417;Mat Hoffman's Pro BMX 2003<br>
+SCES50870;Mat Hoffman’s Pro BMX 2<br>
+SCES50871;Mat Hoffman’s Pro BMX 2<br>
+SCES50872;Mat Hoffman’s Pro BMX 2<br>
+SLES50870;Mat Hoffman’s Pro BMX 2<br>
+SLES50871;Mat Hoffman’s Pro BMX 2<br>
+SLES50872;Mat Hoffman’s Pro BMX 2<br>
+SLPM65417;Mat Hoffman’s Pro BMX 2003<br>
 SLPM66141;Matantei Loki Ragnarok Mayoukaku<br>
 TCPS10114;Matantei Loki Ragnarok Mayoukaku<br>
 SLPS20469;Matching Maker 2<br>
@@ -6599,8 +6600,8 @@ SLES53759;Matrix, The - Path of Neo<br>
 SLES53799;Matrix, The - Path of Neo<br>
 SLUS21273;Matrix, The - Path of Neo<br>
 SLPM66177;Matrix,The - Path of Neo<br>
-SLUS20335;Matt Hoffman's Pro BMX 2<br>
-SLUS28014;Matt Hoffman's Pro BMX 2 [Trade Demo]<br>
+SLUS20335;Matt Hoffman’s Pro BMX 2<br>
+SLUS28014;Matt Hoffman’s Pro BMX 2 [Trade Demo]<br>
 SCPS11027;Mawaza<br>
 SCES50325;Max Payne<br>
 SCES50326;Max Payne<br>
@@ -6631,10 +6632,10 @@ SCES51622;Maxxed Out Racing<br>
 SLES51622;Maxxed Out Racing<br>
 SCES51863;Maze Action<br>
 SLES51863;Maze Action<br>
-SCPM85101;McDonald's Original Happy Disc<br>
+SCPM85101;McDonald’s Original Happy Disc<br>
 SLUS20657;McFarlane Evil Prophecy<br>
-SCES52710;McFarlane's Evil Prophecy<br>
-SLES52710;McFarlane's Evil Prophecy<br>
+SCES52710;McFarlane’s Evil Prophecy<br>
+SLES52710;McFarlane’s Evil Prophecy<br>
 SCES50248;MDK 2 - Armageddon<br>
 SLES50248;MDK 2 - Armageddon<br>
 SLUS20105;MDK 2 - Armageddon<br>
@@ -6675,7 +6676,7 @@ SLPM67004;Medal of Honor - Rising Sun<br>
 SLUS20753;Medal of Honor - Rising Sun<br>
 SLPM65757;Medal of Honor - Rising Sun [EA Best Hits]<br>
 SLPM55002;Medal of Honor - Rising Sun [EA:SY! 1980]<br>
-SLPM66613;Medal of Honor - Rising Sun & Frontline [EA Best Hits]<br>
+SLPM66613;Medal of Honor - Rising Sun &amp; Frontline [EA Best Hits]<br>
 SLAJ25095;Medal of Honor - Vanguard<br>
 SLES54683;Medal of Honor - Vanguard<br>
 SLPM66752;Medal of Honor - Vanguard<br>
@@ -6726,11 +6727,11 @@ SLPM55197;Memories Off 6 - Next Relation<br>
 SLPM66988;Memories Off 6 - TWave<br>
 SLPM66273;Memories Off After Rain Vol.1 - Ensou [Superlite 2000]<br>
 SLPM66282;Memories Off After Rain Vol.2 - Souen [Superlite 2000]<br>
-SLPM55101;Memories Off Duet - 1st & 2nd Stories [Renai Game Selection]<br>
+SLPM55101;Memories Off Duet - 1st &amp; 2nd Stories [Renai Game Selection]<br>
 SLPM55100;Memories Off Sorekara [Renai Game Selection]<br>
-SLPM65610;Memories Off... - Sorekara<br>
-SLPM65609;Memories Off... - Sorekara [Limited Edition]<br>
-SLPM65664;Memories Off... Duet [SuperLite 2000 Series]<br>
+SLPM65610;Memories Off… - Sorekara<br>
+SLPM65609;Memories Off… - Sorekara [Limited Edition]<br>
+SLPM65664;Memories Off… Duet [SuperLite 2000 Series]<br>
 SLPM65765;Men at Work! 3<br>
 SLPM65764;Men at Work! 3 [Limited Edition]<br>
 SLUS20373;Men in Black 2 - Alien Escape<br>
@@ -6837,9 +6838,9 @@ SCES53380;Metal Slug 4<br>
 SLES53380;Metal Slug 4<br>
 SLPS25376;Metal Slug 4<br>
 SLPS25571;Metal Slug 4 [SNK Best Collection]<br>
-SLUS20971;Metal Slug 4 & 5 [Disc 1]<br>
-SLUS20990;Metal Slug 4 & 5 [Disc 2]<br>
-SLKA25287;Metal Slug 4&5<br>
+SLUS20971;Metal Slug 4 &amp; 5 [Disc 1]<br>
+SLUS20990;Metal Slug 4 &amp; 5 [Disc 2]<br>
+SLKA25287;Metal Slug 4&amp;5<br>
 SCES53383;Metal Slug 5<br>
 SLES53383;Metal Slug 5<br>
 SLPS25495;Metal Slug 5<br>
@@ -7110,7 +7111,7 @@ SLPS20008;Morita Shogi<br>
 SCES54156;Mortal Kombat - Armageddon<br>
 SLES54156;Mortal Kombat - Armageddon<br>
 SLUS21410;Mortal Kombat - Armageddon<br>
-SLUS21543;Mortal Kombat - Armageddon [Kollector's Edition]<br>
+SLUS21543;Mortal Kombat - Armageddon [Kollector’s Edition]<br>
 SCES50717;Mortal Kombat - Deadly Alliance<br>
 SLES50717;Mortal Kombat - Deadly Alliance<br>
 SLUS20423;Mortal Kombat - Deadly Alliance<br>
@@ -7124,7 +7125,7 @@ SLUS21101;Mortal Kombat - Deception [Premium Pack]<br>
 SCES53524;Mortal Kombat - Shaolin Monks<br>
 SLES53524;Mortal Kombat - Shaolin Monks<br>
 SLUS21087;Mortal Kombat - Shaolin Monks<br>
-SCAJ20032;Mosquito - Let's Go Hawaiian<br>
+SCAJ20032;Mosquito - Let’s Go Hawaiian<br>
 SCPS19101;Mosquito [PlayStation 2 The Best]<br>
 SLPS25243;Motion Gravure Series - Harumi Nemoto<br>
 SLPS25241;Motion Gravure Series - Hiroko Mori<br>
@@ -7189,9 +7190,9 @@ SLES50182;MTV Music Generator 2<br>
 SCES52404;MTV Music Generator 3<br>
 SLES52404;MTV Music Generator 3<br>
 SLUS20861;MTV Music Generator 3 - This is the Remix<br>
-SCES51189;MTV's Celebrity Deathmatch<br>
-SLES51189;MTV's Celebrity Deathmatch<br>
-SLUS20604;MTV's Celebrity Deathmatch<br>
+SCES51189;MTV’s Celebrity Deathmatch<br>
+SLES51189;MTV’s Celebrity Deathmatch<br>
+SLUS20604;MTV’s Celebrity Deathmatch<br>
 SCES52289;MTX Mototrax<br>
 SCES52290;MTX Mototrax<br>
 SLES52289;MTX Mototrax<br>
@@ -7205,7 +7206,7 @@ SLES52835;Mummy, The<br>
 SLUS21775;Mummy, The - Tomb of the Dragon Emperor<br>
 SCES52230;Muppets Party Cruise<br>
 SLES52230;Muppets Party Cruise<br>
-SLUS20635;Muppets Party Cruise, Jim Henson's<br>
+SLUS20635;Muppets Party Cruise, Jim Henson’s<br>
 SLPM55053;Murasaki no Honoo<br>
 SLPM55111;Murasaki no Honoo [Limited Edition]<br>
 SCES53521;Musashi - Samurai Legend<br>
@@ -7577,13 +7578,13 @@ SLES54323;Need for Speed - Carbon<br>
 SLES54324;Need for Speed - Carbon<br>
 SLPM66617;Need for Speed - Carbon<br>
 SLUS21493;Need for Speed - Carbon<br>
-SCES54402;Need for Speed - Carbon [Collector's Edition]<br>
-SCES54492;Need for Speed - Carbon [Collector's Edition]<br>
-SCES54493;Need for Speed - Carbon [Collector's Edition]<br>
-SLES54402;Need for Speed - Carbon [Collector's Edition]<br>
-SLES54492;Need for Speed - Carbon [Collector's Edition]<br>
-SLES54493;Need for Speed - Carbon [Collector's Edition]<br>
-SLUS21494;Need for Speed - Carbon [Collector's Edition]<br>
+SCES54402;Need for Speed - Carbon [Collector’s Edition]<br>
+SCES54492;Need for Speed - Carbon [Collector’s Edition]<br>
+SCES54493;Need for Speed - Carbon [Collector’s Edition]<br>
+SLES54402;Need for Speed - Carbon [Collector’s Edition]<br>
+SLES54492;Need for Speed - Carbon [Collector’s Edition]<br>
+SLES54493;Need for Speed - Carbon [Collector’s Edition]<br>
+SLUS21494;Need for Speed - Carbon [Collector’s Edition]<br>
 SLED54312;Need for Speed - Carbon [Demo]<br>
 SLUS29193;Need for Speed - Carbon [Demo]<br>
 SLPM66869;Need for Speed - Carbon [EA Best Hits]<br>
@@ -7654,7 +7655,7 @@ SLUS21708;NeoGeo Battle Coliseum<br>
 SLES54395;NeoGeo Battle Coliseum [Review]<br>
 SLUS21537;NeoGeo Fatal Fury Collection<br>
 SLPS25664;NeoGeo Online Collection - Garou Densetsu Battle Archives Vol.1<br>
-SLPS25503;NeoGeo Online Collection Vol.2 - Bakumatsu Roman - Gekka no Kenshi 1&2<br>
+SLPS25503;NeoGeo Online Collection Vol.2 - Bakumatsu Roman - Gekka no Kenshi 1&amp;2<br>
 SLPS25605;NeoGeo Online Collection Vol.3 - The King of Fighters - Orochi Collection<br>
 SLPS25535;NeoGeo Online Collection Vol.3 - The King of Fighters - Orochi Collection [Special Pack]<br>
 SLPM66763;Neon Genesis Evangelion - Battle Orchestra<br>
@@ -7676,7 +7677,7 @@ SLPS20190;Netsu Chu! Pro Yakyuu 2002<br>
 SLPM66861;Nettai Teikiatsu Otome<br>
 SLPM66860;Nettai Teikiatsu Otome [Limited Edition]<br>
 SLES51578;Network Access Disc [Original<br>
-SCES51578;Network Access Disc [Original, v4.02 & v4.03]<br>
+SCES51578;Network Access Disc [Original, v4.02 &amp; v4.03]<br>
 PBPX95517;Network Adapter StartUp Disc<br>
 SCUS97097;Network Adapter StartUp Disc<br>
 SCUS97862;Network Adapter StartUp Disc v2.0 [Beta]<br>
@@ -7807,12 +7808,12 @@ SLUS21284;Nicktoons Unite!<br>
 SLPM66936;Night Wizard - The Video Game - Denial of the World<br>
 SCES53192;Nightmare Before Christmas<br>
 SLPM65739;Nightmare Before Christmas<br>
-SLES53192;Nightmare Before Christmas, The - Tim Burton's<br>
+SLES53192;Nightmare Before Christmas, The - Tim Burton’s<br>
 SLPM66697;Nightmare Before Christmas, The [CapKore]<br>
-SLUS20860;Nightmare Before Christmas, Tim Burton's The - Oogie's Revenge<br>
+SLUS20860;Nightmare Before Christmas, Tim Burton’s The - Oogie’s Revenge<br>
 SLUS21071;Nightmare of Druaga<br>
 SLPS25377;Nightmare of Druaga, The - Fushigi no Dungeon<br>
-SLPM66926;NiGHTS into Dreams...<br>
+SLPM66926;NiGHTS into Dreams…<br>
 SCES52238;Nightshade<br>
 SLES52238;Nightshade<br>
 SLUS20810;Nightshade<br>
@@ -7872,10 +7873,10 @@ SLPM62225;Nobunaga no Yabou Arashi Seiki [with PowerUp Kit]<br>
 SLPM66539;Nobunaga no Yabou Online - Haten no Shou<br>
 SLPM65783;Nobunaga no Yabou Online - Tappi no Shou<br>
 SLPM62502;Nobunaga Senki<br>
-SLUS21868;Nobunaga's Ambition - Iron Triangle<br>
-SLUS21721;Nobunaga's Ambition - Rise to Power<br>
-SLPM65197;Nobunaga's Ambition Online<br>
-KOEI00012;Nobunaga's Ambition Online [Excellent Box]<br>
+SLUS21868;Nobunaga’s Ambition - Iron Triangle<br>
+SLUS21721;Nobunaga’s Ambition - Rise to Power<br>
+SLPM65197;Nobunaga’s Ambition Online<br>
+KOEI00012;Nobunaga’s Ambition Online [Excellent Box]<br>
 SLPS25780;Nodame Cantabile<br>
 SCES54311;Noddy and The Magic Book<br>
 SLES54311;Noddy and The Magic Book<br>
@@ -8275,9 +8276,9 @@ SLPM66501;Onimusha [Mega Hits]<br>
 SLPM74206;Onimusha [PlayStation 2 The Best]<br>
 SLPM65100;Onimusha 2<br>
 SLPM65101;Onimusha 2<br>
-SCES50978;Onimusha 2 - Samurai's Destiny<br>
-SLES50978;Onimusha 2 - Samurai's Destiny<br>
-SLUS20393;Onimusha 2 - Samurai's Destiny<br>
+SCES50978;Onimusha 2 - Samurai’s Destiny<br>
+SLES50978;Onimusha 2 - Samurai’s Destiny<br>
+SLUS20393;Onimusha 2 - Samurai’s Destiny<br>
 SLPM66504;Onimusha 2 [Mega Hits]<br>
 SLPM65413;Onimusha 3<br>
 SCES51914;Onimusha 3 - Demon Siege<br>
@@ -8315,10 +8316,10 @@ SCES50155;Operation Winback<br>
 SLES50155;Operation Winback<br>
 SCES54116;Operation Winback 2 - Project Poseidon<br>
 SLES54116;Operation Winback 2 - Project Poseidon<br>
-SCPS15038;Operator's Side<br>
-SCPS15039;Operator's Side<br>
-SCPS19214;Operator's Side [PlayStation 2 The Best]<br>
-SCPS19213;Operator's Side [PlayStation 2 The Best] [with Microphone]<br>
+SCPS15038;Operator’s Side<br>
+SCPS15039;Operator’s Side<br>
+SCPS19214;Operator’s Side [PlayStation 2 The Best]<br>
+SCPS19213;Operator’s Side [PlayStation 2 The Best] [with Microphone]<br>
 SLPS25767;Orange Honey - Boku wa Kimi ni Koishiteru<br>
 SLPS25859;Orange Honey - Boku wa Kimi ni Koishiteru [Best Version]<br>
 SLPS25766;Orange Honey - Boku wa Kimi ni Koishiteru [Limited Edition]<br>
@@ -8503,7 +8504,7 @@ SCKA20132;Persona 4<br>
 SLPM66978;Persona 4 [Konamistyle Special Edition]<br>
 SLPM74278;Persona 4 [PlayStation 2 the Best]<br>
 SLES54592;Petanque Pro<br>
-SLKA25337;Peter Jackson's King Kong - The Official Game of the Movie<br>
+SLKA25337;Peter Jackson’s King Kong - The Official Game of the Movie<br>
 SCES50526;Peter Pan<br>
 SLES50526;Peter Pan<br>
 SLES54684;Peter Pan<br>
@@ -8542,17 +8543,17 @@ SLPM55142;Pia Carrot e Youkoso!! G.O. Summer Fair [Best Version]<br>
 SLPM55102;Pia Carrot e Youkoso!! G.P. Gakuen Princess<br>
 SLPM69001;Picture Paradise Club [Trial Version]<br>
 SLPM69006;PictureParadise Club Vol.2<br>
-SCES51658;Piglet's Big Game<br>
-SCES51659;Piglet's Big Game<br>
-SCES51666;Piglet's Big Game<br>
-SCES51667;Piglet's Big Game<br>
-SCES51668;Piglet's Big Game<br>
-SLES51658;Piglet's Big Game<br>
-SLES51659;Piglet's Big Game<br>
-SLES51666;Piglet's Big Game<br>
-SLES51667;Piglet's Big Game<br>
-SLES51668;Piglet's Big Game<br>
-SLUS20659;Piglet's Big Game<br>
+SCES51658;Piglet’s Big Game<br>
+SCES51659;Piglet’s Big Game<br>
+SCES51666;Piglet’s Big Game<br>
+SCES51667;Piglet’s Big Game<br>
+SCES51668;Piglet’s Big Game<br>
+SLES51658;Piglet’s Big Game<br>
+SLES51659;Piglet’s Big Game<br>
+SLES51666;Piglet’s Big Game<br>
+SLES51667;Piglet’s Big Game<br>
+SLES51668;Piglet’s Big Game<br>
+SLUS20659;Piglet’s Big Game<br>
 SCES53099;Pilot Down - Behind Enemy Lines<br>
 SLES53099;Pilot Down - Behind Enemy Lines<br>
 SLPS20077;Pilot ni Narou! 2<br>
@@ -8581,10 +8582,10 @@ SLUS20365;Pirates - Legend of Black Kat<br>
 SLUS21478;Pirates - Legend of the Black Buccaneer<br>
 SCES50680;Pirates - The Legend of Black Kat<br>
 SLES50680;Pirates - The Legend of Black Kat<br>
-SLES54179;Pirates of the Caribbean - At World's End<br>
-SLPM66800;Pirates of the Caribbean - At World's End<br>
-SLUS21545;Pirates of the Caribbean - At World's End<br>
-SLUS21565;Pirates of the Caribbean - At World's End<br>
+SLES54179;Pirates of the Caribbean - At World’s End<br>
+SLPM66800;Pirates of the Caribbean - At World’s End<br>
+SLUS21545;Pirates of the Caribbean - At World’s End<br>
+SLUS21565;Pirates of the Caribbean - At World’s End<br>
 SCES54083;Pirates of the Caribbean - The Legend of Jack Sparrow<br>
 SCES54237;Pirates of the Caribbean - The Legend of Jack Sparrow<br>
 SLES54083;Pirates of the Caribbean - The Legend of Jack Sparrow<br>
@@ -8624,8 +8625,8 @@ SLES52752;Playboy - The Mansion<br>
 SLUS20988;Playboy - The Mansion<br>
 SCES50266;Playmobil - Hype - The Time Quest<br>
 SLES50266;Playmobil - Hype - The Time Quest<br>
-SLPM62332;PlayOnline Viewer - Tetra Master & Janhourou<br>
-SLPM62134;PlayOnline Viewer & Tetra Master [Beta]<br>
+SLPM62332;PlayOnline Viewer - Tetra Master &amp; Janhourou<br>
+SLPM62134;PlayOnline Viewer &amp; Tetra Master [Beta]<br>
 PBPX95205;Playstation 2 - Demo Disc 2000<br>
 SCED52225;PlayStation 2 Christmas Special 2003<br>
 SCUS97117;PlayStation 2 Demo Disc Version 2.1 [Need for Speed - Underground]<br>
@@ -8652,20 +8653,20 @@ SCUS97121;PlayStation Underground 4.3 [Disc2]<br>
 SCUS97144;PlayStation Underground 5.1<br>
 SCUS97529;PlayStation Underground Demo Disc - Holiday 2005 [MRated]<br>
 SCUS97528;PlayStation Underground Demo Disc - Holiday 2005 [TRated]<br>
-SCUS97120;PlayStation Underground Demo Disc 4.4 [Disc1&2]<br>
+SCUS97120;PlayStation Underground Demo Disc 4.4 [Disc1&amp;2]<br>
 SCUS97166;PlayStation Underground Holiday 2001<br>
 SCUS97455;PlayStation Underground Holiday 2004 [MRated]<br>
 SCUS97456;PlayStation Underground Holiday 2004 [TRated]<br>
 SCUS97206;PlayStation Underground Jampack Summer 2002<br>
 SCUS97216;PlayStation Underground Summer Sampler<br>
-SCES54140;Playwize Poker & Casino<br>
-SLES54140;Playwize Poker & Casino<br>
+SCES54140;Playwize Poker &amp; Casino<br>
+SLES54140;Playwize Poker &amp; Casino<br>
 SLPS25639;Plus Plum 2 Again<br>
 SLPS20323;Pochinya<br>
 SLPM55012;Poi! Hito Natsu no Keiken!?<br>
 SLPM55011;Poi! Hito Natsu no Keiken!? [Limited Edition]<br>
-SCPS15013;Poinie's Poin<br>
-SCPS55045;Poinie's Poin 3<br>
+SCPS15013;Poinie’s Poin<br>
+SCPS55045;Poinie’s Poin 3<br>
 SLPS25854;Poison Pink<br>
 SLES52779;Poker Masters<br>
 SCES52605;Polar Express<br>
@@ -8697,21 +8698,21 @@ SCES51825;Pop Idol<br>
 SLES51825;Pop Idol<br>
 SCES52062;Pop Star Academy<br>
 SLES52062;Pop Star Academy<br>
-SLPM62288;Pop'n Music - Best Hits<br>
-SLPM65770;Pop'n Music 10<br>
-SLPM66210;Pop'n Music 10 [Konami The Best]<br>
-SLPM65769;Pop'n Music 10 [with Pop'n Controller 2]<br>
-SLPM66065;Pop'n Music 11<br>
-SLPM66314;Pop'n Music 12 - Iroha<br>
-SLPM66533;Pop'n Music 13 - Carnival<br>
-SLPM66742;Pop'n Music 14 Fever<br>
-SLPM65208;Pop'n Music 7<br>
-SLPM66178;Pop'n Music 7 [Konami The Best]<br>
-SLPM65316;Pop'n Music 8<br>
-SLPM66179;Pop'n Music 8 [Konami The Best]<br>
-SLPM65508;Pop'n Music 9<br>
-SLPM66209;Pop'n Music 9 [Konami The Best]<br>
-SLPM62464;Pop'n Taisen Pazurudame Online<br>
+SLPM62288;Pop’n Music - Best Hits<br>
+SLPM65770;Pop’n Music 10<br>
+SLPM66210;Pop’n Music 10 [Konami The Best]<br>
+SLPM65769;Pop’n Music 10 [with Pop’n Controller 2]<br>
+SLPM66065;Pop’n Music 11<br>
+SLPM66314;Pop’n Music 12 - Iroha<br>
+SLPM66533;Pop’n Music 13 - Carnival<br>
+SLPM66742;Pop’n Music 14 Fever<br>
+SLPM65208;Pop’n Music 7<br>
+SLPM66178;Pop’n Music 7 [Konami The Best]<br>
+SLPM65316;Pop’n Music 8<br>
+SLPM66179;Pop’n Music 8 [Konami The Best]<br>
+SLPM65508;Pop’n Music 9<br>
+SLPM66209;Pop’n Music 9 [Konami The Best]<br>
+SLPM62464;Pop’n Taisen Pazurudame Online<br>
 SLUS21768;PopCap Hits Vol.2<br>
 SLUS21710;PopCap Hits Volume 1<br>
 SCPS15027;PoPoLoCrois - Hajimari no Bouken<br>
@@ -8784,7 +8785,7 @@ PCPX96611;PrePre 2 Volume 1 - 2001 April<br>
 PCPX96641;PrePre 2 Volume 10 - 2004 April<br>
 PCPX96646;PrePre 2 Volume 11 - 2004 August<br>
 PCPX96655;PrePre 2 Volume 12 - 2004 December<br>
-PCPX96656;PrePre 2 Volume 12 - 2004 December - PSP Movie Collection & CM Collection<br>
+PCPX96656;PrePre 2 Volume 12 - 2004 December - PSP Movie Collection &amp; CM Collection<br>
 PCPX96616;PrePre 2 Volume 2 - 2001 August<br>
 PCPX96622;PrePre 2 Volume 3 - 2001 December<br>
 PCPX96625;PrePre 2 Volume 4 - 2002 April<br>
@@ -8848,7 +8849,7 @@ SLPM65327;Prince of Tennis - Smash Hit! [Limited Edition]<br>
 SLPM65454;Prince of Tennis - Smash Hit! 2<br>
 SLPM65451;Prince of Tennis - Smash Hit! 2 [First Limited Edition]<br>
 SLPM65678;Prince of Tennis - Smash Hit! 2 [Konami The Best]<br>
-SLPM65370;Prince of Tennis - Sweat & Tears 2<br>
+SLPM65370;Prince of Tennis - Sweat &amp; Tears 2<br>
 SLPM65679;Prince of Tennis - Sweat 2 [Konami The Best]<br>
 SLPM66642;Prince of Tennis, The - Card Hunter [First Print Limited Edition]<br>
 SLPM66669;Prince of Tennis, The - Card Hunter [First Print Limited Edition]<br>
@@ -8993,14 +8994,14 @@ SLES52702;PsiOps - The Mindgate Conspiracy<br>
 SLES52703;PsiOps - The Mindgate Conspiracy<br>
 SLPM66020;PsiOps - The Mindgate Conspiracy<br>
 SLUS20688;PsiOps - The Mindgate Conspiracy<br>
-SCAJ10009;Psikyo Shooting Collection Vol.1 - Strikers 1&2<br>
-SLPM62515;Psikyo Shooting Collection Vol.1 - Strikers 1945 1&2<br>
-SLPM62653;Psikyo Shooting Collection Vol.1 - Strikers 1945 1&2 [Taito The Best]<br>
-SLPM62563;Psikyo Shooting Collection Vol.2 - Sengoku Ace & Sengoku Blade<br>
-SLPM62686;Psikyo Shooting Collection Vol.2 - Sengoku Ace & Sengoku Blade [Taito The Best]<br>
+SCAJ10009;Psikyo Shooting Collection Vol.1 - Strikers 1&amp;2<br>
+SLPM62515;Psikyo Shooting Collection Vol.1 - Strikers 1945 1&amp;2<br>
+SLPM62653;Psikyo Shooting Collection Vol.1 - Strikers 1945 1&amp;2 [Taito The Best]<br>
+SLPM62563;Psikyo Shooting Collection Vol.2 - Sengoku Ace &amp; Sengoku Blade<br>
+SLPM62686;Psikyo Shooting Collection Vol.2 - Sengoku Ace &amp; Sengoku Blade [Taito The Best]<br>
 TCPS10098;Psikyo Shooting Collection Vol.2 - Sengoku Ace + Sengoku Blade<br>
-SLPM62593;Psikyo Shooting Collection Vol.3 - Sol Divide & Dragon Blaze<br>
-TCPS10104;Psikyo Shooting Collection Vol.3 - Sol Divide & Dragon Blaze<br>
+SLPM62593;Psikyo Shooting Collection Vol.3 - Sol Divide &amp; Dragon Blaze<br>
+TCPS10104;Psikyo Shooting Collection Vol.3 - Sol Divide &amp; Dragon Blaze<br>
 SLPM66235;Psychic Force Complete<br>
 TCPS10132;Psychic Force Complete<br>
 TCPS10136;Psychic Force Complete [with 3 Figures]<br>
@@ -9042,7 +9043,7 @@ SLPM74210;Puyo Puyo Fever [PlayStation 2 The Best]<br>
 SLPM66104;Puyo Puyo Fever 2<br>
 SLPM62779;Puyo Puyo! [Special Price]<br>
 SLPM62754;Puyo Puyo! 15th Anniversary<br>
-SLUS21339;Puzzle Collection - Crosswords & More!<br>
+SLUS21339;Puzzle Collection - Crosswords &amp; More!<br>
 SLES53193;Puzzle Party - 10 Games<br>
 SLES54995;Puzzle Quest - Challenge of the Warlords<br>
 SLUS21692;Puzzle Quest - Challenge of the Warlords<br>
@@ -9068,7 +9069,7 @@ SCES53748;Quest for Sleeping Beauty<br>
 SLES53748;Quest for Sleeping Beauty<br>
 SCES50496;Qui Veut Gagner des Millions<br>
 SLES50496;Qui Veut Gagner des Millions<br>
-SLPM66818;Quiz & Variety SukuSuku Inufuku 2 - Motto SukuSuku<br>
+SLPM66818;Quiz &amp; Variety SukuSuku Inufuku 2 - Motto SukuSuku<br>
 SCES52309;R - Racing<br>
 SLES52309;R - Racing<br>
 SCAJ20048;R - Racing Evolution<br>
@@ -9085,7 +9086,7 @@ SLUS29025;R.A.D. - Robot Alchemic Drive [Demo]<br>
 SCES55661;RA.ONE - The Game<br>
 SLPM62153;Racing Construction - Mareru Tsukeru Hahiiru Ore - Dead Heat<br>
 SLPM66043;Racing Game - Chuui!<br>
-SLPM66703;Racing Game - Chuui!!!! [Konami the Best]<br>
+SLPM66703;Racing Game - Chuui!!! [Konami the Best]<br>
 SCES51633;Racing Simulation 3<br>
 SLES51633;Racing Simulation 3<br>
 SCAJ20118;Radiata Stories<br>
@@ -9128,7 +9129,7 @@ SCES50997;Rally Fusion - Race of Champions<br>
 SLES50997;Rally Fusion - Race of Champions<br>
 SLUS20361;Rally Fusion - Race of Champions<br>
 SLPS20246;Rally Shox<br>
-SLPM62737;Rally Shox & Freestyle Motorcross [EA Best Hits]<br>
+SLPM62737;Rally Shox &amp; Freestyle Motorcross [EA Best Hits]<br>
 SCES53800;Rampage - Total Destruction<br>
 SLES53800;Rampage - Total Destruction<br>
 SLUS21323;Rampage - Total Destruction<br>
@@ -9147,47 +9148,47 @@ SCUS97487;Ratchet - Deadlocked [Beta]<br>
 SCUS97485;Ratchet - Deadlocked [Demo]<br>
 SCES53285;Ratchet - Gladiator<br>
 SLES53285;Ratchet - Gladiator<br>
-PBPX95516;Ratchet & Clank<br>
-SCED51075;Ratchet & Clank<br>
-SCES50916;Ratchet & Clank<br>
-SCKA20120;Ratchet & Clank<br>
-SCPS15037;Ratchet & Clank<br>
-SCUS97199;Ratchet & Clank<br>
-SLES50916;Ratchet & Clank<br>
-SCPS15099;Ratchet & Clank - Giga Battle<br>
-SCUS97268;Ratchet & Clank - Going Commando<br>
-SCUS97513;Ratchet & Clank - Going Commando [Greatest Hits]<br>
-SCPS15120;Ratchet & Clank - Size Matters<br>
-SCUS97615;Ratchet & Clank - Size Matters<br>
-SCUS97411;Ratchet & Clank - Up Your Arsenal [Demo]<br>
-SCUS97413;Ratchet & Clank - Up Your Arsenal [Public Beta v1.0]<br>
-SCUS97209;Ratchet & Clank [E3 Demo]<br>
-SCUS97240;Ratchet & Clank [EB Games Demo]<br>
-SCPS19211;Ratchet & Clank [PlayStation 2 The Best]<br>
-SCPS19310;Ratchet & Clank [PlayStation 2 The Best]<br>
-SCPS19316;Ratchet & Clank [PlayStation 2 The Best]<br>
-SCKA20011;Ratchet & Clank 2<br>
-SCPS15056;Ratchet & Clank 2<br>
-SCUS97322;Ratchet & Clank 2 - Going Commando [Demo]<br>
-SCUS97381;Ratchet & Clank 2 - Going Commando [GameStop Demo]<br>
-SCPS19317;Ratchet & Clank 2 - Going Commando [PlayStation 2 The Best]<br>
-SCUS97323;Ratchet & Clank 2 - Going Commando [Retail Employees Demo]<br>
-SCUS97374;Ratchet & Clank 2 - Going Commando & Jak II [Demo]<br>
-SCES51607;Ratchet & Clank 2 - Locked & Loaded<br>
-SLES51607;Ratchet & Clank 2 - Locked & Loaded<br>
-SCPS19302;Ratchet & Clank 2 [PlayStation 2 The Best]<br>
-SCES52456;Ratchet & Clank 3<br>
-SCKA20037;Ratchet & Clank 3<br>
-SCPS15084;Ratchet & Clank 3<br>
-SLES52456;Ratchet & Clank 3<br>
-TCES52456;Ratchet & Clank 3<br>
-SCAJ20109;Ratchet & Clank 3 - Up your Arsenal<br>
-SCPS19309;Ratchet & Clank 3 - Up Your Arsenal [PlayStation 2 The Best]<br>
-SCED52848;Ratchet & Clank 3 + Sly 2 - Band of Thieves<br>
-SCPS15100;Ratchet & Clank 4th - GiriGiri Ginga no Giga Battle<br>
-SCAJ20157;Ratchet & Clank 4th - GiriGiri Gingano Gigabattle<br>
-SCPS19321;Ratchet & Clank 4th - GiriGiri Gingano GigaBattle [PlayStation 2 The Best]<br>
-SCPS19328;Ratchet & Clank 4th Girigiri Gingano Gigabattle [PlayStation 2 the Best - Reprint]<br>
+PBPX95516;Ratchet &amp; Clank<br>
+SCED51075;Ratchet &amp; Clank<br>
+SCES50916;Ratchet &amp; Clank<br>
+SCKA20120;Ratchet &amp; Clank<br>
+SCPS15037;Ratchet &amp; Clank<br>
+SCUS97199;Ratchet &amp; Clank<br>
+SLES50916;Ratchet &amp; Clank<br>
+SCPS15099;Ratchet &amp; Clank - Giga Battle<br>
+SCUS97268;Ratchet &amp; Clank - Going Commando<br>
+SCUS97513;Ratchet &amp; Clank - Going Commando [Greatest Hits]<br>
+SCPS15120;Ratchet &amp; Clank - Size Matters<br>
+SCUS97615;Ratchet &amp; Clank - Size Matters<br>
+SCUS97411;Ratchet &amp; Clank - Up Your Arsenal [Demo]<br>
+SCUS97413;Ratchet &amp; Clank - Up Your Arsenal [Public Beta v1.0]<br>
+SCUS97209;Ratchet &amp; Clank [E3 Demo]<br>
+SCUS97240;Ratchet &amp; Clank [EB Games Demo]<br>
+SCPS19211;Ratchet &amp; Clank [PlayStation 2 The Best]<br>
+SCPS19310;Ratchet &amp; Clank [PlayStation 2 The Best]<br>
+SCPS19316;Ratchet &amp; Clank [PlayStation 2 The Best]<br>
+SCKA20011;Ratchet &amp; Clank 2<br>
+SCPS15056;Ratchet &amp; Clank 2<br>
+SCUS97322;Ratchet &amp; Clank 2 - Going Commando [Demo]<br>
+SCUS97381;Ratchet &amp; Clank 2 - Going Commando [GameStop Demo]<br>
+SCPS19317;Ratchet &amp; Clank 2 - Going Commando [PlayStation 2 The Best]<br>
+SCUS97323;Ratchet &amp; Clank 2 - Going Commando [Retail Employees Demo]<br>
+SCUS97374;Ratchet &amp; Clank 2 - Going Commando &amp; Jak II [Demo]<br>
+SCES51607;Ratchet &amp; Clank 2 - Locked &amp; Loaded<br>
+SLES51607;Ratchet &amp; Clank 2 - Locked &amp; Loaded<br>
+SCPS19302;Ratchet &amp; Clank 2 [PlayStation 2 The Best]<br>
+SCES52456;Ratchet &amp; Clank 3<br>
+SCKA20037;Ratchet &amp; Clank 3<br>
+SCPS15084;Ratchet &amp; Clank 3<br>
+SLES52456;Ratchet &amp; Clank 3<br>
+TCES52456;Ratchet &amp; Clank 3<br>
+SCAJ20109;Ratchet &amp; Clank 3 - Up your Arsenal<br>
+SCPS19309;Ratchet &amp; Clank 3 - Up Your Arsenal [PlayStation 2 The Best]<br>
+SCED52848;Ratchet &amp; Clank 3 + Sly 2 - Band of Thieves<br>
+SCPS15100;Ratchet &amp; Clank 4th - GiriGiri Ginga no Giga Battle<br>
+SCAJ20157;Ratchet &amp; Clank 4th - GiriGiri Gingano Gigabattle<br>
+SCPS19321;Ratchet &amp; Clank 4th - GiriGiri Gingano GigaBattle [PlayStation 2 The Best]<br>
+SCPS19328;Ratchet &amp; Clank 4th Girigiri Gingano Gigabattle [PlayStation 2 the Best - Reprint]<br>
 SCAJ20001;Ratchet and Clank<br>
 SCUS97353;Ratchet and Clank - Up Your Arsenal<br>
 SCUS97518;Ratchet and Clank - Up Your Arsenal [Greatest Hits]<br>
@@ -9393,7 +9394,7 @@ SLPM65007;Roadsters Trophy 2000<br>
 SCES51946;Robin Hood - Defender of the Crown<br>
 SLES51946;Robin Hood - Defender of the Crown<br>
 SLUS20723;Robin Hood - Defender of the Crown<br>
-SLES54125;Robin Hood's Quest<br>
+SLES54125;Robin Hood’s Quest<br>
 SCES51374;RoboCop<br>
 SLES51374;RoboCop<br>
 SLPM62321;Robocop<br>
@@ -9426,7 +9427,7 @@ SLUS21830;Rock Band - Track Pack Vol.2<br>
 SLUS21800;Rock Band 2<br>
 SLES53961;Rock N Roll Adventures<br>
 SLUS21802;Rock University presents The Naked Brothers - The Videogame<br>
-SLPS25005;Rock'n Mega Stage<br>
+SLPS25005;Rock’n Mega Stage<br>
 SCES51188;Rocket Power - Beach Bandits<br>
 SLES51188;Rocket Power - Beach Bandits<br>
 SLUS20473;Rocket Power - Beach Bandits<br>
@@ -9437,7 +9438,7 @@ SLKA25115;Rockman X7<br>
 SLPM65331;RockMan X7<br>
 SLKA25222;Rockman X8<br>
 SLPM65730;RockMan X8<br>
-SLUS20526;RockSteady ~~UNRELEASED~~<br>
+SLUS20526;RockSteady <s>UNRELEASED</s><br>
 SCES51208;Rocky<br>
 SLES51208;Rocky<br>
 SLPM62402;Rocky<br>
@@ -9454,7 +9455,7 @@ SCES54552;Rogue Galaxy<br>
 SCPS15102;Rogue Galaxy<br>
 SCUS97490;Rogue Galaxy<br>
 SCUS97572;Rogue Galaxy [Demo]<br>
-SCPS19254;Rogue Galaxy [Director's Cut] [PlayStation 2 the Best]<br>
+SCPS19254;Rogue Galaxy [Director’s Cut] [PlayStation 2 the Best]<br>
 SCPS17013;Rogue Galaxy [Directors Cut]<br>
 SLPM66736;Rogue Hearts Dungeon<br>
 SCES52002;Rogue Ops<br>
@@ -9831,15 +9832,15 @@ SLES54183;Scarface - The World is Yours<br>
 SLES54184;Scarface - The World is Yours<br>
 SLES54271;Scarface - The World is Yours<br>
 SLUS21111;Scarface - The World is Yours<br>
-SLUS21492;Scarface [Collector's Edition]<br>
+SLUS21492;Scarface [Collector’s Edition]<br>
 SLPM55079;Scarlett - Nichijou no Kyoukaisen<br>
 SLPM55075;Scarlett - Nichijou no Kyoukaisen [DX Pack]<br>
 SCED51187;SCEE Catalogue Video<br>
 SCED51278;SCEE Catalogue Video 3+<br>
 SCED52970;SCEE Hits Demo<br>
 SLPM67015;School Days LxH<br>
-SLPM65364;School Heaven - Boy's Love Scramble!<br>
-SLPS25282;School Heaven - Boy's Love Scramble!<br>
+SLPM65364;School Heaven - Boy’s Love Scramble!<br>
+SLPS25282;School Heaven - Boy’s Love Scramble!<br>
 SLPM62743;School Heaven Okawari [The Best]<br>
 SLPM66641;School Love<br>
 SLPM66612;School Love [Limited Edition]<br>
@@ -9886,7 +9887,7 @@ SLPS25960;SD Gundam G Generation Spirits [Gundam 30th Anniversary Collection]<br
 SLPS25941;SD Gundam G Generation Wars<br>
 SLPM62079;SePa 2001<br>
 SLUS21741;Sea Monsters - A Prehistoric Adventure<br>
-SLUS21289;Sea World - Shamu's Big Adventure<br>
+SLUS21289;Sea World - Shamu’s Big Adventure<br>
 SLPS25064;SeaMan<br>
 SLPS25066;Seaman - Kindan no Pet - Gaze Hakushi no Jikken Shima<br>
 SLPS25065;Seaman - Kindan no Pet - Gaze Hakushi no Jikken Shima [First Print Limited Edition with Microphone]<br>
@@ -9923,8 +9924,8 @@ SLUS20762;Secret Weapons Over Normandy<br>
 SCES51715;Seed<br>
 SLPS20144;Seed, The<br>
 SLES51715;Seed, The - War Zone<br>
-SCES51603;Seek & Destroy<br>
-SLES51603;Seek & Destroy<br>
+SCES51603;Seek &amp; Destroy<br>
+SLES51603;Seek &amp; Destroy<br>
 SLPM62362;Sega Ages 2500 Series Vol.01 - Phantasy Star<br>
 SLPM62452;Sega Ages 2500 Series Vol.01 - Phantasy Star - Generation:1<br>
 SLPM62367;Sega Ages 2500 Series Vol.01 - Phantasy Star [Limited Edition]<br>
@@ -9935,7 +9936,7 @@ SLPM62668;Sega Ages 2500 Series Vol.03 - Fantasy Zone<br>
 SLPM62384;Sega Ages 2500 Series Vol.04 - Space Harrier<br>
 SLPM62385;Sega Ages 2500 Series Vol.05 - Golden Axe<br>
 SLPM62670;Sega Ages 2500 Series Vol.05 - Golden Axe<br>
-SLPM62671;Sega Ages 2500 Series Vol.06 - Bonanza Bros. & TantR<br>
+SLPM62671;Sega Ages 2500 Series Vol.06 - Bonanza Bros. &amp; TantR<br>
 SLPM62433;Sega Ages 2500 Series Vol.06 - Bonanza Brothers<br>
 SLPM62425;Sega Ages 2500 Series Vol.07 - Columns<br>
 SLPM62443;Sega Ages 2500 Series Vol.08 - Virtua Racing<br>
@@ -9956,7 +9957,7 @@ SLPM62553;Sega Ages 2500 Series Vol.17 - Phantasy Star Generation 2<br>
 SLPM65778;Sega Ages 2500 Series Vol.18 - Dragon Force<br>
 SLPM62606;Sega Ages 2500 Series Vol.19 - Fighting Vipers<br>
 SLPM62691;Sega Ages 2500 Series Vol.20 - Space Harrier Collection<br>
-SLPM62692;Sega Ages 2500 Series Vol.21 - SDI & Quartet<br>
+SLPM62692;Sega Ages 2500 Series Vol.21 - SDI &amp; Quartet<br>
 SLPM62708;Sega Ages 2500 Series Vol.22 - Advanced Daisenryaku - Doitsu Dengeki Sakusen<br>
 SLPM62709;Sega Ages 2500 Series Vol.23 - Sega Memorial Selection<br>
 SLPM62687;Sega Ages 2500 Series Vol.24 - Last Bronx<br>
@@ -10045,7 +10046,7 @@ SLAJ25084;Sengoku Musou 2 - Empires<br>
 SLPM74280;Sengoku Musou 2 [PlayStation 2 the Best Reprint]<br>
 SLPM74247;Sengoku Musou 2 [PlayStation 2 the Best]<br>
 KOEI00065;Sengoku Musou 2 [Treasure Box]<br>
-SLPM62768;Sengoku Musou 2 & Sengoku Musou 2 - Empires Saikyou Data<br>
+SLPM62768;Sengoku Musou 2 &amp; Sengoku Musou 2 - Empires Saikyou Data<br>
 SLPM66542;Sengoku Musou 2 Empires<br>
 SLPM74284;Sengoku Musou 2 Empires [PlayStation 2 the Best Reprint]<br>
 SLPM74266;Sengoku Musou 2 Empires [PlayStation 2 the Best]<br>
@@ -10100,10 +10101,10 @@ SLPS25334;Shadow Hearts 2<br>
 SLUS21041;Shadow Hearts 2 - Covenant [Disc 1]<br>
 SLUS21044;Shadow Hearts 2 - Covenant [Disc 2]<br>
 SLPS25317;Shadow Hearts 2 [Deluxe Pack]<br>
-SLPS73214;Shadow Hearts 2 [Director's Cut] [PlayStation 2 The Best]<br>
+SLPS73214;Shadow Hearts 2 [Director’s Cut] [PlayStation 2 The Best]<br>
 SLPM60214;Shadow Hearts II<br>
 SLPM60226;Shadow Hearts II<br>
-SLPM73214;Shadow Hearts II - Director's Cut [PlayStation 2 the Best]<br>
+SLPM73214;Shadow Hearts II - Director’s Cut [PlayStation 2 the Best]<br>
 SLUS20413;Shadow Man - Second Coming<br>
 SCES50446;Shadow Man 2 - The Second Coming<br>
 SCES50608;Shadow Man 2 - The Second Coming<br>
@@ -10140,8 +10141,8 @@ SLPS25599;Shakugan no Shana<br>
 SLES53353;Shaman King - Power of Spirit<br>
 SLUS20953;Shaman King - Power of Spirit<br>
 SLPS25359;Shaman King Funbari Spirits<br>
-SCES53804;Shamu's Deep Sea Adventures<br>
-SLES53804;Shamu's Deep Sea Adventures<br>
+SCES53804;Shamu’s Deep Sea Adventures<br>
+SLES53804;Shamu’s Deep Sea Adventures<br>
 SLPS20241;Shanghai - Sangoku Pai Tatagi<br>
 SLPS20403;Shanghai - Sangoku Pai Tatagi [Super Value 2800]<br>
 SLPS20030;Shanghai - The Four Elements<br>
@@ -10156,20 +10157,20 @@ SLES52539;Shark Tale<br>
 SLES52915;Shark Tale<br>
 SLPM65901;Shark Tale<br>
 SLUS20925;Shark Tale<br>
-SCES50400;Shaun Palmer's Pro Snowboarder<br>
-SCES50401;Shaun Palmer's Pro Snowboarder<br>
-SCES50402;Shaun Palmer's Pro Snowboarder<br>
-SLES50400;Shaun Palmer's Pro Snowboarder<br>
-SLES50401;Shaun Palmer's Pro Snowboarder<br>
-SLES50402;Shaun Palmer's Pro Snowboarder<br>
-SLPM65198;Shaun Palmer's Pro Snowboarder<br>
-SLUS20199;Shaun Palmer's Pro Snowboarder<br>
+SCES50400;Shaun Palmer’s Pro Snowboarder<br>
+SCES50401;Shaun Palmer’s Pro Snowboarder<br>
+SCES50402;Shaun Palmer’s Pro Snowboarder<br>
+SLES50400;Shaun Palmer’s Pro Snowboarder<br>
+SLES50401;Shaun Palmer’s Pro Snowboarder<br>
+SLES50402;Shaun Palmer’s Pro Snowboarder<br>
+SLPM65198;Shaun Palmer’s Pro Snowboarder<br>
+SLUS20199;Shaun Palmer’s Pro Snowboarder<br>
 SLUS21853;Shaun White Snowboarding<br>
 SCES51981;ShellShock - Nam '67<br>
 SCES51982;ShellShock - Nam '67<br>
 SLES51981;ShellShock - Nam '67<br>
-SLES51982;ShellShock - Nam '67<br>
-SLUS20828;ShellShock - Nam '67<br>
+SLES51982;ShellShock - Nam ‘67<br>
+SLUS20828;ShellShock - Nam ‘67<br>
 SCPS11029;Shibai Michi [USB Mic]<br>
 SCPS11030;Shibai Muchi [with Microphone]<br>
 SLUS21040;Shield, The<br>
@@ -10217,8 +10218,8 @@ SCES54555;Shin Megami Tensei - Digital Devil Saga 2<br>
 SLES54555;Shin Megami Tensei - Digital Devil Saga 2<br>
 SLUS21152;Shin Megami Tensei - Digital Devil Saga 2<br>
 SLUS28062;Shin Megami Tensei - Digital Devil Saga 2 [Trade Demo]<br>
-SCES53363;Shin Megami Tensei - Lucifer's Call<br>
-SLES53363;Shin Megami Tensei - Lucifer's Call<br>
+SCES53363;Shin Megami Tensei - Lucifer’s Call<br>
+SLES53363;Shin Megami Tensei - Lucifer’s Call<br>
 SLUS20911;Shin Megami Tensei - Nocturne<br>
 SLUS28045;Shin Megami Tensei - Nocturne [Trade Demo]<br>
 SLES55018;Shin Megami Tensei - Persona 3<br>
@@ -10252,9 +10253,9 @@ SLPM65170;Shin Sangoku Musou 2 - Mushouden<br>
 SLPM66096;Shin Sangoku Musou 2 - Mushouden [Koei Selection Series]<br>
 SLPM66094;Shin Sangoku Musou 2 [Koei Selection Series]<br>
 SLPM66505;Shin Sangoku Musou 2 [Mega Hits]<br>
-SLPM62331;Shin Sangoku Musou 2 & Moushouden Saikyou Data<br>
-SLPM65263;Shin Sangoku Musou 2 & Shin Sangoku Musou 2 Mushouden [Koei Mega Pack] [Disc 1]<br>
-SLPM65264;Shin Sangoku Musou 2 & Shin Sangoku Musou 2 Mushouden [Koei Mega Pack] [Disc 2]<br>
+SLPM62331;Shin Sangoku Musou 2 &amp; Moushouden Saikyou Data<br>
+SLPM65263;Shin Sangoku Musou 2 &amp; Shin Sangoku Musou 2 Mushouden [Koei Mega Pack] [Disc 1]<br>
+SLPM65264;Shin Sangoku Musou 2 &amp; Shin Sangoku Musou 2 Mushouden [Koei Mega Pack] [Disc 2]<br>
 SLPM65720;Shin Sangoku Musou 2 Mushouden [Koei the Best]<br>
 SLPM65171;SHIN SANGOKU MUSOU 2+2 MUSHOUDEN [PREMIUM PACK] [2 DISCS]<br>
 SLAJ25011;Shin Sangoku Musou 3<br>
@@ -10277,7 +10278,7 @@ SLPM65251;Shin Sangoku Musou 3 [Treasure Box]<br>
 SLPM66658;Shin Sangoku Musou 3 Empires [Koei Selection]<br>
 KOEI00009;Shin Sangoku Musou 3 Empires [Super Premium Box]<br>
 KOEI00008;Shin Sangoku Musou 3 Empires [with Mushouden Premium Box]<br>
-SLPM62498;Shin Sangoku Musou 3 Empires & Mushouden Premium Box<br>
+SLPM62498;Shin Sangoku Musou 3 Empires &amp; Mushouden Premium Box<br>
 SLPM66657;Shin Sangoku Musou 3 Mushoden [Koei Selection]<br>
 SLKA25289;Shin Sangoku Musou 4<br>
 SLPM65890;Shin Sangoku Musou 4<br>
@@ -10292,7 +10293,7 @@ SLAJ25092;Shin Sangoku Musou 4 [PlayStation 2 The Best]<br>
 SLPM74236;Shin Sangoku Musou 4 [PlayStation 2 The Best]<br>
 KOEI00027;Shin Sangoku Musou 4 [Treasure Box]<br>
 SLPM62592;Shin Sangoku Musou 4 [Treasure Box]<br>
-SLPM62728;Shin Sangoku Musou 4 & Shin Sangoku Musou 4 - Moushouden Saikyou Data<br>
+SLPM62728;Shin Sangoku Musou 4 &amp; Shin Sangoku Musou 4 - Moushouden Saikyou Data<br>
 SLPM55048;Shin Sangoku Musou 4 Empires [Koei the Best]<br>
 SLPM74283;Shin Sangoku Musou 4 Empires [PlayStation 2 the Best]<br>
 KOEI00069;Shin Sangoku Musou 4 Empires [Premium Box]<br>
@@ -10334,9 +10335,9 @@ SLPM66715;Shinki Gensou Spectral Souls II [IF Collection]<br>
 SLPS20380;Shinkon Gattai Gondannar!!<br>
 SLPM55270;Shinkyoku Soukai Polyphonica - After School<br>
 SLPM66743;Shinkyouku Soukai Polyphonica<br>
-SLPM55095;Shinkyouku Soukai Polyphonica - The Black ~Episode 1&2 CS Edition~<br>
+SLPM55095;Shinkyouku Soukai Polyphonica - The Black ~Episode 1&amp;2 CS Edition~<br>
 SLPM66977;Shinkyouku Soukai Polyphonica 04 Hanashi Full Pack<br>
-SLPM66909;Shinkyouku Soukai Polyphonica 3&4 Hanashi Kanketsuhen<br>
+SLPM66909;Shinkyouku Soukai Polyphonica 3&amp;4 Hanashi Kanketsuhen<br>
 SCAJ25002;Shinobi<br>
 SCED51601;Shinobi<br>
 SCES51428;Shinobi<br>
@@ -10380,7 +10381,7 @@ SLPM66150;Shirogane no Torikago<br>
 SLPM66149;Shirogane no Torikago [Limited Edition]<br>
 SLPS20252;Shogi World Champion Gekihashi 2<br>
 SLPS20326;Shogi World Champion Gekihashi 2 [Mycom Best]<br>
-SLES53400;Shogun's Blade<br>
+SLES53400;Shogun’s Blade<br>
 SLPM62726;Shooting Love - Trizeal<br>
 SLUS21857;Short Track Racing - Trading Paint<br>
 SLPM66390;Shoubi no Ki ni Shoubi no Hanasaku - Das Versprechen<br>
@@ -10406,8 +10407,8 @@ SCES51251;Shox - Rally Reinvented<br>
 SLES51144;Shox - Rally Reinvented<br>
 SLES51250;Shox - Rally Reinvented<br>
 SLES51251;Shox - Rally Reinvented<br>
-SCES54553;Shrek - Smash 'n Crash Racing<br>
-SLES54553;Shrek - Smash 'n Crash Racing<br>
+SCES54553;Shrek - Smash ‘n Crash Racing<br>
+SLES54553;Shrek - Smash ‘n Crash Racing<br>
 SCES51382;Shrek - Super Party<br>
 SLES51382;Shrek - Super Party<br>
 SLUS20516;Shrek - Super Party<br>
@@ -10434,8 +10435,8 @@ SCES53751;Shrek Superslam<br>
 SLES53751;Shrek Superslam<br>
 SLUS21197;Shrek Superslam<br>
 SLUS21454;Shrek the Third<br>
-SLES55329;Shrek's Carnival Craze<br>
-SLUS21790;Shrek's Carnival Craze<br>
+SLES55329;Shrek’s Carnival Craze<br>
+SLUS21790;Shrek’s Carnival Craze<br>
 SLPM66134;Shuffle! On the Stage<br>
 SLPM66133;SHUFFLE! ON THE STAGE [DELUXE PACK]<br>
 SLPM66806;Shuffle! On the Stage [Kadokawa the Best]<br>
@@ -10466,8 +10467,8 @@ SCES50382;Silent Hill 2<br>
 SLES50382;Silent Hill 2<br>
 SLPM65051;Silent Hill 2<br>
 SLUS20228;Silent Hill 2<br>
-SCES51156;Silent Hill 2 - Director's Cut<br>
-SLES51156;Silent Hill 2 - Director's Cut<br>
+SCES51156;Silent Hill 2 - Director’s Cut<br>
+SLES51156;Silent Hill 2 - Director’s Cut<br>
 SLPM65098;Silent Hill 2 - Saigo no Uta<br>
 SLPM65341;Silent Hill 2 - Saigo No Uta [Konami The Best]<br>
 SLPM65631;Silent Hill 2 [Konami The Best]<br>
@@ -10512,16 +10513,16 @@ SLPM62174;Simple 2000 Honkaku Shikou Series Vol.3 - The Chess<br>
 SLPM62396;Simple 2000 Honkaku Shikou Series Vol.6 - The Card - Blackjack, Daifugou, Draw Poker, Speed, Page One, etc.<br>
 SLPM62179;SIMPLE 2000 HONKAKU SHIKOU VOL.002 - THE IGO<br>
 SLPM62397;Simple 2000 Honkaku Shikou Vol.5 - Kiryoku Kentei<br>
-SLPM62636;Simple 2000 Series 2in1 Vol.1 - The Tennis & The Snowboard [Disc 1]<br>
-SLPM62637;Simple 2000 Series 2in1 Vol.1 - The Tennis & The Snowboard [Disc 2]<br>
-SLPM62633;Simple 2000 Series 2in1 Vol.2 - The Bass Fishing & The Bowling Hyper [Disc 1]<br>
-SLPM62634;Simple 2000 Series 2in1 Vol.2 - The Bass Fishing & The Bowling Hyper [Disc 2]<br>
-SLPM62631;Simple 2000 Series 2in1 Vol.3 - The Puzzle Collection 2000 Toi & The Touyou Sandai Senjitsu Fusui, Seimeidanhan, Ekisen [Disc 1]<br>
-SLPM62632;Simple 2000 Series 2in1 Vol.3 - The Puzzle Collection 2000 Toi & The Touyou Sandai Senjitsu Fusui, Seimeidanhan, Ekisen [Disc 2]<br>
-SLPM62664;Simple 2000 Series 2in1 Vol.4 - The Bushidou & The Sniper 2 [Disc 1]<br>
-SLPM62665;Simple 2000 Series 2in1 Vol.4 - The Bushidou & The Sniper 2 [Disc 2]<br>
-SLPM62662;Simple 2000 Series 2in1 Vol.5 - The Shooting & The Helicopter [Disc 1]<br>
-SLPM62663;Simple 2000 Series 2in1 Vol.5 - The Shooting & The Helicopter [Disc 2]<br>
+SLPM62636;Simple 2000 Series 2in1 Vol.1 - The Tennis &amp; The Snowboard [Disc 1]<br>
+SLPM62637;Simple 2000 Series 2in1 Vol.1 - The Tennis &amp; The Snowboard [Disc 2]<br>
+SLPM62633;Simple 2000 Series 2in1 Vol.2 - The Bass Fishing &amp; The Bowling Hyper [Disc 1]<br>
+SLPM62634;Simple 2000 Series 2in1 Vol.2 - The Bass Fishing &amp; The Bowling Hyper [Disc 2]<br>
+SLPM62631;Simple 2000 Series 2in1 Vol.3 - The Puzzle Collection 2000 Toi &amp; The Touyou Sandai Senjitsu Fusui, Seimeidanhan, Ekisen [Disc 1]<br>
+SLPM62632;Simple 2000 Series 2in1 Vol.3 - The Puzzle Collection 2000 Toi &amp; The Touyou Sandai Senjitsu Fusui, Seimeidanhan, Ekisen [Disc 2]<br>
+SLPM62664;Simple 2000 Series 2in1 Vol.4 - The Bushidou &amp; The Sniper 2 [Disc 1]<br>
+SLPM62665;Simple 2000 Series 2in1 Vol.4 - The Bushidou &amp; The Sniper 2 [Disc 2]<br>
+SLPM62662;Simple 2000 Series 2in1 Vol.5 - The Shooting &amp; The Helicopter [Disc 1]<br>
+SLPM62663;Simple 2000 Series 2in1 Vol.5 - The Shooting &amp; The Helicopter [Disc 2]<br>
 SLPM65107;Simple 2000 Series Ultimate Vol.02 - Edit Racing<br>
 SLPM65345;Simple 2000 Series Ultimate Vol.09 - Runabout 3<br>
 SLPM62093;Simple 2000 Series Ultimate Vol.1 - Love * Smash!<br>
@@ -10649,7 +10650,7 @@ SLPM62525;Simple 2000 Series Vol.61 - The OAneChan Bara<br>
 SLKA15045;Simple 2000 Series Vol.61 - The OaneChapara<br>
 SLPM65696;Simple 2000 Series Vol.62 - The Super Puzzle Bubble DX<br>
 SLKA15042;Simple 2000 Series Vol.63 - The Suieitaikai<br>
-SLPM62534;Simple 2000 Series Vol.63 - Women's Swim Meet<br>
+SLPM62534;Simple 2000 Series Vol.63 - Women’s Swim Meet<br>
 SLPM62545;Simple 2000 Series Vol.64 - Splatter Action<br>
 SLPM62543;Simple 2000 Series Vol.65 - The Kyonshi Panic<br>
 SLPM62556;Simple 2000 Series Vol.66 - Brain Power Puzzles<br>
@@ -10705,8 +10706,8 @@ SLES50755;Simpsons Skateboarding<br>
 SLES51360;Simpsons Skateboarding<br>
 SLES51361;Simpsons Skateboarding<br>
 SLES51362;Simpsons Skateboarding<br>
-SLES51897;Simpsons, The - Hit & Run<br>
-SLUS20624;Simpsons, The - Hit & Run<br>
+SLES51897;Simpsons, The - Hit &amp; Run<br>
+SLUS20624;Simpsons, The - Hit &amp; Run<br>
 SLUS20139;Simpsons, The - Road Rage<br>
 SLUS20305;Simpsons, The - Road Rage<br>
 SLUS20114;Simpsons, The - Skateboarding<br>
@@ -10722,12 +10723,12 @@ SLES54347;Sims 2, The - Pets<br>
 SLUS21536;Sims 2, The - Pets<br>
 SLUS29173;Sims 2, The [Demo]<br>
 SLUS20573;Sims, The<br>
-SLES52047;Sims, The - Bustin' Out<br>
-SLES52048;Sims, The - Bustin' Out<br>
-SLPM65479;Sims, The - Bustin' Out<br>
-SLUS20842;Sims, The - Bustin' Out<br>
+SLES52047;Sims, The - Bustin’ Out<br>
+SLES52048;Sims, The - Bustin’ Out<br>
+SLPM65479;Sims, The - Bustin’ Out<br>
+SLUS20842;Sims, The - Bustin’ Out<br>
 SLES51257;Sims, The [Die Sims]<br>
-SLPM66516;Sims, The & The Urbz - Sims in the City [EA Best Hits]<br>
+SLPM66516;Sims, The &amp; The Urbz - Sims in the City [EA Best Hits]<br>
 SLPS25420;Sinbad Adventure wa Enomoto Kanako de Dou Desu ka<br>
 SCES52268;SingStar<br>
 SCES52564;SingStar<br>
@@ -10788,11 +10789,11 @@ SLES53795;SingStar '80s<br>
 SCES54599;Singstar '90s<br>
 SCES54077;SingStar [Promo]<br>
 SLES54077;SingStar [Promo]<br>
-SCUS97616;SingStar 80's<br>
-SCUS97618;SingStar 80's [Game Only]<br>
-SCUS97622;SingStar 80's [with Microphone]<br>
-SCUS97626;SingStar 90's<br>
-SCUS97636;SingStar 90's [Game Only]<br>
+SCUS97616;SingStar 80’s<br>
+SCUS97618;SingStar 80’s [Game Only]<br>
+SCUS97622;SingStar 80’s [with Microphone]<br>
+SCUS97626;SingStar 90’s<br>
+SCUS97636;SingStar 90’s [Game Only]<br>
 SCES55435;SingStar ABBA<br>
 SCUS97642;SingStar ABBA<br>
 SCUS97612;SingStar Amped [Game Only]<br>
@@ -10855,7 +10856,7 @@ SCES53323;SingStar Pop World<br>
 SLES53323;SingStar Pop World<br>
 SCES55453;SingStar Queen<br>
 SCUS97643;SingStar Queen<br>
-SCES54760;SingStar R&B<br>
+SCES54760;SingStar R&amp;B<br>
 SCES54597;SingStar Rock Ballads<br>
 SCES53889;SingStar Rocks!<br>
 SCES53890;SingStar Rocks!<br>
@@ -10897,7 +10898,7 @@ SCES52116;Sitting Duck<br>
 SLES52116;Sitting Duck<br>
 SLUS20886;Sitting Ducks<br>
 SLES54628;Skate Attack<br>
-SLUS21839;Ski & Shoot<br>
+SLUS21839;Ski &amp; Shoot<br>
 SLES53867;Ski Alpin 2006<br>
 SLPS25616;Ski Jumping Pairs Reloaded<br>
 SCES52973;Ski Racing 2005<br>
@@ -10939,7 +10940,7 @@ SLPM55275;Slotter Up Core 12 - PinPon<br>
 SLPS20286;Slotter UP Core 2<br>
 SLPS20370;Slotter Up Core 3 - Doronjo ni Omakase!<br>
 SLPM62622;Slotter Up Core 7<br>
-SLPM62682;Slotter Up Core 8 - Giant's Star III<br>
+SLPM62682;Slotter Up Core 8 - Giant’s Star III<br>
 SLPM62752;Slotter Up Core 9<br>
 SLPS20278;Slotter UP Mania<br>
 SLPM62736;Slotter Up Mania [Dorart Value Series]<br>
@@ -10947,7 +10948,7 @@ SLPM62778;Slotter Up Mania 10 - Pioneer Special 3<br>
 SLPM55228;Slotter Up Mania 11 - 2027 vs 2027 II<br>
 SLPS20306;Slotter Up Mania 2 - Kokuchi no Kiwame! Juggler Special<br>
 SLPS20338;Slotter Up Mania 3 - Densetsu Fukkatsu! New Pegasus Special<br>
-SLPS20396;Slotter Up Mania 5 - Soukaigekida Mach Go Go Go & Daruma Neko<br>
+SLPS20396;Slotter Up Mania 5 - Soukaigekida Mach Go Go Go &amp; Daruma Neko<br>
 SLPM62615;Slotter Up Mania 6 - Oki no Neppuu Pioneer Special 2<br>
 SLPM62693;Slotter Up Mania 7 - Saishinsaikyou Pioneer Max<br>
 SLPM62694;Slotter Up Mania 8<br>
@@ -10993,14 +10994,14 @@ SCED52618;Smash Court Tennis - Pro Tournament 2<br>
 SCES52423;Smash Court Tennis - Pro Tournament 2<br>
 SLES52423;Smash Court Tennis - Pro Tournament 2<br>
 SLPS20171;Smash Court Tennis Pro<br>
-SCES50055;Smuggler's Run<br>
-SCES50061;Smuggler's Run<br>
-SLES50055;Smuggler's Run<br>
-SLES50061;Smuggler's Run<br>
-SLUS20065;Smuggler's Run<br>
-SCES50341;Smuggler's Run 2 - Hostile Territory<br>
-SLES50341;Smuggler's Run 2 - Hostile Territory<br>
-SLUS20204;Smuggler's Run 2 - Hostile Territory<br>
+SCES50055;Smuggler’s Run<br>
+SCES50061;Smuggler’s Run<br>
+SLES50055;Smuggler’s Run<br>
+SLES50061;Smuggler’s Run<br>
+SLUS20065;Smuggler’s Run<br>
+SCES50341;Smuggler’s Run 2 - Hostile Territory<br>
+SLES50341;Smuggler’s Run 2 - Hostile Territory<br>
+SLUS20204;Smuggler’s Run 2 - Hostile Territory<br>
 SCES51623;Sniper 2<br>
 SLES51623;Sniper 2, The<br>
 SLES51820;Sniper Elite<br>
@@ -11045,8 +11046,8 @@ SCUS97134;SOCOM - U.S. Navy SEALs<br>
 SCES54477;SOCOM - U.S. Navy SEALs - Combined Assault<br>
 SCUS97545;SOCOM - U.S. Navy SEALs - Combined Assault<br>
 SCUS97560;SOCOM - U.S. Navy SEALs - Combined Assault [Demo]<br>
-SCES50928;SOCOM - U.S. Navy SEALs [Beta & Full Release]<br>
-SLES50928;SOCOM - U.S. Navy SEALs [Beta & Full Release]<br>
+SCES50928;SOCOM - U.S. Navy SEALs [Beta &amp; Full Release]<br>
+SLES50928;SOCOM - U.S. Navy SEALs [Beta &amp; Full Release]<br>
 SCUS97205;SOCOM - U.S. Navy SEALs [Demo]<br>
 SCUS97230;SOCOM - U.S. Navy SEALs [Online]<br>
 SCES53300;SOCOM 3 - U.S. Navy SEALs<br>
@@ -11099,7 +11100,7 @@ SLUS21846;Sonic Unleashed<br>
 SCES54209;Sopranos<br>
 SLUS21388;Sopranos, The<br>
 SLES54209;Sopranos, The - Road to Respect<br>
-SLUS21549;Sopranos, The [Collector's Edition]<br>
+SLUS21549;Sopranos, The [Collector’s Edition]<br>
 SLPM55013;Sorayume<br>
 SLPM60113;Sorcerous Stabber Orphen<br>
 SLPS25008;Sorcerous Stabber Orphen<br>
@@ -11108,7 +11109,7 @@ SLPM65848;Soriaro no Fuukin Remix<br>
 SLPM65847;Soriaro no Fuukin Remix [First Print - Limited Edition]<br>
 SCES51301;SOS - The Final Escape<br>
 SLES51301;SOS - The Final Escape<br>
-SLPM65971;Soshite Bokura wa... and He Said<br>
+SLPM65971;Soshite Bokura wa… and He Said<br>
 SLPM66351;Soshite Kono Uchuu ni Kirameku Kimi no Shi<br>
 SLPM66659;Soshite Kono Uchuu ni Kirameku Kimi no Shi XXX<br>
 SLPM66294;Sotsugyou 2nd Generation<br>
@@ -11134,8 +11135,8 @@ SLPS25739;Soul Cradle Sekai o Kurau Mono<br>
 SLPS25738;Soul Cradle Sekai o Kurau Mono [Limited Edition]<br>
 SLPS25912;Soul Eater - Battle Resonance<br>
 SLPM66437;Soul Link Extension<br>
-SLES55167;Soul Nomad & the World Eaters<br>
-SLUS21603;Soul Nomad & The World Eaters<br>
+SLES55167;Soul Nomad &amp; the World Eaters<br>
+SLUS21603;Soul Nomad &amp; The World Eaters<br>
 SCES50196;Soul Reaver 2 - Legacy of Kain<br>
 SCPS55013;Soul Reaver 2 - Legacy of Kain<br>
 SLES50196;Soul Reaver 2 - Legacy of Kain<br>
@@ -11286,8 +11287,8 @@ SCES53563;Spongebob Squarepants and Friends - Untie!<br>
 SLES53563;Spongebob Squarepants and Friends - Untie!<br>
 SLES55271;SpongeBob SquarePants featuring Nicktoons - Globs of Doom<br>
 SLUS21818;SpongeBob SquarePants featuring Nicktoons - Globs of Doom<br>
-SLES55024;SpongeBob's Atlantis SquarePantis<br>
-SLUS21644;SpongeBob's Atlantis SquarePantis<br>
+SLES55024;SpongeBob’s Atlantis SquarePantis<br>
+SLUS21644;SpongeBob’s Atlantis SquarePantis<br>
 SLES52774;Sprint Car Challenge<br>
 SLUS21418;Sprint Cars - Road to Knoxville<br>
 SLUS21601;Sprint Cars 2 - Showdown at Eldora<br>
@@ -11310,9 +11311,9 @@ SCES51841;SpyHunter 2<br>
 SCES52387;SpyHunter 2<br>
 SLES51841;SpyHunter 2<br>
 SLES52387;SpyHunter 2<br>
-SLUS20884;Spyro - A Hero's Tail<br>
-SCES52569;Spyro - A Hero's Tale<br>
-SLES52569;Spyro - A Hero's Tale<br>
+SLUS20884;Spyro - A Hero’s Tail<br>
+SCES52569;Spyro - A Hero’s Tale<br>
+SLES52569;Spyro - A Hero’s Tale<br>
 SCES51043;Spyro - Enter the Dragonfly<br>
 SLES51043;Spyro - Enter the Dragonfly<br>
 SCES54815;Spyro - The Eternal Night<br>
@@ -11360,9 +11361,9 @@ SLES82029;Star Ocean 3 - Till the End of Time [Disc 2]<br>
 SLUS20891;Star Ocean 3 - Till the End of Time [Disc 2]<br>
 SLPM66478;Star Ocean 3 - Till the End of Time [Ultimate Hits] [Disc 1]<br>
 SLPM66479;Star Ocean 3 - Till the End of Time [Ultimate Hits] [Disc 2]<br>
-SCAJ20070;Star Ocean 3 [Director's Cut]<br>
-SLPM65438;Star Ocean 3 [Director's Cut] [Disc 1]<br>
-SLPM65439;Star Ocean 3 [Director's Cut] [Disc 2]<br>
+SCAJ20070;Star Ocean 3 [Director’s Cut]<br>
+SLPM65438;Star Ocean 3 [Director’s Cut] [Disc 1]<br>
+SLPM65439;Star Ocean 3 [Director’s Cut] [Disc 2]<br>
 SLPM65209;Star Ocean 3 [Limited Edition]<br>
 SLES55048;Star Trek - Conquest<br>
 SLUS21630;Star Trek - Conquest<br>
@@ -11457,12 +11458,12 @@ SLPM66190;Star Wars Battlefront II<br>
 SLUS21240;Star Wars Battlefront II<br>
 SLUS29164;Star Wars Battlefront II [Online Public Beta]<br>
 SLUS20798;Starcraft - Ghost<br>
-SCES51617;Starsky & Hutch<br>
-SCES51783;Starsky & Hutch<br>
-SLES51617;Starsky & Hutch<br>
-SLES51618;Starsky & Hutch<br>
-SLES51783;Starsky & Hutch<br>
-SLUS20619;Starsky & Hutch<br>
+SCES51617;Starsky &amp; Hutch<br>
+SCES51783;Starsky &amp; Hutch<br>
+SLES51617;Starsky &amp; Hutch<br>
+SLES51618;Starsky &amp; Hutch<br>
+SLES51783;Starsky &amp; Hutch<br>
+SLUS20619;Starsky &amp; Hutch<br>
 SLPM66880;StarTRain - Your Past Makes Your Future<br>
 SLPM66879;StarTRain - Your Past Makes Your Future [Limited Edition]<br>
 SCES50606;State of Emergency<br>
@@ -11544,8 +11545,8 @@ SLES53172;Strike Force Bowling<br>
 SLUS20846;Strike Force Bowling<br>
 SLPM55174;Strike Witches - Anata to Dekiru Koto - A Little Peaceful Days<br>
 SLPM55173;Strike Witches - Anata to Dekiru Koto - A Little Peaceful Days [Limited Edition]<br>
-SLKA15004;Strikers 1945 I & II + Gunbird [Premium Package Shooting Collection] [Disc 1]<br>
-SLKA15005;Strikers 1945 I & II + Gunbird [Premium Package Shooting Collection] [Disc 2]<br>
+SLKA15004;Strikers 1945 I &amp; II + Gunbird [Premium Package Shooting Collection] [Disc 1]<br>
+SLKA15005;Strikers 1945 I &amp; II + Gunbird [Premium Package Shooting Collection] [Disc 2]<br>
 SCES53422;Stuart Little 3 - Big Photo Adventure<br>
 SLUS21341;Stuart Little 3 - Big Photo Adventure<br>
 SCES50064;Stunt GP<br>
@@ -11565,9 +11566,9 @@ SLUS20548;Sub Rebellion<br>
 SCES54193;Sudoku<br>
 SCES54194;Sudoku<br>
 SLPM62387;Sudoku<br>
-SLES54193;Sudoku, Carol Vonderman's<br>
-SLES54194;Sudoku, Carol Vonderman's<br>
-SLUS21495;Sudoku, Carol Vorderman's<br>
+SLES54193;Sudoku, Carol Vonderman’s<br>
+SLES54194;Sudoku, Carol Vonderman’s<br>
+SLUS21495;Sudoku, Carol Vorderman’s<br>
 SCES51693;Suffering<br>
 SCES52439;Suffering<br>
 SCES52531;Suffering<br>
@@ -11597,8 +11598,8 @@ SLES54087;Suikoden V<br>
 SLUS21291;Suikoden V<br>
 SLPM62437;Suisui Sweet - Amai Ai no Mitsukekata<br>
 SLPS20394;Suki na Mono wa Sukida Rashouganai + White Flower + Sukisyo!<br>
-SLPS20353;Suki Namono wa Suki Dakarashou Ganai!! First Limit & Target Nights - Sukisyo Episode #1 & #2<br>
-SLPS20352;Sukisyo - First Limit & Target Nights<br>
+SLPS20353;Suki Namono wa Suki Dakarashou Ganai!! First Limit &amp; Target Nights - Sukisyo Episode #1 &amp; #2<br>
+SLPS20352;Sukisyo - First Limit &amp; Target Nights<br>
 SLPM62424;Suku Suku Inufuku<br>
 SLPM62630;Sukusuku Inufuku [Hamster The Best]<br>
 SLPM66460;Summer ##<br>
@@ -11718,7 +11719,7 @@ SLPM66195;SuperLite 2000 Series - Love Adventure Monochrome<br>
 SLPM66696;SuperLite 2000 Series - Memories Off - Sorekara Again<br>
 SLPM66283;SuperLite 2000 Series - Memories Off After Rain Vol.3 - Graduation<br>
 SLPM65928;SuperLite 2000 Series - Memories Off Mix<br>
-SLPM66039;SuperLite 2000 Series - Memories Off... Sorekara<br>
+SLPM66039;SuperLite 2000 Series - Memories Off… Sorekara<br>
 SLPM66555;SuperLite 2000 Series - Tokyo Bus Guide 2<br>
 SLPM62306;SuperLite 2000 Vol.2 - Shougi<br>
 SLPM65353;SuperLite 2000 Vol.6 - Konohana 2 - Todokanai Requiem<br>
@@ -11728,8 +11729,8 @@ SLES50795;Superman - Shadow of Apokolips<br>
 SLUS20235;Superman - Shadow of Apokolips<br>
 SLES53746;Superman Returns<br>
 SLUS21434;Superman Returns - The Video Game<br>
-SLES54583;Surf's Up<br>
-SLUS21572;Surf's Up<br>
+SLES54583;Surf’s Up<br>
+SLUS21572;Surf’s Up<br>
 SLUS20009;Surfing - H30<br>
 SLPS20197;Surfing Air Show with RatBoy<br>
 SCES50056;Surfing H3O<br>
@@ -11746,10 +11747,10 @@ SLPS25821;Suzumiya Haruhi no Tomadoi [Limited Edition]<br>
 SLPS73264;Suzumiya Haruhi no Tomadoi [PlayStation 2 the Best]<br>
 SLPM55243;Suzunone Seven - Rebirth Knot<br>
 ALCH00027;Suzunone Seven - Rebirth Knot [Limited Edition]<br>
-SCES50852;SvenGoran Eriksson's World Challenge<br>
-SLES50852;SvenGoran Eriksson's World Challenge<br>
-SCES50794;SvenGoran Eriksson's World Manager 2002<br>
-SLES50794;SvenGoran Eriksson's World Manager 2002<br>
+SCES50852;SvenGoran Eriksson’s World Challenge<br>
+SLES50852;SvenGoran Eriksson’s World Challenge<br>
+SCES50794;SvenGoran Eriksson’s World Manager 2002<br>
+SLES50794;SvenGoran Eriksson’s World Manager 2002<br>
 SLES50003;Swap Magic DVD Disc v2.0<br>
 SLUS21691;Swashbucklers - Blue vs Grey<br>
 SCES52097;SWAT - Global Strike Force<br>
@@ -11868,8 +11869,8 @@ SCES53695;Tak - The Great Juju Challenge<br>
 SLES53418;Tak - The Great JuJu Challenge<br>
 SLES53695;Tak - The Great Juju Challenge<br>
 SLUS21218;Tak - The Great Juju Challenge<br>
-SCES52103;Tak & Le Pouvoir de Juju<br>
-SLES52103;Tak & Le Pouvoir de Juju<br>
+SCES52103;Tak &amp; Le Pouvoir de Juju<br>
+SLES52103;Tak &amp; Le Pouvoir de Juju<br>
 SCES53129;Tak 2 - The Staff of Dreams<br>
 SLES53129;Tak 2 - The Staff of Dreams<br>
 SLUS20952;Tak 2 - The Staff of Dreams<br>
@@ -11895,10 +11896,10 @@ SLUS21852;Tale of Despereaux, The<br>
 SCAJ20182;Tales of Destiny<br>
 SCKA20100;Tales of Destiny<br>
 SLPS25715;Tales of Destiny<br>
-SCKA20119;Tales of Destiny - Director's Cut<br>
-SLPS25842;Tales of Destiny [Director's Cut]<br>
-SCAJ20193;Tales of Destiny [Director's Cut] [Premium Box]<br>
-SLPS25841;Tales of Destiny [Director's Cut] [Premium Box]<br>
+SCKA20119;Tales of Destiny - Director’s Cut<br>
+SLPS25842;Tales of Destiny [Director’s Cut]<br>
+SCAJ20193;Tales of Destiny [Director’s Cut] [Premium Box]<br>
+SLPS25841;Tales of Destiny [Director’s Cut] [Premium Box]<br>
 SCAJ20028;Tales of Destiny 2<br>
 SCKA20008;Tales of Destiny 2<br>
 SCPS55050;Tales of Destiny 2<br>
@@ -12058,15 +12059,15 @@ SLPM65820;Tennis no OjiSama - Kiss of Prince - Flame Version [Konami Palace Sele
 SLPM65819;Tennis no OjiSama - Kiss of Prince - Ice Version [Konami Palace Selection]<br>
 SLPM65818;Tennis no OjiSama - Love of Prince Bitter [Konami Palace Selection]<br>
 SLPM65817;Tennis no OjiSama - Love of Prince Sweet [Konami Palace Selection]<br>
-SLPM65756;Tennis no OjiSama - Rush & Dream<br>
-SLPM66014;Tennis no OjiSama - Rush & Dream [Konami Palace Selection]<br>
-SLPM65877;Tennis no OjiSama - Rush & Dream! [Limited Editon]<br>
+SLPM65756;Tennis no OjiSama - Rush &amp; Dream<br>
+SLPM66014;Tennis no OjiSama - Rush &amp; Dream [Konami Palace Selection]<br>
+SLPM65877;Tennis no OjiSama - Rush &amp; Dream! [Limited Editon]<br>
 SLPM66010;Tennis no OjiSama - SmashHit! [Konami Palace Selection]<br>
 SLPM66011;Tennis no OjiSama - SmashHit! 2 [Konami Palace Selection]<br>
-SLPM66012;Tennis no OjiSama - Sweat & Tears 2 [Konami Palace Selection]<br>
+SLPM66012;Tennis no OjiSama - Sweat &amp; Tears 2 [Konami Palace Selection]<br>
 SLPM62435;Tennis no Oujisama - Smash Hit! 2 - Original Anime Game<br>
 SLPM62359;Tennis no Oujisama - Smash Hit! Original Anime Game<br>
-SLPM65371;Tennis no Oujisama - Sweat & Tears 2 - Seishun Gakuen Teikyuusai '03 - Perfect Live<br>
+SLPM65371;Tennis no Oujisama - Sweat &amp; Tears 2 - Seishun Gakuen Teikyuusai '03 - Perfect Live<br>
 SLPM65560;Tenohira Taiyouni<br>
 SLPM65559;Tenohira Taiyouni [Limited Edition]<br>
 SLPS25603;Tensei - Swords of Destiny [Best Collection]<br>
@@ -12134,14 +12135,14 @@ SLAJ25019;The Lord of the Rings - The Return of the King<br>
 SLES52801;The Lord of the Rings - The Third Age[Platinum]<br>
 SLPM65212;The Lord of the Rings - The Two Towers<br>
 SLES51252;The Lord of the Rings - The Two Towers [Platinum]<br>
-SLPS25903;The Magician's Academy [eb! Kore]<br>
+SLPS25903;The Magician’s Academy [eb! Kore]<br>
 SCED51406;The Mark of Kri<br>
 SLES55328;The Millenium European Paintball Series - Championship Paintball 2009<br>
 SLES54581;The Red Star<br>
 SLES52741;The Red Star [Beta]<br>
 SLES55546;The Secret Saturdays - Beasts of the 5th Sun<br>
 SLES50382;The Silent Hill Collection [Disc1of3]<br>
-SLES51897;The Simpsons - Hit & Run [Platinum]<br>
+SLES51897;The Simpsons - Hit &amp; Run [Platinum]<br>
 SLES54904;The Simpsons Game<br>
 SLES54903;The Sims 2 - Castaway<br>
 SLES54347;The Sims 2 - Pets<br>
@@ -12201,7 +12202,7 @@ SCES51612;This is Football 5<br>
 SCES52425;This is Football 5<br>
 SLES51612;This is Football 5<br>
 SLES52425;This is Football 5<br>
-SLES54863;Thomas & Friends - A Day at the Races [Eye Toy]<br>
+SLES54863;Thomas &amp; Friends - A Day at the Races [Eye Toy]<br>
 SLPM65187;Thread Colors<br>
 SLPM65186;Thread Colors [Limited Edition]<br>
 SLES54455;Thrillville<br>
@@ -12224,9 +12225,9 @@ SCES54253;Tiger Woods PGA Tour '07<br>
 SLES54253;Tiger Woods PGA Tour '07<br>
 SLPM66674;Tiger Woods PGA Tour '07<br>
 SLUS21483;Tiger Woods PGA Tour '07<br>
-SLUS21646;Tiger Woods PGA Tour '08<br>
-SLUS21772;Tiger Woods PGA Tour '09<br>
-SLUS21877;Tiger Woods PGA Tour '10<br>
+SLUS21646;Tiger Woods PGA Tour ‘08<br>
+SLUS21772;Tiger Woods PGA Tour ‘09<br>
+SLUS21877;Tiger Woods PGA Tour ‘10<br>
 SLES54867;Tiger Woods PGA Tour 08<br>
 SLES55218;Tiger Woods PGA Tour 09<br>
 SLES55528;Tiger Woods PGA Tour 10<br>
@@ -12247,3 +12248,1424 @@ SLUS20757;Tiger Woods PGA Tour 2004<br>
 SLUS21002;Tiger Woods PGA Tour 2005<br>
 SLUS21264;Tiger Woods PGA Tour 2006<br>
 SCES52509;Tiger Woods PGA Tour Golf 2005<br>
+SLES52509;Tiger Woods PGA Tour Golf 2005<br>
+SLES50729;Tiger Woods USA Tour 2002<br>
+SLPM66131;Tim Burton’s The Nightmare Before Christmas [Premium Pack]<br>
+SLES55202;Tim Stockdale’s Riding Star<br>
+SCKA20038;Time Crisis - Crisis Zone<br>
+SLUS20927;Time Crisis - Crisis Zone<br>
+SCES50300;Time Crisis 2<br>
+SLES50300;Time Crisis 2<br>
+SCAJ10004;Time Crisis 2 [PlayStation 2 The Best]<br>
+SCAJ20047;Time Crisis 3<br>
+SCAJ20060;Time Crisis 3<br>
+SCES51844;Time Crisis 3<br>
+SCKA20015;Time Crisis 3<br>
+SLES51844;Time Crisis 3<br>
+SLPS25290;Time Crisis 3<br>
+SCKA20034;Time Crisis 3 [BigHits Series]<br>
+SLPS25289;Time Crisis 3 [with GCon 2]<br>
+SLUS20645;Time Crisis 3 [with Guncon]<br>
+SLPS20122;Time Crisis II<br>
+SLUS20219;Time Crisis II<br>
+SLPS73006;Time Crisis II [PlayStation 2 The Best]<br>
+SLPS20113;Time Crisis II [with Guncon 2]<br>
+SCAJ20014;Time Splitter<br>
+SLPS25207;TimeSplitter - Jikuu no Shinryakusha<br>
+SCES50078;TimeSplitters<br>
+SLES50078;TimeSplitters<br>
+SLUS20090;TimeSplitters<br>
+SCES52993;TimeSplitters - Future Perfect<br>
+SLES52993;TimeSplitters - Future Perfect<br>
+SCES50877;TimeSplitters 2<br>
+SLES50877;TimeSplitters 2<br>
+SLUS20314;TimeSplitters 2<br>
+SLUS21148;TimeSplitters 3 - Future Perfect<br>
+SLPS25843;TirNaNog<br>
+SCES52711;Titeuf Mega Compet<br>
+SLES52711;Titeuf Mega Compet<br>
+SLES54478;TMNT<br>
+SLES55150;TNA iMPACT!<br>
+SLUS21787;TNA iMPACT!<br>
+SLPS25414;To Heart 2<br>
+SLPS25411;To Heart 2 [Deluxe Edition]<br>
+SLPS25412;To Heart 2 [First Print Deluxe Edition with To Heart]<br>
+SLPS25413;To Heart 2 [Limited Edition]<br>
+SCES50723;TOCA Race Driver<br>
+SLES50723;TOCA Race Driver<br>
+SLUS21039;TOCA Race Driver 2 - The Ultimate Racing Simulator<br>
+SLPM66498;TOCA Race Driver 2 - Ultimate Racing Simulator<br>
+SCES53087;TOCA Race Driver 3<br>
+SLES53087;TOCA Race Driver 3<br>
+SLUS21182;TOCA Race Driver 3<br>
+SLPM66881;TOCA Race Driver 3 - Ultimate Racing Simulator<br>
+SLPM55046;TOCA Race Driver 3 [Best Price]<br>
+SLUS29178;TOCA Race Driver 3 [Demo]<br>
+SCES52637;TOCA Racer Driver 2<br>
+SLES52637;TOCA Racer Driver 2<br>
+SLPM66856;Togainu no Chi - True Blood<br>
+SLPM66855;Togainu no Chi - True Blood [Limited Edition]<br>
+SLPM65126;Tokimeki Mamorial - Girl’s Side<br>
+SLPM66330;Tokimeki Memorial - Girl’s Side - 2nd Kiss<br>
+SLPM65745;Tokimeki Memorial - Girl’s Side [Konami Dendou Collection]<br>
+SLPM65365;Tokimeki Memorial - Girl’s Side [Konami The Best]<br>
+SLPM66482;Tokimeki Memorial - Girl’s Side 2nd Kiss<br>
+SLPM65118;Tokimeki Memorial 2 - Video Clips<br>
+SLPM65080;Tokimeki Memorial 3<br>
+SLPM68504;Tokimeki Memorial 3 - Special Sound Track<br>
+SLPM65693;Tokimeki Memorial 3 [Konami Palace Selection]<br>
+SLPM65230;Tokimeki Memorial 3 [Konami The Best]<br>
+SLPM65079;Tokimeki Memorial 3 [Limited Edition]<br>
+SLPM65145;Tokimeki Memorial Girl’s Side<br>
+SLES54487;Tokobot Plus - Mysteries of the Karakuri<br>
+SLUS21471;Tokobot Plus - Mysteries of the Karakuri<br>
+SLPM65032;Tokyo Bus Guide - Annai<br>
+SLPM65349;Tokyo Bus Guide [Superlite 2000 Series]<br>
+SCAJ20148;Tokyo Bus Guide 2<br>
+SLPM65982;Tokyo Bus Guide 2<br>
+SLPS25379;Tokyo Majin Gakuen - Kaihoujyou Kefurokou<br>
+SLPS25405;Tokyo Majin Gakuen - Kaihoujyou Kefurokou [Best Collection]<br>
+SLPS25378;Tokyo Majin Gakuen - Kaihoujyou Kefurokou [Limited Edition]<br>
+SCES50954;Tokyo Road Race<br>
+SLES50954;Tokyo Road Race<br>
+SCES50115;Tokyo Xtreme Racer<br>
+SLES50115;Tokyo Xtreme Racer<br>
+SLUS20831;Tokyo Xtreme Racer 3<br>
+SLUS21236;Tokyo Xtreme Racer Drift<br>
+SLUS20189;Tokyo Xtreme Racer Zero<br>
+SLPM62449;Tom &amp; Jerry - War of the Whiskers<br>
+SLUS20355;Tom &amp; Jerry - War of the Whiskers<br>
+SCES51053;Tom &amp; Jerry’s War of the Wiskers<br>
+SLES51053;Tom &amp; Jerry’s War of the Wiskers<br>
+SCES51181;Tom Clancy’s Ghost Recon<br>
+SCES51182;Tom Clancy’s Ghost Recon<br>
+SLES51181;Tom Clancy’s Ghost Recon<br>
+SLES51182;Tom Clancy’s Ghost Recon<br>
+SLPM65244;Tom Clancy’s Ghost Recon<br>
+SLUS20613;Tom Clancy’s Ghost Recon<br>
+SCES53763;Tom Clancy’s Ghost Recon - Advanced Warfighter<br>
+SLES53763;Tom Clancy’s Ghost Recon - Advanced Warfighter<br>
+SLPM66461;Tom Clancy’s Ghost Recon - Advanced Warfighter<br>
+SLPM66808;Tom Clancy’s Ghost Recon - Advanced Warfighter [Ubisoft the Best]<br>
+SLUS21422;Tom Clancy’s Ghost Recon - Advenced Warfighter<br>
+SCES51976;Tom Clancy’s Ghost Recon - Jungle Storm<br>
+SLES51976;Tom Clancy’s Ghost Recon - Jungle Storm<br>
+SLPM65619;Tom Clancy’s Ghost Recon - Jungle Storm<br>
+SLUS20820;Tom Clancy’s Ghost Recon - Jungle Storm<br>
+SLPM65954;Tom Clancy’s Ghost Recon [Ubisoft Best]<br>
+SCES52646;Tom Clancy’s Ghost Recon 2<br>
+SLES52646;Tom Clancy’s Ghost Recon 2<br>
+SLPM65951;Tom Clancy’s Ghost Recon 2<br>
+SLUS21105;Tom Clancy’s Ghost Recon 2<br>
+SLUS21463;Tom Clancy’s Ghost Recon 2<br>
+SLPM66622;Tom Clancy’s Ghost Recon 2 [Ubisoft Best]<br>
+SCES53104;Tom Clancy’s Rainbow Six - Lockdown<br>
+SLES53104;Tom Clancy’s Rainbow Six - Lockdown<br>
+SLUS21144;Tom Clancy’s Rainbow Six - Lockdown<br>
+SCES52288;Tom Clancy’s Rainbow Six 3<br>
+SLES52288;Tom Clancy’s Rainbow Six 3<br>
+SLPM65731;Tom Clancy’s Rainbow Six 3<br>
+SLUS20883;Tom Clancy’s Rainbow Six 3<br>
+SLPM66262;Tom Clancy’s Rainbow Six 3 [Ubisoft The Best]<br>
+SCES51466;Tom Clancy’s Splinter Cell<br>
+SLES51466;Tom Clancy’s Splinter Cell<br>
+SLPM65422;Tom Clancy’s Splinter Cell<br>
+SLUS20652;Tom Clancy’s Splinter Cell<br>
+SCES53007;Tom Clancy’s Splinter Cell - Chaos Theory<br>
+SLES53007;Tom Clancy’s Splinter Cell - Chaos Theory<br>
+SLPM66130;Tom Clancy’s Splinter Cell - Chaos Theory<br>
+SLPM66496;Tom Clancy’s Splinter Cell - Chaos Theory<br>
+SCES53826;Tom Clancy’s Splinter Cell - Double Agent<br>
+SCES53827;Tom Clancy’s Splinter Cell - Double Agent<br>
+SLES53826;Tom Clancy’s Splinter Cell - Double Agent<br>
+SLES53827;Tom Clancy’s Splinter Cell - Double Agent<br>
+SLPM66672;Tom Clancy’s Splinter Cell - Double Agent<br>
+SLUS21356;Tom Clancy’s Splinter Cell - Double Agent<br>
+SLPM66868;Tom Clancy’s Splinter Cell - Double Agent [Ubisoft the Best]<br>
+SCES52149;Tom Clancy’s Splinter Cell - Pandora Tomorrow<br>
+SLES52149;Tom Clancy’s Splinter Cell - Pandora Tomorrow<br>
+SLPM65815;Tom Clancy’s Splinter Cell - Pandora Tomorrow<br>
+TLES52149;Tom Clancy’s Splinter Cell - Pandora Tomorrow<br>
+SLPM65955;Tom Clancy’s Splinter Cell [Ubisoft Best]<br>
+SLUS20958;Tom Clancy’s Splinter Cell 2 - Pandora Tomorrow<br>
+SLUS21137;Tom Clancy’s Splinter Cell 3 - Chaos Theory<br>
+SCES51180;Tom Clancy’s The Sum of All Fears<br>
+SLES51180;Tom Clancy’s The Sum of All Fears<br>
+SLPS20242;Tomak - Save the Earth<br>
+SLPM67552;Tomak - Save the Earth Again [Complete Edition]<br>
+SCES51227;Tomb Raider - Angel of Darkness<br>
+SLES51227;Tomb Raider - Angel of Darkness<br>
+SLES54674;Tomb Raider - Anniversary<br>
+SLPS25856;Tomb Raider - Anniversary<br>
+SLUS21555;Tomb Raider - Anniversary<br>
+SLPS25946;Tomb Raider - Anniversary [Spike the Best]<br>
+SLPM66558;Tomb Raider - Legend<br>
+SLUS21203;Tomb Raider - Legend<br>
+SLPS25945;Tomb Raider - Legend [Spike the Best]<br>
+SCES53908;Tomb Raider - Legends<br>
+SLES53908;Tomb Raider - Legends<br>
+SCAJ20044;Tomb Raider - The Angel of Darkness<br>
+SLPS25246;Tomb Raider - The Angel of Darkness<br>
+SLUS20467;Tomb Raider - The Angel of Darkness<br>
+SLES55442;Tomb Raider - Underworld<br>
+SLPS25927;Tomb Raider - Underworld<br>
+SLUS21858;Tomb Raider - Underworld<br>
+SLPM66611;Tomoyo After - It’s Wonderful Life [CS Edition]<br>
+SCES50432;Tony Hawk Pro Skater 3<br>
+SCES50436;Tony Hawk Pro Skater 3<br>
+SLES50432;Tony Hawk Pro Skater 3<br>
+SLES50436;Tony Hawk Pro Skater 3<br>
+SCES51854;Tony Hawk Underground<br>
+SLES51854;Tony Hawk Underground<br>
+SCES53534;Tony Hawk’s American Wasteland<br>
+SCES53535;Tony Hawk’s American Wasteland<br>
+SLES53534;Tony Hawk’s American Wasteland<br>
+SLES53535;Tony Hawk’s American Wasteland<br>
+SLUS21208;Tony Hawk’s American Wasteland<br>
+SLUS21295;Tony Hawk’s American Wasteland [Collector’s Edition]<br>
+SLES54714;Tony Hawk’s Downhill Jam<br>
+SLUS21456;Tony Hawk’s Downhill Jam<br>
+SLPM65419;Tony Hawk’s Pro Skater 2003<br>
+SCES50435;Tony Hawk’s Pro Skater 3<br>
+SCES50437;Tony Hawk’s Pro Skater 3<br>
+SLES50435;Tony Hawk’s Pro Skater 3<br>
+SLES50437;Tony Hawk’s Pro Skater 3<br>
+SLPM65190;Tony Hawk’s Pro Skater 3<br>
+SLUS20013;Tony Hawk’s Pro Skater 3<br>
+SCES51130;Tony Hawk’s Pro Skater 4<br>
+SCES51132;Tony Hawk’s Pro Skater 4<br>
+SLES51130;Tony Hawk’s Pro Skater 4<br>
+SLES51132;Tony Hawk’s Pro Skater 4<br>
+SLUS20504;Tony Hawk’s Pro Skater 4<br>
+SCES54389;Tony Hawk’s Project 8<br>
+SLES54389;Tony Hawk’s Project 8<br>
+SLUS21444;Tony Hawk’s Project 8<br>
+SLES54963;Tony Hawk’s Proving Ground<br>
+SLUS21616;Tony Hawk’s Proving Ground<br>
+SCES51848;Tony Hawk’s Underground<br>
+SCES51851;Tony Hawk’s Underground<br>
+SCES51853;Tony Hawk’s Underground<br>
+SLES51848;Tony Hawk’s Underground<br>
+SLES51851;Tony Hawk’s Underground<br>
+SLES51853;Tony Hawk’s Underground<br>
+SLUS20731;Tony Hawk’s Underground<br>
+SCES52621;Tony Hawk’s Underground 2<br>
+SCES52622;Tony Hawk’s Underground 2<br>
+SLES52621;Tony Hawk’s Underground 2<br>
+SLES52622;Tony Hawk’s Underground 2<br>
+SLUS20965;Tony Hawk’s Underground 2<br>
+SCES51752;Tony Hawks Underground<br>
+SLES51752;Tony Hawks Underground<br>
+SCES50861;Top Angler<br>
+SLES50861;Top Angler<br>
+SLUS20342;Top Angler - Real Bass Fishing<br>
+SLUS20039;Top Gear Dare Devil<br>
+SCES50068;Top Gear Daredevil<br>
+SCES50069;Top Gear Daredevil<br>
+SLES50068;Top Gear Daredevil<br>
+SLES50069;Top Gear Daredevil<br>
+SLPS20064;Top Gear Daredevil<br>
+SLUS20029;Top Gear Daredevil<br>
+SLES54664;Top Gun<br>
+SLPM62182;Top Gun - Ace of the Sky<br>
+SLUS20211;Top Gun - Combat Zone<br>
+SCES50568;Top Gun - Combat Zones<br>
+SLES50568;Top Gun - Combat Zones<br>
+SLUS29012;Top Gun - Combat Zones [Demo]<br>
+SCES53175;Top Spin<br>
+SLES53175;Top Spin<br>
+SLUS21222;Top Spin<br>
+SLES55125;Top Trumps - Doctor Who<br>
+SLES54635;Top Trumps - Dogs &amp; Dinosaurs<br>
+SLES54634;Top Trumps - Horror &amp; Predators<br>
+SLPM65302;Torakapuu! Dash<br>
+SLPM65301;Torakapuu! Dash [Limited Edition]<br>
+SLPS25812;Tori no Hoshi - Aerial Planet<br>
+SLPS25668;Torikago no Mukougawa - The Angles with Strange Wings<br>
+SLUS21375;Torino 2006 - The Official Game of the XX Olympic Winter Games<br>
+SLES53901;Torino 2006 - The Official Video Game of the XX Olympic Winter Games<br>
+SCPS51013;Torneko’s Adventure 3<br>
+PCPX96323;Toro to Kyuujitsu<br>
+SCPS15015;Toro to Kyuujitsu<br>
+SCPS19212;Toro to Kyuujitsu [PlayStation 2 The Best]<br>
+SCPS19334;Toro to Kyuujitsu [PlayStation 2 the Best]<br>
+SCES53979;Torrente 3 - El Protector<br>
+SCES54117;Torrente 3 - El Protector<br>
+SLES53979;Torrente 3 - El Protector<br>
+SLES54117;Torrente 3 - El Protector<br>
+SLPS20128;Toshiyuki Morikawa Private Collection - Puppet Princess of Marl’s Kingdom<br>
+SCES52022;Total Club Manager 2004<br>
+SLES52022;Total Club Manager 2004<br>
+SCES51128;Total Immersion Racing<br>
+SLES51128;Total Immersion Racing<br>
+SLUS20409;Total Immersion Racing<br>
+SCES53492;Total Overdose<br>
+SLES53492;Total Overdose<br>
+SLUS21283;Total Overdose - A Gunslinger’s Tale in Mexico<br>
+SLUS29170;Total Overdose - A Gunslinger’s Tale in Mexico [Demo]<br>
+SLES54953;Totally Spies! Totally Party<br>
+SLUS21795;Totally Spies! Totally Party<br>
+SCES52666;Tottenham Hotspur - Club Football 2005<br>
+SLES52666;Tottenham Hotspur - Club Football 2005<br>
+SLPS20047;Toudai Shogi<br>
+SLPS20392;Toudai Shogi - Jouseki Dojo Kanketsuhen<br>
+SLPM62684;Toudai Shogi - Jouseki Dojo Kanketsuhen [Mycom The Best]<br>
+SLPS20225;Toudai Shogi - Shikenbisha Dojo [Mycom Best]<br>
+SLPM62087;Touge 3<br>
+SLPM66064;Tough - Dark Fight<br>
+SLPM62613;Tough Dark Fight<br>
+SLPS25189;Toukon Inoki Michi - Puzzle de Daa!<br>
+SCES50570;Tour de France<br>
+SCES51488;Tour de France<br>
+SLES50570;Tour de France, Le<br>
+SLES51488;Tour de France, Le - Centenary Edition<br>
+PCPX96660;Tourist Trophy<br>
+SCAJ20170;Tourist Trophy<br>
+SCUS97502;Tourist Trophy<br>
+SCES53372;Tourist Trophy - The Real Riding Simulator<br>
+SCPS15105;Tourist Trophy - The Real Riding Simulator<br>
+SLES53372;Tourist Trophy - The Real Riding Simulator<br>
+SCPS19324;Tourist Trophy - The Real Riding Simulator [PlayStation 2 The Best]<br>
+SLES55049;Toy Golf Extreme<br>
+SCES52294;Toys Room<br>
+SLES52294;Toys Room, The<br>
+SLPS20090;Train Kit for ARessha de Ikou 2001<br>
+SLPM67007;Train Simulator - Keisei Toei Keikyu<br>
+SLPM67006;Train Simulator - Kyushu Shinkansen<br>
+SLPM65386;Train Simulator - Midosuji Line<br>
+SLPM65472;Train Simulator &amp; Densha de Go! Tokyo Kyuukouhen<br>
+SLPM66371;Train Simulator &amp; Densha de Go! Tokyo Kyuukouhen [Ongakukan Pocket Books]<br>
+SCPS15031;Train Simulator Real, The<br>
+SCPS15035;Train Simulator Real, The - Keihin Keikyu<br>
+SCPS15018;Train Simulator Real, The - Yamanote Sen<br>
+SLKA25175;Transformers<br>
+SLUS20668;Transformers<br>
+SLES55520;Transformers - Revenge of the Fallen<br>
+SLUS21881;Transformers - Revenge of the Fallen<br>
+SLES54755;Transformers - The Game<br>
+SLKA25375;Transformers - The Game<br>
+SLPS25834;Transformers - The Game<br>
+SLUS21602;Transformers - The Game<br>
+SLUS29107;Transformers [Demo]<br>
+SLES53309;Transformers [Director’s Cut]<br>
+SLUS28040;Transformers [Trade Demo]<br>
+SCES52388;Transformers Armada - Prelude to Energon [Special Edition]<br>
+SLES52388;Transformers Armada - Prelude to Energon [Special Edition]<br>
+SLPM65407;Transformers Tatakai<br>
+SLPM65917;Transformers Tatakai [The Best]<br>
+SCES50886;Transworld Surf<br>
+SLES50886;Transworld Surf<br>
+SLUS20356;Transworld Surf<br>
+SCES53824;Trapt<br>
+SLES53824;Trapt<br>
+SLUS21255;Trapt<br>
+SLPM65223;Triange Again<br>
+SLPM65273;Triange Again 2<br>
+SLUS20149;Tribes - Aerial Assault<br>
+SLUS20931;Trigger Man<br>
+SLPM55052;Triggerheart Exelica Enhanced<br>
+ALCH00017;Triggerheart Exelica Enhanced [Nendroid Super Set]<br>
+SCES53076;Triggerman<br>
+SLES53076;Triggerman<br>
+SLPS25167;Triple Play 2002<br>
+SLUS20168;Triple Play 2002<br>
+SLUS20366;Triple Play 2002<br>
+SLES55467;Trivial Pursuit<br>
+SLUS21869;Trivial Pursuit<br>
+SLUS20791;Trivial Pursuit - Unhinged<br>
+SLES55517;Trivial Pursuit [Scandinavia]<br>
+SCES52504;Trivial Pursuit Unhinged<br>
+SCES52544;Trivial Pursuit Unhinged<br>
+SLES52504;Trivial Pursuit Unhinged<br>
+SLES52544;Trivial Pursuit Unhinged<br>
+SCES53452;Trixie in Toyland<br>
+SLES53452;Trixie in Toyland<br>
+SLPM66626;Trouble Fortune Comany - Happy Cure<br>
+SLPM66625;Trouble Fortune Comany - Happy Cure [Limited Edition]<br>
+SLPS20062;Truck Kyousokyoku<br>
+SLES53173;Truck Racing 2<br>
+SCES53616;True Crime - New York City<br>
+SCES53618;True Crime - New York City<br>
+SLES53616;True Crime - New York City<br>
+SLES53618;True Crime - New York City<br>
+SLPM66473;True Crime - New York City<br>
+SLUS21106;True Crime - New York City<br>
+SLPM74243;True Crime - New York City [PlayStation 2 the Best]<br>
+SCES51753;True Crime - Streets of L.A.<br>
+SCES51754;True Crime - Streets of L.A.<br>
+SLES51753;True Crime - Streets of L.A.<br>
+SLES51754;True Crime - Streets of L.A.<br>
+SLPM65729;True Crime - Streets of L.A.<br>
+SLUS20550;True Crime - Streets of L.A.<br>
+SLPM66098;True Crime - Streets of L.A. [CapKore]<br>
+SLPS25880;True Fortune<br>
+SLPS25245;True Love Story - Summer Days and Yet<br>
+SLPS25387;True Love Story - Summer Days, and Yet…<br>
+SLPS25038;True Love Story 3<br>
+SLPS25281;True Love Story 3 [Enterbrain Collection]<br>
+SLPM66935;True Tears<br>
+SCPS11007;Tsuganai<br>
+SLUS20292;Tsugunai - Atonement<br>
+SLPM66787;Tsuika AS+ Eternal Name<br>
+SLPS20219;Tsukande! Mawashite! Dossun Pazuru Egg Mania<br>
+SLPS20196;Tsuki no Hikari - Shizumeru Kane no Satsujin<br>
+SLPS20297;Tsuki no Hikari - Shizumeru Kane no Satsujin [Best Collection]<br>
+SLPS20415;Tsuki no Hikari - Shizumeru Kane no Satsujin [Super Best Collection]<br>
+SLPM65717;Tsuki wa Higashi ni Ha wa Nishi na - Operation Sanctuary<br>
+SLPM65896;Tsuki wa Kirisaku<br>
+SLPM65895;Tsuki wa Kirisaku - Tantei Sagara Kyoichiro<br>
+SCAJ20114;Tsukiyo ni Saraba<br>
+SLKA25261;Tsukiyo ni Saraba<br>
+SLPM65826;Tsukiyo ni Saraba<br>
+TCPS10097;Tsukiyo ni Saraba<br>
+SLPM66599;Tsukiyo ni Saraba [Taito Best]<br>
+TCPS10171;Tsukiyo ni Saraba [Taito Best]<br>
+SLPM66408;Tsuyo Kiss - Mighty Heart<br>
+SLPM66624;Tsuyo Kiss - Mighty Heart [Princess Soft Collection]<br>
+SLPM55154;Tsuyo Kiss 2 Gakki - Swift Love<br>
+SLPM55153;Tsuyo Kiss 2 Gakki - Swift Love [Limited Edition]<br>
+SLPM65141;Tsuzuse Gareijiri<br>
+SCES51980;TT Superbikes<br>
+SLES51980;TT Superbikes<br>
+SLES55409;TT Superbikes Legends<br>
+SLES54611;TT Superbikes Real Road Racing Championship<br>
+SLES54195;Turbo Trucks<br>
+SLUS20333;Turok - Evolution<br>
+SCES50479;Turok Evolution<br>
+SCES51124;Turok Evolution<br>
+SLES50479;Turok Evolution<br>
+SLES51124;Turok Evolution<br>
+SCPS15002;TV DJ<br>
+SLPM62290;TV Kura Emon<br>
+PAPX90204;TVDJ<br>
+SCES53369;Twenty2 Party<br>
+SLES53369;Twenty2 Party<br>
+SCES50986;Twin Caliber<br>
+SCES51226;Twin Caliber<br>
+SLES50986;Twin Caliber<br>
+SLES51226;Twin Caliber<br>
+SLPS25534;Twinkle Star Sprites - La Petite Princesse<br>
+SLPS25713;Twinkle Star Sprites - La Petite Princesse [SNK the Best]<br>
+SCES50360;Twisted Metal - Black<br>
+SCUS97101;Twisted Metal - Black<br>
+SLES50360;Twisted Metal - Black<br>
+SCES51480;Twisted Metal - Black - Online<br>
+SLES51480;Twisted Metal - Black - Online<br>
+SCUS97621;Twisted Metal - HeadOn [Extra Twisted Edition]<br>
+SCUS97179;Twisted Metal Black<br>
+SCUS97195;Twisted Metal Black - Online<br>
+SCUS97196;Twisted Metal Black - Online [Demo]<br>
+SCUS97164;Twisted Metal Black [Demo]<br>
+SCUS97860;Twisted Metal Black Online [Beta]<br>
+SLUS21394;TXR Drift 2<br>
+SCES51220;Ty - The Tazmanian Tiger<br>
+SLES51220;Ty - The Tazmanian Tiger<br>
+SLUS20571;Ty the Tasmanian Tiger<br>
+SLUS21057;Ty the Tasmanian Tiger 2 - Bush Rescue<br>
+SLUS21253;Ty the Tasmanian Tiger 3<br>
+SLES53366;Ty the Tasmanian Tiger 3 - Night of the Quinkan<br>
+SCES52709;Ty the Tazmanian Tiger 2 - Bush Rescue<br>
+SLES52709;Ty the Tazmanian Tiger 2 - Bush Rescue<br>
+SLPS20163;Typing Kengo 634<br>
+SLPS20162;Typing Kengo 634 [with Keyboard]<br>
+SLPS20175;Typing Love Story - Boys Be<br>
+SLPS20081;Typing Namidabashi - Ashita no Joe Touda<br>
+SLPS20080;Typing Namidabashi - Ashita no Joe Touda [USB Keyboard]<br>
+SLPM62566;Typing of the Dead - Zombie Panic<br>
+SLPS20174;Typing Renai Hakusho - Boys Be… [Keyboard Set]<br>
+SCPS56011;U - Underwater Unit<br>
+SLPM60176;U - Underwater Unit<br>
+SCES52594;UMove SuperSports<br>
+SLES52594;UMove SuperSports<br>
+SLPM62070;UchuJintte Naani<br>
+SLPS25294;Uchuu no Stellvia<br>
+SLPS25162;Uchuu Senkan Yamato - Ankoku Seidan Teikoku no Gyakushuu<br>
+SLPS25161;Uchuu Senkan Yamato - Ankoku Seidan Teikoku no Gyakushuu [Special Edition]<br>
+SLPS25095;Uchuu Senkan Yamato - Iscandar he no Tsuioku<br>
+SLPS25080;Uchuu Senkan Yamato - Iscandar he no Tsuioku [Special Edition]<br>
+SLPS25164;Uchuu Senkan Yamato - Nijuu Ginga no Houkai<br>
+SCES50195;UEFA Challenge<br>
+SLES50195;UEFA Challenge<br>
+SCES50398;UEFA Champions League<br>
+SCES54511;UEFA Champions League<br>
+SCES54512;UEFA Champions League<br>
+SCES54513;UEFA Champions League<br>
+SLES50398;UEFA Champions League<br>
+SLES54511;UEFA Champions League<br>
+SLES54512;UEFA Champions League<br>
+SLES54513;UEFA Champions League<br>
+SCES52909;UEFA Champions League 20042005<br>
+SLES52909;UEFA Champions League 20042005<br>
+SCES52910;UEFA Champions League 2005<br>
+SCES52911;UEFA Champions League 2005<br>
+SCES52912;UEFA Champions League 2005<br>
+SLES52910;UEFA Champions League 2005<br>
+SLES52911;UEFA Champions League 2005<br>
+SLES52912;UEFA Champions League 2005<br>
+SLUS21581;UEFA Champions League 20062007<br>
+SLUS20936;UEFA Euro 2004<br>
+SLUS21699;UEFA Euro 2008<br>
+SLES55104;UEFA EURO 2008 - AustriaSwitzerland<br>
+SLPS25601;Ueki no Housoku - Taosu Zeroberuto Juudan!!<br>
+SLUS29022;UFC - Throwdown [Demo]<br>
+SLUS28009;UFC - Throwdown [Trade Demo]<br>
+SLUS20596;UFC - Ultimate Fighting Championship - Sudden Impact<br>
+SLUS20252;UFC - Ultimate Fighting Championship - Throwdown<br>
+SLPS25355;UFC 2004 - Ultimate Fighting Championship<br>
+SCES52204;UFC Sudden Impact<br>
+SLES52204;UFC Sudden Impact<br>
+SCES50999;UFC Throwdown<br>
+SLES50999;UFC Throwdown<br>
+SCES52394;UFEA Euro 2004<br>
+SCES52395;UFEA Euro 2004<br>
+SLES52394;UFEA Euro 2004<br>
+SLES52395;UFEA Euro 2004<br>
+SCED53798;Ufficiale PlayStation 2 Italia Kids Special 2005 Demo<br>
+SCED53946;Ufficiale PlayStation 2 Special Platinum 2006<br>
+SCED54682;Ufficiale PlayStation 2 Speciale Platinum 2007<br>
+SCED54730;Ufficiale PlayStation 2 Speciale Racing 2007<br>
+SLES55088;Ultimate Board Game Collection<br>
+SLUS21366;Ultimate Board Game Collection<br>
+SCES52515;Ultimate Casino<br>
+SLES52515;Ultimate Casino<br>
+SLPM62213;Ultimate Fighting Championship 2 - TapOut<br>
+SLPM65166;Ultimate Fighting Championship 2 - TapOut<br>
+SCES51625;Ultimate Mindgames<br>
+SLES51625;Ultimate Mindgames<br>
+SLES55482;Ultimate Ninja 4 - Naruto Shippuden<br>
+SLPM62698;Ultimate Pro Pinball<br>
+TCPS10128;Ultimate Pro Pinball<br>
+SCES53508;Ultimate ProPinball<br>
+SLES53508;Ultimate ProPinball<br>
+SCES53390;Ultimate SpiderMan<br>
+SCES53391;Ultimate SpiderMan<br>
+SLES53390;Ultimate SpiderMan<br>
+SLES53391;Ultimate SpiderMan<br>
+SLPM66404;Ultimate SpiderMan<br>
+SLUS20870;Ultimate SpiderMan<br>
+SLES53672;Ultimate SpiderMan [Limited Edition]<br>
+SLUS21285;Ultimate SpiderMan [Limited Edition]<br>
+SLPS25364;Ultraman<br>
+SLPS73220;Ultraman [PlayStation 2 The Best]<br>
+SLPS25529;Ultraman Fighting Evolution - Rebirth<br>
+SLPS25800;Ultraman Fighting Evolution - Rebirth [Banpresto Best]<br>
+SCPS55046;Ultraman Fighting Evolution 2<br>
+SLPS25155;Ultraman Fighting Evolution 2<br>
+SLPS73422;Ultraman Fighting Evolution 2 [PlayStation 2 The Best]<br>
+SLPS25441;Ultraman Fighting Evolution 3<br>
+SLPS25799;Ultraman Fighting Evolution 3 [Banpresto Best]<br>
+SLPS20420;Ultraman Nexus<br>
+SLPM66864;Umisho<br>
+SLPM55175;Under the Moon - Crescent<br>
+SCES52719;Under the Skin<br>
+SLES52719;Under the Skin<br>
+SLUS20985;Under the Skin<br>
+SCPS51009;Underwater Unit<br>
+SLPS20194;Underwater Unit<br>
+SCES52108;Underworld - The Eternal War<br>
+SCES52109;Underworld - The Eternal War<br>
+SLES52108;Underworld - The Eternal War<br>
+SLES52109;Underworld - The Eternal War<br>
+SLPS25010;Unison<br>
+SLUS20173;Unison<br>
+SLUS29004;Unison &amp; Dead or Alive 2 Hardcore [Demo]<br>
+SCES51606;Unlimited Saga<br>
+SLAJ25003;Unlimited SaGa<br>
+SLES51606;Unlimited Saga<br>
+SLPS25199;Unlimited Saga<br>
+SLUS20678;Unlimited SaGa<br>
+SLPS25185;Unlimited SaGa [Limited Edition]<br>
+SLPM62471;Uno [SuperLite 2000 Series]<br>
+SCES50074;Unreal Tournament<br>
+SLES50074;Unreal Tournament<br>
+SLUS20034;Unreal Tournament<br>
+SCAJ20088;UO Nanatsu no Mizu to Densetsu no Nushi<br>
+SLPM55274;Uragiri wa Boku no Namae o Shitteiru<br>
+SCES53991;Urban Chaos - Riot Response<br>
+SLES53991;Urban Chaos - Riot Response<br>
+SLPM66767;Urban Chaos - Riot Response<br>
+SLUS21390;Urban Chaos - Riot Response<br>
+SLES55082;Urban Constructor<br>
+SCES52957;Urban Extreme<br>
+SLES52957;Urban Extreme<br>
+SCES50849;Urban Freestyle Soccer<br>
+SLES50849;Urban Freestyle Soccer<br>
+SCAJ20152;Urban Reign<br>
+SCES53688;Urban Reign<br>
+SLES53688;Urban Reign<br>
+SLPS25557;Urban Reign<br>
+SLUS21209;Urban Reign<br>
+SCES52908;Urbz<br>
+SLAJ25052;Urbz, The - Sims in the City<br>
+SLES52908;Urbz, The - Sims in the City<br>
+SLPM65807;Urbz, The - Sims in the City<br>
+SLUS21066;Urbz, The - Sims in the City<br>
+SLPM66028;Ururun Quest<br>
+SLPM62281;US Open 2002<br>
+SCES50939;USA Racer<br>
+SLES50939;USA Racer<br>
+SLPS20207;Usagi - Yasei no Topai<br>
+SLPS20264;Usagi - Yasei no Topai - The Arcade<br>
+SLPS25323;Usagi - Yasei no Topai - Yamashiro MahjongHen<br>
+SLPM62533;Usagi - Yasei no Topai The Arcade - Yamashiro MahjongHen<br>
+SLPM65641;Utau - Tumbling Dice<br>
+SLPS25679;Utawareru Mono<br>
+SLPS25678;Utawareru Mono [Limited Edition]<br>
+PBPX95202;Utility Disc Version 1.01<br>
+PBPX95203;Utility Disc Version 1.01<br>
+SCAJ20008;VRally 3<br>
+SCES50725;VRally 3<br>
+SLES50725;VRally 3<br>
+SLPM65191;VRally 3<br>
+SLPM65539;VRally 3<br>
+SLUS20496;VRally 3<br>
+SCES52639;V8 Supercars 2<br>
+SLES52639;V8 Supercars 2<br>
+SCES53089;V8 Supercars 3<br>
+SLES53089;V8 Supercars 3<br>
+SCES50767;V8 Supercars Australia - Race Driver<br>
+SLES50767;V8 Supercars Australia - Race Driver<br>
+SCAJ20177;Valkyrie Profile 2 - Silmeria<br>
+SCKA20079;Valkyrie Profile 2 - Silmeria<br>
+SLES54644;Valkyrie Profile 2 - Silmeria<br>
+SLPM66419;Valkyrie Profile 2 - Silmeria<br>
+SLUS21452;Valkyrie Profile 2 - Silmeria<br>
+SCAJ20197;Valkyrie Profile 2 - Silmeria [Ultimate Hits]<br>
+SLPM66782;Valkyrie Profile 2 - Silmeria [Ultimate Hits]<br>
+SLPS20386;Value 2000 Series - Igo 4<br>
+SLPS20387;Value 2000 Series - Shogi 4<br>
+SLPM65998;Vampire Darkstalkers Collection<br>
+SLPM66637;Vampire Darkstalkers Collection [Capcom the Best]<br>
+SCES50411;Vampire Night<br>
+SCPS55003;Vampire Night<br>
+SLES50411;Vampire Night<br>
+SLPS25077;Vampire Night<br>
+SLUS20221;Vampire Night<br>
+SLPS73412;Vampire Night [PlayStation 2 The Best]<br>
+SLPM62506;Vampire Panic<br>
+SLPM62507;Vampire Panic<br>
+SLPM65618;Vampire Panic<br>
+SCES51908;Van Helsing<br>
+SLES51908;Van Helsing<br>
+SLPM65723;Van Helsing<br>
+SLPM65983;Van Helsing<br>
+SLUS20738;Van Helsing<br>
+SCUS97153;Vans Warped Tour ‘01 [Demo]<br>
+SCES52477;Vegas Casino II<br>
+SLES52477;Vegas Casino II<br>
+SLUS21226;Velocity<br>
+SLPS20034;Velvet File<br>
+SLPS25037;Velvet File Plus<br>
+SLPS25097;Velvet File Plus<br>
+SCAJ20012;Venus &amp; Braves<br>
+SLPS25196;Venus &amp; Braves<br>
+SLPS73236;Venus &amp; Braves [PlayStation 2 The Best]<br>
+SLPS25195;Venus &amp; Braves [Premium Pack]<br>
+SCES50481;Vexx<br>
+SLES50481;Vexx<br>
+SLUS20383;Vexx<br>
+SCPS11032;Vib Ripple<br>
+SLPS25128;Victorious Boxer - Championship Version<br>
+SLPS25129;Victorious Boxer - Championship Version<br>
+SCES50280;Victorious Boxers<br>
+SLES50280;Victorious Boxers<br>
+SLPS25012;Victorious Boxers<br>
+SLPS73401;Victorious Boxers - Championship Edition [PlayStation 2 The Best]<br>
+SLUS20282;Victorious Boxers - Ippo’s Road to Glory<br>
+SLUS29013;Victorious Boxers - Ippo’s Road to Glory [Demo]<br>
+SCES53338;Victorious Boxers 2 - Fighting Spirit<br>
+SLES53338;Victorious Boxers 2 - Fighting Spirit<br>
+SLUS21204;Victorious Boxers 2 - Fighting Spirit<br>
+SLPS25287;Victorious Boxers 2 - Ippo’s Road to Glory<br>
+SLPM62511;Victory Wings - Zero Pilot Series<br>
+SCES52616;Video Poker &amp; Blackjack<br>
+SLES52616;Video Poker &amp; Blackjack<br>
+SCES52798;Vietcong - Purple Haze<br>
+SCES52799;Vietcong - Purple Haze<br>
+SLES52798;Vietcong - Purple Haze<br>
+SLES52799;Vietcong - Purple Haze<br>
+SLUS21068;Vietcong - Purple Haze<br>
+SCES52678;Viewtiful Joe<br>
+SLES52678;Viewtiful Joe<br>
+SLUS20951;Viewtiful Joe<br>
+SLKA25452;Viewtiful Joe - A New Hope [BigHits Series]<br>
+SLPM65699;Viewtiful Joe - Aratanaru Kibo<br>
+SCES52868;Viewtiful Joe 2<br>
+SLES52868;Viewtiful Joe 2<br>
+SLPM65824;Viewtiful Joe 2<br>
+SLUS20939;Viewtiful Joe 2<br>
+SLPM65683;Violet no Atelier [Gust Best Price]<br>
+GUST00002;Violet no Atelier [Limited Edition]<br>
+SCCS40015;Viorate no Atelier - Gramnad no Renkinjutsushi 2<br>
+SLPM65311;Viorate no Atelier - The Alchemist of Gramnad<br>
+SLPM65310;Viorate no Atelier - The Alchemist of Gramnad [Limited Edition]<br>
+SCES50730;VIP<br>
+SLES50730;VIP<br>
+SCES51229;Virtua Cop - Elite Edition<br>
+SLES51229;Virtua Cop - Elite Edition<br>
+SLPM62205;Virtua Cop ReBirth<br>
+SLPM62215;Virtua Cop ReBirth<br>
+SCES51699;Virtua Fighter - 10th Anniversary Edition<br>
+SLES51699;Virtua Fighter - 10th Anniversary Edition<br>
+SLPM68018;Virtua Fighter - 10th Anniversary Edition<br>
+SLAJ25042;Virtua Fighter - Cyber Generation<br>
+SCES50759;Virtua Fighter 4<br>
+SLES50759;Virtua Fighter 4<br>
+SLPM62130;Virtua Fighter 4<br>
+SLPM62158;Virtua Fighter 4<br>
+SLUS20323;Virtua Fighter 4<br>
+SLKA25188;Virtua Fighter 4 - Evolution<br>
+SLPM65270;Virtua Fighter 4 - Evolution<br>
+SLUS20616;Virtua Fighter 4 - Evolution<br>
+SCES51616;Virtua Fighter 4 Evolution<br>
+SLES51616;Virtua Fighter 4 Evolution<br>
+SLUS20977;Virtua Fighter Cyber Generation<br>
+SLPM65632;Virtua Fighter Cyber Generation - Ambition of the Judgement Six<br>
+SLPM60242;Virtua Fighter Cyber Generation - Ambition of the Judgement Six [Demo]<br>
+SCES54153;Virtua Pro Football<br>
+SLES54153;Virtua Pro Football<br>
+SLPM66442;Virtua Pro Football<br>
+SCES51232;Virtua Tennis 2<br>
+SLES51232;Virtua Tennis 2<br>
+SLAJ25006;Virtual Fighter 4 - Evolution<br>
+SLAJ25014;Virtual On - Marz<br>
+SLPM65303;Virtual On - Marz<br>
+SLPM74421;Virtual On - Marz [PlayStation 2 The Best]<br>
+SLUS20674;Virtual On Marz<br>
+SCES51022;Virtual Racer - Jaques Villeneuve<br>
+SLES51022;Virtual Racer - Jaques Villeneuve<br>
+SLPS25260;Virtual View - Megumi<br>
+SLPS25259;Virtual View - Nemoto Harumi<br>
+SLPS25258;Virtual View - R.C.T. Eyes Play<br>
+SLPS25071;Visual Mix - Ayumi Hamasaki Dome Tour 2001<br>
+SLPS25923;Vitamin Z<br>
+SLPS25922;Vitamin Z [Limited Edition]<br>
+SLPS25761;VitaminX<br>
+SLPS25760;VitaminX [Limited Edition]<br>
+SLPM65806;VM Japan<br>
+SCES52520;Volleyball Challenge<br>
+SLES52520;Volleyball Challenge<br>
+SLPM62770;Volleyball World Cup - Venus Evolution<br>
+SCES51765;Volleyball Xciting<br>
+SLES51765;Volleyball Xciting<br>
+SLPM65672;W - Wish<br>
+SLPM65671;W - Wish [Limited Edition]<br>
+SCES50183;Wacky Races<br>
+SLES50183;Wacky Races<br>
+SLES54670;Wacky Races - Mad Motors<br>
+SLES54956;Wacky Zoo GP<br>
+SCAJ30004;Waga Ryuomiyo - Pride of the Dragon Peace<br>
+SCPS15080;Waga Ryuomiyo - Pride of the Dragon Peace<br>
+PAPX90521;Waga Ryuu o Miyo - Pride of the Dragon Peace<br>
+SCES51272;Wakeboarding Unleashed<br>
+SCES51273;Wakeboarding Unleashed<br>
+SLES51272;Wakeboarding Unleashed<br>
+SLES51273;Wakeboarding Unleashed<br>
+SLUS20418;Wakeboarding Unleashed featuring Shaun Murray<br>
+SLPM62285;Waku Waku Volley 2<br>
+SLPM62481;Waku Waku Volleyball 2 [Superlite 2000 Series]<br>
+SLUS21736;WallE<br>
+SLUS21312;Wallace &amp; Gromit - The Curse of the WereRabbit<br>
+SCES51372;Wallace &amp; Gromit in Project Zoo<br>
+SCES51989;Wallace &amp; Gromit in Project Zoo<br>
+SCES52026;Wallace &amp; Gromit in Project Zoo<br>
+SLES51372;Wallace &amp; Gromit in Project Zoo<br>
+SLES51989;Wallace &amp; Gromit in Project Zoo<br>
+SLES52026;Wallace &amp; Gromit in Project Zoo<br>
+SLUS20647;Wallace &amp; Gromit in Project Zoo<br>
+SCES53621;Wallace &amp; Grommit - The Curse of the Were Rabbit<br>
+SLES53621;Wallace &amp; Grommit - The Curse of the Were Rabbit<br>
+SLPM66327;Wallace and Gromit - The Curse of the WereRabbit<br>
+SLPM55177;Wand of Fortune<br>
+SLPM55246;Wand of Fortune - Mirai e no Prologue<br>
+SLPM55176;Wand of Fortune [Limited Edition]<br>
+SRP200201;Wand of Fortune Twin Pack<br>
+SCKA20061;Wanda to Kyozou [Shadow of the Colossus]<br>
+SCPS15097;Wanda to Kyozou [Shadow of the Colossus]<br>
+SCPS19320;Wanda to Kyozou [Shadow of the Colossus] [PlayStation 2 The Best]<br>
+SCPS19335;Wander to Kyozou [PlayStation 2 the Best Reprint]<br>
+SLPS20185;Wangan Midnight<br>
+SCES51973;War Chess<br>
+SLES51973;War Chess<br>
+SCES51224;War of the Monsters<br>
+SCUS97197;War of the Monsters<br>
+SLES51224;War of the Monsters<br>
+SLPM65412;War of the Monsters<br>
+SCUS97260;War of the Monsters [Demo]<br>
+SCES50958;Warhammer 40<br>
+SLUS29049;Warhammer 40,000 - Fire Warrior [Demo]<br>
+SLES50958;Warhammer 40,000 - Firewarrior<br>
+SLUS20597;Warhammer 40K - Fire Warrior<br>
+SLPM62292;Warrior Blade - Rasten vs Barbarian<br>
+SCAJ20003;Warrior in Argus<br>
+SCAJ20016;Warrior of Argus<br>
+SCES53443;Warriors<br>
+SCES50187;Warriors of Might and Magic<br>
+SLES50187;Warriors of Might and Magic<br>
+SLPM65132;Warriors of Might and Magic<br>
+SLUS20006;Warriors of Might and Magic<br>
+SCES54845;Warriors Orochi<br>
+SLES54845;Warriors Orochi<br>
+SLUS21662;Warriors Orochi<br>
+SLUS21803;Warriors Orochi 2<br>
+SLES53443;Warriors, The<br>
+SLUS21215;Warriors, The<br>
+SLUS21387;Warship Gunner 2<br>
+SLPM66656;Warship Gunner 2 - Change of Direction [Koei the Best]<br>
+SLPM55250;Warship Gunner 2 - Koutetsu no Houkou [Koei Teiban Series]<br>
+SCPS51008;Wave Rally<br>
+SLPS20170;Wave Rally<br>
+SLUS20313;Wave Rally<br>
+SCES50921;Way of the Samurai<br>
+SLES50921;Way of the Samurai<br>
+SLUS20407;Way of the Samurai<br>
+SCES52275;Way of the Samurai 2<br>
+SLES52275;Way of the Samurai 2<br>
+SLUS20893;Way of the Samurai 2<br>
+SLPM66449;We Are<br>
+SLPM66839;We Are [Best Hit Selection]<br>
+SLPM66448;We Are [Limited Edition]<br>
+SCES53828;We Love Katamari<br>
+SLES53828;We Love Katamari<br>
+SLUS21230;We Love Katamari<br>
+SCES50503;Weakest Link<br>
+SLES50503;Weakest Link<br>
+SCES50709;Weakest Link [Le Maillon Fable]<br>
+SLES50709;Weakest Link [Le Maillon Fable]<br>
+SLPM62711;Welcome to Sheep Village [Superlite 2000]<br>
+SCUS97394;Welcome to the World of Online Gaming for Your PlayStation 2 [Demo]<br>
+SLPM62349;Welcome to Universal Studios Japan<br>
+SLUS20790;Wheel of Fortune<br>
+SCES51958;Whiplash<br>
+SLES51958;Whiplash<br>
+SLUS20684;Whiplash<br>
+SLUS29080;Whiplash [Demo]<br>
+SCES51126;Whirl Tour<br>
+SLES51126;Whirl Tour<br>
+SLUS20489;Whirl Tour<br>
+SLPM66607;White Breath - Kizuna<br>
+SLPM66606;White Breath - Kizuna [First Print - Limited Edition]<br>
+SLPM66215;White Clarity - And, the Tears Became You<br>
+SLPM66214;White Clarity - And, the Tears Became You [First Print Limited Edition]<br>
+SLPM66078;White Princess the Second<br>
+SLPM66588;White Princess the Second [2800 Collection]<br>
+SCES51451;Whiteout<br>
+SLES51451;Whiteout<br>
+SLUS20599;Whiteout<br>
+SCES50495;Who Wants to be a Millionaire - 2nd Edition<br>
+SLES50495;Who Wants to be a Millionaire - 2nd Edition<br>
+SCES54199;Who Wants to be a Millionaire - Party Edition<br>
+SLES54199;Who Wants to be a Millionaire - Party Edition<br>
+SCES50497;Who Wants to be a Millionaire 2 [Wer wird Millionar 2]<br>
+SLES50497;Who Wants to be a Millionaire 2 [Wer wird Millionar 2]<br>
+SCPS15023;Wild ARMs - Advanced 3rd<br>
+SCPS15024;Wild ARMs - Advanced 3rd<br>
+SCPS55006;Wild ARMs - Advanced 3rd<br>
+SCPS19205;Wild ARMs - Advanced 3rd [PlayStation 2 The Best]<br>
+SCAJ30002;Wild ARMs - Alter Code F<br>
+SCPS17002;Wild ARMs - Alter Code F<br>
+SLUS20937;Wild ARMs - Alter Code F<br>
+SCPS19253;Wild ARMs - Alter Code F [PlayStation 2 The Best - Reprint]<br>
+SCPS19251;Wild ARMs - Alter Code F [PlayStation 2 The Best]<br>
+SCAJ20123;Wild ARMs - The 4th Detonator<br>
+SCPS15091;Wild ARMs - The 4th Detonator<br>
+SCPS15092;Wild ARMs - The 4th Detonator<br>
+SCPS19322;Wild ARMs - The 4th Detonator [PlayStation 2 The Best - Reprint]<br>
+SCPS19323;Wild ARMs - The 4th Detonator [PlayStation 2 The Best - Reprint]<br>
+SCPS19313;Wild ARMs - The 4th Detonator [PlayStation 2 The Best]<br>
+PAPX90524;Wild ARMs - The Vth Vanguard<br>
+SCAJ20183;Wild ARMs - The Vth Vanguard<br>
+SCPS15118;Wild ARMs - The Vth Vanguard<br>
+SCPS19333;Wild ARMs - The Vth Vanguard [PlayStation 2 the Best]<br>
+SCES51307;Wild ARMs 3<br>
+SCUS97203;Wild ARMs 3<br>
+SLES51307;Wild ARMs 3<br>
+SCUS97224;Wild ARMs 3 [Demo]<br>
+PCPX96654;Wild ARMs 4<br>
+SCES54239;Wild ARMs 4<br>
+SLES54239;Wild ARMs 4<br>
+SLUS21292;Wild ARMs 4<br>
+SLUS21615;Wild ARMs 5<br>
+SLES54972;Wild ARMs 5 [10th Anniversary Edition]<br>
+SLES53595;Wild Water Adrenaline featuring Salomon<br>
+SCES50009;Wild Wild Racing<br>
+SLPS20021;Wild Wild Racing<br>
+SLUS20108;Wild Wild Racing<br>
+SLPM66842;Will O’ Wisp<br>
+SLPM55051;Will O’ Wisp - Easter no Kiseki<br>
+WLFD00810;Will O’ Wisp - Easter no Kiseki [Twin Pack]<br>
+SLPM66841;Will O’ Wisp [Limited Edition]<br>
+SLPM62023;Winback<br>
+SLPM62201;Winback<br>
+SLUS20160;Winback - Covert Operations<br>
+SLPM62567;Winback [Koei Best Series]<br>
+SLPM62299;Winback [Koei The Best]<br>
+SLPM66431;WinBack 2 - Project Poseidon<br>
+SLPM55113;WinBack 2 - Project Poseidon [Koei Teiban Series]<br>
+SLUS20947;Winback 2nd Operation<br>
+SLPM65464;Wind - A Breath of Heart<br>
+SLPM66635;Wind - A Breath of Heart [Alchemist Best Collection]<br>
+SLUS21084;Winnie the Pooh’s Rumbly Tumbly Adventure<br>
+SLUS21464;Winning Eleven - Pro Evolution Soccer 2007<br>
+SLKA25381;Winning Eleven 10<br>
+SLKA25153;Winning Eleven 10 - Liveware Edition<br>
+SLPM66885;Winning Eleven 2008<br>
+SLUS20623;Winning Eleven 6<br>
+SLPM62268;Winning Eleven 6 - Final Evolution<br>
+SLUS20863;Winning Eleven 7 World Soccer - International<br>
+SLPM65788;Winning Eleven 8 - Liveware Evolution<br>
+SLKA25298;Winning Eleven 9<br>
+SLKA25359;Winning Eleven 9 - Liveware Edition<br>
+SLPM62058;Winning Post 4 - Maximum 2001 &amp; GI Jockey 2 2001 [Super Value Set]<br>
+SLPM62019;Winning Post 4 Maximum<br>
+SLPM62060;Winning Post 4 Maximum 2001<br>
+SLPM62202;Winning Post 4 Maximum 2001<br>
+SLPM62123;Winning Post 5<br>
+SLPM62221;Winning Post 5 - Max 2002<br>
+SLPM62279;Winning Post 5 - Maximum 2002<br>
+SLPM65298;Winning Post 5 - Maximum 2003<br>
+SLPM62517;Winning Post 5 [Koei The Best]<br>
+SLPM65346;Winning Post 6<br>
+SLPM66173;Winning Post 6<br>
+SLPM62590;Winning Post 6 - 2005 Nendoban<br>
+SLPM65893;Winning Post 6 - 2005 Nendoban<br>
+SLPM65894;Winning Post 6 - 2005 Version<br>
+SLPM66559;Winning Post 6 [KOEI Selection]<br>
+SLPM65582;Winning Post 6 Maximum 2004<br>
+SLPM66087;Winning Post 7<br>
+SLPM66702;Winning Post 7 - Maximum 2007<br>
+SLPM66811;Winning Post 7 [Koei the Best]<br>
+KOEI00043;Winning Post 7 [Premium Box]<br>
+SLPM66342;Winning Post 7 Maximum 2006<br>
+SLPM66950;Winning Post 7 Maximum 2008<br>
+KOEI00015;Winning Post Kouryaku Box<br>
+SLPM55150;Winning Post World<br>
+SLPM55253;Winning Post World 2010<br>
+SCES53948;Winter Sports<br>
+SLES53948;Winter Sports<br>
+SLUS21849;Winter Sports 2 - The Ultimate Challenge<br>
+SLES54939;Winter Sports 2008 - The Ultimate Challenge<br>
+SCES53219;Winx Club<br>
+SLES53219;Winx Club<br>
+SCED50768;WipEout Fusion<br>
+SCES50005;Wipeout Fusion<br>
+SLES50005;Wipeout Fusion<br>
+SLUS20462;Wipeout Fusion<br>
+SCES54748;Wipeout Pulse<br>
+SLPM65484;WISP - Word Image Sound Play<br>
+SCES53716;Without Warning<br>
+SLES53716;Without Warning<br>
+SLUS21156;Without Warning<br>
+SLUS20259;Wizadry - Tale of the Forsaken<br>
+SCES51118;Wizardry - Tales of the Forsaken Land<br>
+SLES51118;Wizardry - Tales of the Forsaken Land<br>
+SLPM62409;Wizardry Empire III - Ancestry of the Emperor<br>
+SLPM62550;Wizardry Empire III - Ancestry of the Emperor [Good Price - Limited Edition]<br>
+SLPM62551;Wizardry Empire III - Ancestry of the Emperor [Good Price]<br>
+TCPS10166;Wizardry Gaiden<br>
+SLPM62742;Wizardry Gaiden - Sentou no Kangoku - Prisoners of the Battles<br>
+SLPM62603;Wizardry Summoner<br>
+SLPM62720;Wizardry Summoner [Taito The Best]<br>
+SLPM65840;Wizardry X - Zensen no Gakufu<br>
+SLPM66234;Wizardry X - Zensen no Gakufu [Wonder Price]<br>
+SLPM66749;Wizardry X 2 - Mugen no Gakuto [Wonder Price]<br>
+SLPM66300;Wizardry Xth - Mugen no Gakuto<br>
+SCES50854;WM Nationalspieler<br>
+SLES50854;WM Nationalspieler<br>
+SLUS21742;Women’s Volleyball Championship<br>
+SLPM67001;Wonder Zone<br>
+XSPL67001;Wonder Zone<br>
+SCES50613;Woody Woodpecker<br>
+SLES50613;Woody Woodpecker<br>
+SLUS20341;Woody Woodpecker - Escape from Buzz Buzzard Park<br>
+SLUS21340;World Championship Cards<br>
+SLUS21457;World Championship Paintball<br>
+SCES53130;World Championship Poker<br>
+SLES53130;World Championship Poker<br>
+SLUS21028;World Championship Poker<br>
+SLUS21176;World Championship Poker 2 featuring Howard Lederer<br>
+SLUS21412;World Championship Poker featuring Howard Lederer - AllIn<br>
+SCES52483;World Championship Pool 2004<br>
+SLES52483;World Championship Pool 2004<br>
+SLUS20760;World Championship Pool 2004<br>
+SCES52312;World Championship Rugby<br>
+SLES52312;World Championship Rugby<br>
+SCES50395;World Championship Snooker 2002<br>
+SLES50395;World Championship Snooker 2002<br>
+SCES51398;World Championship Snooker 2003<br>
+SLES51398;World Championship Snooker 2003<br>
+SCES52386;World Championship Snooker 2004<br>
+SLES52386;World Championship Snooker 2004<br>
+SCES53082;World Championship Snooker 2005<br>
+SLES53082;World Championship Snooker 2005<br>
+SCES50170;World Destruction League - Thunder Tanks<br>
+SLES50170;World Destruction League - Thunder Tanks<br>
+SLUS20005;World Destruction League - Thunder Tanks<br>
+SCES50262;World Destruction League - War Jets<br>
+SLES50262;World Destruction League - War Jets<br>
+SLUS20007;World Destruction League - War Jetz<br>
+SLPS20195;World Fantasista<br>
+SCES52516;World Fighting<br>
+SLES52516;World Fighting<br>
+SLPM66324;World Football Climax<br>
+SLPM62142;World Grand Prix<br>
+SLPS25782;World Heroes - Gorgeous<br>
+SLES55233;World Heroes Anthology<br>
+SLUS21725;World Heroes Anthology<br>
+SLPS25933;World Heroes Gorgeous [NeoGeo Online Collection the Best]<br>
+SCES51509;World of Outlaws - Sprint Cars<br>
+SLES51509;World of Outlaws - Sprint Cars<br>
+SLUS20283;World of Outlaws - Sprint Cars 2002<br>
+SCES53689;World Poker Tour 2K6<br>
+SLES53689;World Poker Tour 2K6<br>
+SLUS21333;World Poker Tour 2K6<br>
+SLUS21472;World Pool Challenge '06<br>
+SCES51387;World Racing<br>
+SLES51387;World Racing<br>
+SCES53646;World Racing 2<br>
+SLES53646;World Racing 2<br>
+SLPM65284;World Rallt Championship II Extreme<br>
+SLPM65573;World Rallt Championship II Extreme [Spike The Best]<br>
+SCES50139;World Rally Championship<br>
+SLES50139;World Rally Championship<br>
+SCES51684;World Rally Championship 3<br>
+SLES51684;World Rally Championship 3<br>
+SLPM65583;World Rally Championship 3<br>
+SCES52389;World Rally Championship 4<br>
+SLES52389;World Rally Championship 4<br>
+SLPM65975;World Rally Championship 4<br>
+SCES50934;World Rally Championship II Extreme<br>
+SCES50935;World Rally Championship II Extreme<br>
+SLES50934;World Rally Championship II Extreme<br>
+SLUS20611;World Series Baseball 2K3<br>
+SCES53724;World Series of Poker<br>
+SLES53724;World Series of Poker<br>
+SLUS21301;World Series of Poker<br>
+SCES54448;World Series of Poker - Tournament of Champions<br>
+SLES54448;World Series of Poker - Tournament of Champions<br>
+SLUS21491;World Series of Poker - Tournament of Champions<br>
+SLES54961;World Series of Poker 2008 - Battle for the Bracelets<br>
+SLUS21686;World Series of Poker 2008 - Battle for the Bracelets<br>
+SCES54013;World Snooker Championship 2007<br>
+SLES54013;World Snooker Championship 2007<br>
+SLUS21117;World Soccer - Winning Eleven 8 - International<br>
+SLUS21220;World Soccer - Winning Eleven 9 International<br>
+SLPM66374;World Soccer Winning Eleven 10<br>
+SLPM55131;World Soccer Winning Eleven 2009<br>
+SLPM55209;World Soccer Winning Eleven 2010<br>
+SLPM55258;World Soccer Winning Eleven 2010 - Aoki Samurai no Chousen<br>
+SLAJ25115;World Soccer Winning Eleven 2011<br>
+SLPM55276;World Soccer Winning Eleven 2011<br>
+SLPM55294;World Soccer Winning Eleven 2012<br>
+SLPM62053;World Soccer Winning Eleven 5<br>
+SLPM62113;World Soccer Winning Eleven 5 - Final Evolution<br>
+SLPM62159;World Soccer Winning Eleven 6<br>
+SLAJ25005;World Soccer Winning Eleven 7<br>
+SLPM62356;World Soccer Winning Eleven 7<br>
+SCCS40014;World Soccer Winning Eleven 7 - International<br>
+SLPM65498;World Soccer Winning Eleven 7 - International<br>
+SLPM65497;World Soccer Winning Eleven 7 - International [Limited Edition]<br>
+SLPM65657;World Soccer Winning Eleven 8<br>
+SCCS40022;World Soccer Winning Eleven 8 - Asia Championship<br>
+SLPM66009;World Soccer Winning Eleven 9 [Bonus Pack]<br>
+SLPM66255;World Soccer Winning Eleven 9 [Bonus Pack]<br>
+SCES54080;World Super Police<br>
+SLES54080;World Super Police<br>
+SLPM65761;World Super Police<br>
+SLUS21656;World Superbikes '07<br>
+SLPM66135;World Tank Museum For Game - Toubu Sensen Success<br>
+SCUS97172;World Tour Soccer 2002<br>
+SCUS97192;World Tour Soccer 2002 [Demo]<br>
+SCUS97233;World Tour Soccer 2003<br>
+SCUS97236;World Tour Soccer 2003 [Demo]<br>
+SCUS97365;World Tour Soccer 2005<br>
+SCUS97396;World Tour Soccer 2005 [Demo]<br>
+SCUS97463;World Tour Soccer 2006<br>
+SCUS97473;World Tour Soccer 2006 [Demo]<br>
+SCES51924;World War Zero - Ironstorm<br>
+SLES51924;World War Zero - Ironstorm<br>
+SCES52342;Worms - Forts Under Seige<br>
+SLES52342;Worms - Forts Under Seige<br>
+SCES51843;Worms 3D<br>
+SLES51843;Worms 3D<br>
+SLUS20894;Worms 3D<br>
+SCES53096;Worms 4 - Mayhem<br>
+SLES53096;Worms 4 - Mayhem<br>
+SCES50589;Worms Blast<br>
+SLES50589;Worms Blast<br>
+SCES52734;Worms Forts - Under Siege<br>
+SLES52734;Worms Forts - Under Siege<br>
+SLUS21093;Worms Forts - Under Siege!<br>
+SCES52101;Wrath Unleashed<br>
+SLES52101;Wrath Unleashed<br>
+SLUS20840;Wrath Unleashed<br>
+SLPS25099;WRC - World Rally Championship<br>
+SLUS20419;WRC - World Rally Championship<br>
+SCES53247;WRC - World Rally Championship - Rally Evolved<br>
+SLES53247;WRC - World Rally Championship - Rally Evolved<br>
+SLPM66334;WRC - World Rally Championship 4 [Spike the Best]<br>
+SLPM74406;WRC - World Rally Chanpionship [PlayStation 2 The Best]<br>
+SCED52141;WRC 3 - The Official Game of the FIA World Rally Championship<br>
+SLPM66103;WRC 3 [Spike the Best]<br>
+SCED52945;WRC 4 - Ford Fiesta Sports Edition<br>
+SCED52869;WRC 4 - The Official Game of the FIA World Rally Championship<br>
+SCED52880;WRC 4 - The Official Game of the FIA World Rally Championship<br>
+TCES52389;WRC 4 - The Official Game of the FIA World Rally Championship<br>
+TCES53247;WRC 5 WT<br>
+SCED51305;WRC II Extreme - Special Demo<br>
+SCED51632;WRC II Extreme - Special Demo<br>
+SCES51202;Wreckless - The Yakuza Missions<br>
+SLES51202;Wreckless - The Yakuza Missions<br>
+SLUS20431;Wreckless - The Yakuza Missions<br>
+SLPM66239;Wrestle Angels - Survivor<br>
+SLPM66927;Wrestle Angels - Survivor [Good Price]<br>
+SLPM55058;Wrestle Angels - Survivor 2<br>
+SLPM55056;Wrestle Angels - Survivor 2 [First Print Limited Edition]<br>
+SLPM66401;Wrestle Kingdom<br>
+SLPM66714;Wrestle Kingdom 2 - Pro Wrestling Sekai Taisen<br>
+SLPM62046;WTA Tennis Tour USA<br>
+SCES50283;WTA Tour Tennis<br>
+SLES50283;WTA Tour Tennis<br>
+SLUS20357;WTA Tour Tennis<br>
+SLES54792;WWC - World Wrestling Championship<br>
+SLES55648;WWE All Stars<br>
+SCES51600;WWE Crush Hour<br>
+SLES51600;WWE Crush Hour<br>
+SLUS20385;WWE Crush Hour<br>
+SLUS20483;WWE Smackdown - Shut Your Mouth<br>
+SLES54793;WWE SmackDown vs Raw 2008<br>
+SLKA25451;WWE SmackDown vs Raw 2008<br>
+SLPM66863;WWE SmackDown vs RAW 2008<br>
+SLES55251;WWE SmackDown vs Raw 2009<br>
+SLES55545;WWE Smackdown vs Raw 2010<br>
+SLES55635;WWE SmackDown vs Raw 2011<br>
+SCES52036;WWE SmackDown! - Here Comes the Pain!<br>
+SLES52036;WWE SmackDown! - Here Comes the Pain!<br>
+SCES51283;WWE Smackdown! 4 - Shut Your Mouth<br>
+SLES51283;WWE Smackdown! 4 - Shut Your Mouth<br>
+SLPS25309;WWE SmackDown! 4 - Shut your mouth [Yuke’s The Best]<br>
+SLUS20787;WWE SmackDown! Here Comes the Pain<br>
+SLPS25326;WWE Smackdown! Here Comes the Pain - Exciting Pro Wrestling 5 [Limited Edition]<br>
+SCES52781;WWE SmackDown! vs RAW<br>
+SLES52781;WWE SmackDown! vs RAW<br>
+SLUS21060;WWE SmackDown! vs RAW<br>
+TLES52781;WWE SmackDown! vs Raw<br>
+SLUS29116;WWE SmackDown! vs RAW [Public Beta Vol.1.0]<br>
+SCES53676;WWE SmackDown! vs RAW 2006<br>
+SCES53677;WWE SmackDown! vs RAW 2006<br>
+SLES53676;WWE SmackDown! vs RAW 2006<br>
+SLES53677;WWE SmackDown! vs RAW 2006<br>
+SLUS21286;WWE SmackDown! vs RAW 2006<br>
+SCES54488;WWE SmackDown! vs RAW 2007<br>
+SCES54489;WWE SmackDown! vs RAW 2007<br>
+SLES54488;WWE SmackDown! vs RAW 2007<br>
+SLES54489;WWE SmackDown! vs RAW 2007<br>
+SLPM66627;WWE SmackDown! vs RAW 2007<br>
+SLUS21427;WWE SmackDown! vs RAW 2007<br>
+SLUS21645;WWE SmackDown! vs Raw 2008<br>
+SLUS21810;WWE SmackDown! vs Raw 2009<br>
+SCES50477;WWF Smackdown! - Just Bring It<br>
+SLES50477;WWF Smackdown! - Just Bring It<br>
+SLED50478;WWF Smackdown! - Just Bring It [Demo]<br>
+SLUS29011;WWF SmackDown! - Just Bring It [Demo]<br>
+SLUS20316;WWF SmackDown! - Just Bring It!<br>
+SCES54205;WWI - Aces of the Sky<br>
+SLES54205;WWI - Aces of the Sky<br>
+SCES53434;WWI - Red Baron<br>
+SLES53434;WWI - Red Baron<br>
+SCES54256;WWII - Battle Over the Pacific<br>
+SLES54256;WWII - Battle Over the Pacific<br>
+SCES53651;WWII - Soldier<br>
+SLES53651;WWII - Soldier<br>
+SCES52954;WWII - Tank Battles<br>
+SLES52954;WWII - Tank Battles<br>
+SLUS20715;WWII Paratroopers<br>
+SLUS20094;X Squad<br>
+SCES52341;XFiles - Resist or Serve<br>
+SLES52341;XFiles - Resist or Serve<br>
+SLUS20179;XFiles - Resist or Serve<br>
+SLUS20279;XMen - Next Dimension<br>
+SCES50898;XMen - The Next Dimension<br>
+SCES50899;XMen - The Next Dimension<br>
+SCES50900;XMen - The Next Dimension<br>
+SLES50898;XMen - The Next Dimension<br>
+SLES50899;XMen - The Next Dimension<br>
+SLES50900;XMen - The Next Dimension<br>
+SCES54066;XMen - The Official Game<br>
+SLES54066;XMen - The Official Game<br>
+SLUS21107;XMen - The Official Game<br>
+SLUS20337;XMen - Wolverines Revenge<br>
+SCES51286;XMen 2 - Wolverine’s Revenge<br>
+SCES51287;XMen 2 - Wolverine’s Revenge<br>
+SLES51286;XMen 2 - Wolverine’s Revenge<br>
+SLES51287;XMen 2 - Wolverine’s Revenge<br>
+SCES52624;XMen Legends<br>
+SCES52625;XMen Legends<br>
+SLES52624;XMen Legends<br>
+SLES52625;XMen Legends<br>
+SLUS20656;XMen Legends<br>
+SLES53374;XMen Legends II - Rise of Apocalypse<br>
+SLUS21138;XMen Legends II - Rise of Apocalypse<br>
+SLES55494;XMen Origins - Wolverine<br>
+SLUS21880;XMen Origins - Wolverine<br>
+SCES50031;XSquad<br>
+SLES50031;XSquad<br>
+SCES53141;XTreme Quads<br>
+SLES53141;XTreme Quads<br>
+PCPX96310;Xtreme Racing SSX<br>
+SCES54541;Xena - Warrior Princess<br>
+SCES54542;Xena - Warrior Princess<br>
+SLES54541;Xena - Warrior Princess<br>
+SLES54542;Xena - Warrior Princess<br>
+SLUS20469;Xenosaga - Episode I - Der Wille zur Macht<br>
+SLUS20892;Xenosaga - Episode II - Jenseits von Gut und Bose [Disc 1]<br>
+SLUS21133;Xenosaga - Episode II - Jenseits von Gut und Bose [Disc 2]<br>
+SLUS21389;Xenosaga - Episode III - Also Sprach Zarathustra [Disc 1]<br>
+SLUS21417;Xenosaga - Episode III - Also Sprach Zarathustra [Disc 2]<br>
+SLPS29002;Xenosaga Episode 1 - Der Wille zur Macht<br>
+SLPS73901;Xenosaga Episode 1 - Der Wille zur Macht [PlayStation 2 The Best]<br>
+SLPS29001;Xenosaga Episode 1 - Der Wille zur Macht [Premium Box]<br>
+SLPS29005;Xenosaga Episode 1 - Der Wille zur Macht [Reloaded]<br>
+SCPS55901;Xenosaga Episode I - Der Wille zur Macht<br>
+SCAJ30001;Xenosaga Episode I [PlayStation 2 The Best]<br>
+SCAJ20086;Xenosaga Episode II - Jenseits von Gut und Bose [Disc 1]<br>
+SLPS25368;Xenosaga Episode II - Jenseits von Gut und Bose [Disc 1]<br>
+SCAJ20087;Xenosaga Episode II - Jenseits von Gut und Bose [Disc 2]<br>
+SLPS25369;Xenosaga Episode II - Jenseits von Gut und Bose [Disc 2]<br>
+SLPS73224;Xenosaga Episode II - Jenseits von Gut und Bose [PlayStation 2 The Best] [Disc 1]<br>
+SLPS73225;Xenosaga Episode II - Jenseits von Gut und Bose [PlayStation 2 The Best] [Disc 2]<br>
+SLPS25366;Xenosaga Episode II - Jenseits von Gut und Bose [Premium Box] [Disc 1]<br>
+SLPS25367;Xenosaga Episode II - Jenseits von Gut und Bose [Premium Box] [Disc 2]<br>
+SLES82034;Xenosaga Episode II [Disc 1]<br>
+SLES82035;Xenosaga Episode II [Disc 2]<br>
+SLPM61147;Xenosaga Episode III - Also Sprach Zarathustra [Demo]<br>
+SCAJ20179;Xenosaga Episode III - Also Sprach Zarathustra [Disc 1]<br>
+SLPS25640;Xenosaga Episode III - Also Sprach Zarathustra [Disc 1]<br>
+SCAJ20180;Xenosaga Episode III - Also Sprach Zarathustra [Disc 2]<br>
+SLPS25641;Xenosaga Episode III - Also Sprach Zarathustra [Disc 2]<br>
+SCAJ20081;Xenosaga Freaks<br>
+SLPS25353;Xenosaga Freaks<br>
+SCES82034;Xenosaga II - Jenseits von Gut und Bose<br>
+SCES50210;XG3 - ExtremeG Racing<br>
+SLES50210;XG3 - ExtremeG Racing<br>
+SLPM62092;XG3 Extreme G Racing<br>
+SCES51636;XGRA - Extreme G Racing Association<br>
+SLES51636;XGRA - Extreme G Racing Association<br>
+PAPX90229;XI [sai]<br>
+SCAJ20007;Xi [sai] Go<br>
+SCPS15029;Xi [sai] Jumbo<br>
+SCKA20001;XI5<br>
+SCES54486;Xiaolin Showdown<br>
+SLES54486;Xiaolin Showdown<br>
+SLUS21405;Xiaolin Showdown<br>
+SCCS40004;XIGO - Zuihou de Touzi<br>
+SCES51704;XII Stag<br>
+SLES51704;XII Stag<br>
+SLPM62318;XII Stag<br>
+PAPX90235;XIII<br>
+SCES51244;XIII<br>
+SCES51294;XIII<br>
+SLES51244;XIII<br>
+SLES51294;XIII<br>
+SLPS25375;XIII<br>
+SLUS20677;XIII<br>
+SLUS29070;XIII [Demo]<br>
+SLPS25472;XIII [Thirteen] [Best Collection]<br>
+SCES50998;Xtreme Express - World Grand Prix<br>
+SLES50998;Xtreme Express - World Grand Prix<br>
+SLES52871;Xtreme Speed<br>
+SLPS25803;xxxHolic - Shigatsu Tsuitachi no Izayoi Sowa<br>
+SLPS25875;xxxHolic - Watanuki no Izayoi Souwa [Best Collection]<br>
+SLES54784;Xyanide - Resurrection<br>
+SLPM65926;Y’s IV - Mask of the Sun - A New Theory<br>
+SLPS20287;Yakiniku Bugyou Bonfire!<br>
+SLUS21348;Yakuza<br>
+SLUS29195;Yakuza [Demo]<br>
+SLES55242;Yakuza 2<br>
+SLPS25816;Yamasa Digi World - Collaboration SP PachiSlot Ridge Racer<br>
+SLPS20354;Yamasa Digi World 3 [Best of Best]<br>
+SLPS20356;Yamasa Digi World 4 [Best of Best]<br>
+SLPS20258;Yamasa Digi World 4D<br>
+SLPS20475;Yamasa Digi World SP - Giant Pulsar<br>
+SLPS20459;Yamasa Digi World SP - Isao Lady<br>
+SLPS20355;Yamasa Digi World SP - Neo Magic Pulsar XX [Best of Best]<br>
+SLPS20357;Yamasa Digi World SP - Umi Ichiban R [Best of Best]<br>
+SLPS20226;Yamasa Digital Slot World SP DX<br>
+SLPM66296;Yamiyo ni Sasayaku - Tantei Sagara Kyouichirou<br>
+SLPM66295;Yamiyo ni Sasayaku - Tantei Sagara Kyouichirou [Limited Edition]<br>
+SLUS20278;Yanya Caballista - City Skater<br>
+SLPM62051;Yanya Caballista - featuring Gawoo<br>
+PAPX90210;Yappa RPG desho.<br>
+SLPM66598;Yatohime Zankikou<br>
+SCES54171;Yazuka<br>
+SLES54171;Yazuka<br>
+SLUS21769;Yazuka 2<br>
+SCES53399;Yazuka Fury<br>
+SLES53399;Yazuka Fury<br>
+SCES53436;YetiSports Arctic Adventures<br>
+SLES53436;YetiSports Arctic Adventures<br>
+SCPS11018;Yoake no Mariko<br>
+SCPS11010;Yoake no Mariko [with Microphone]<br>
+SCPS11021;Yoake no Mariko 2nd Act<br>
+SCPS11022;Yoake no Mariko 2nd Act<br>
+SLPM66584;Yoake Yori Ruriiro na - Brighter than Dawning Blue<br>
+SCES53548;Yokushin - Giga Wing Generations<br>
+SLES53548;Yokushin - Giga Wing Generations<br>
+SLPM62602;Yokushin - Giga Wing Generations<br>
+TCPS10146;Yokushin - Giga Wing Generations [Taito Best]<br>
+SLPM62713;Yokushin - Giga Wing Generations [Taito The Best]<br>
+SLPM62489;Yoshinoya<br>
+SLPM62608;Yoshinoya [Superlite 2000 Series]<br>
+SCAJ20115;Yoshitsune Eiyuuden<br>
+SLPS25553;Yoshitsune Eiyuuden Shura<br>
+SCAJ20155;Yoshitsune Eiyuuden Syura<br>
+SCAJ20160;Yoshitsuneki<br>
+SLPS25523;Yoshitsuneki<br>
+SLPS25522;Yoshitsuneki [Goukakenran Box]<br>
+SLPM66543;Youjinbou - Unmei no Freud<br>
+SLPM66827;Youki Hime Den<br>
+SLPM66826;Youki Hime Den [Limited Edition]<br>
+SLPM62442;Youkoso HitsujiMura<br>
+SLUS21149;Yourself Fitness<br>
+SLUS21249;Yourself Fitness - Lifestyle<br>
+SLPM66326;Ys - Napishtim no Hako<br>
+SCES53079;Ys - The Ark of Napishtim<br>
+SLES53079;Ys - The Ark of Napishtim<br>
+SLPM65830;Ys - The Ark of Napishtim<br>
+SLPM65836;Ys - The Ark of Napishtim<br>
+SLUS20980;Ys - The Ark of Napishtim<br>
+SLPM65829;Ys - The Ark of Napishtim [Limited Edition]<br>
+SLKA25249;Ys - The Ark of Napishtim [with Guide Book]<br>
+SLPS25206;Ys III - Eternal Story<br>
+SLPS25205;Ys III - Eternal Story [Limited Edition]<br>
+TCPS10094;Ys III - Wanderer from Ys<br>
+TCPS10109;Ys III - Wanderer from Ys [Limited Edition]<br>
+SLPM62532;Ys III - Wanderers from Ys [Limited Edition]<br>
+TCPS10106;Ys IV - Mask of the Sun - A New Theory<br>
+SLPM66360;Ys V - Lost Kefin - Kingdom of Sand<br>
+TCPS10154;Ys V - Lost Kefin - Kingdom of Sand<br>
+SCES53062;Yu Yu Hakuhso - Dark Tournament<br>
+SLES53062;Yu Yu Hakuhso - Dark Tournament<br>
+SLUS20805;Yu Yu Hakusho - Dark Tournament<br>
+SLPS25499;Yu Yu Hakusho Forever<br>
+SLPS73239;Yu Yu Hakusho Forever [PlayStation 2 The Best]<br>
+SLPM66915;YuGiOh Dual Monsters GX - Tag Force Evolution<br>
+SCES52576;YuGiOh! - Capsule Monster Colisee<br>
+SLES52576;YuGiOh! - Capsule Monster Colisee<br>
+SCES51579;YuGiOh! - The Duelists of the Roses<br>
+SCES52480;YuGiOh! - The Duelists of the Roses<br>
+SLES51579;YuGiOh! - The Duelists of the Roses<br>
+SLES52480;YuGiOh! - The Duelists of the Roses<br>
+SLPM65222;YuGiOh! 2 [Konami The Best]<br>
+SLPM65613;YuGiOh! Capsule Monster Coliseum<br>
+SLUS20940;YuGiOh! Capsule Monster Coliseum<br>
+SLPM65050;YuGiOh! Shin Duel Monsters 2<br>
+SLPM65647;YuGiOh! Shin Duel Monsters II - Keishou Sareshi Kioku<br>
+SLUS21683;YuGiOh! The Beginning of Destiny<br>
+SLUS20515;YuGiOh! The Duelists of the Roses<br>
+SLPS25482;Yuki Katari [Renewal Version]<br>
+SLPM66707;Yukinko Daisenpuu - Saiyuki to Koyuki no Hie Hie Daisoudou<br>
+SLPM66619;Yumemishi<br>
+SLPM66618;Yumemishi [First Print Limited Edition]<br>
+SLPS25235;Yumeria<br>
+SLPM66845;Yuukyuu no Sakura<br>
+SLPM66844;Yuukyuu no Sakura [Limited Edition]<br>
+SLPM62245;Yuusei Kara no Buttai - Episode 2<br>
+SLPM62419;Yuusei kara no Buttai X - Episode II<br>
+SLUS21254;Zach Bell! Mamodo Battles<br>
+SLUS20528;Zapper - One Wicked Cricket<br>
+SCES50974;Zapper - One Wicked Cricket!<br>
+SLES50974;Zapper - One Wicked Cricket!<br>
+SLUS21363;Zatch Bell! Mamodo Fury<br>
+SCES53696;Zathura<br>
+SLES53696;Zathura<br>
+SLUS21336;Zathura<br>
+SCPS19204;Zegaia - Duel Saga [PlayStation 2 The Best]<br>
+SLPS25048;Zeonic Front - Mobile Suit Gundam 0079<br>
+SLPS25488;Zeonic Front - Mobile Suit Gundam 0079 [Gundam the Best]<br>
+SCPS55002;Zero<br>
+SLPS25303;Zero - Crimson Butterfly<br>
+SLPS73405;Zero [PlayStation 2 The Best]<br>
+SLPS25709;Zero no Tsukaima<br>
+SLPS20502;Zero no Tsukaima - Fantasy Force<br>
+SLPS20507;Zero no Tsukaima - Fantasy Force 2nd Impact<br>
+SLPS25831;Zero no Tsukaima - Muma ga Tsumugu Yokaze no Gensoukyoku<br>
+SLPS25830;Zero no Tsukaima - Muma ga Tsumugu Yokaze no Gensoukyoku [Limited Edition]<br>
+SLPS25825;Zero no Tsukaima [Best Collection]<br>
+SLPS25708;Zero no Tsukaima [Limited Edition]<br>
+SLPS25312;Zero Pilot - The Miracle in Lonely Air<br>
+SLPM66459;Zero Pilot - Zero<br>
+SLPM65542;Zero Shikikan Josentoki<br>
+SLPM65811;Zero Shikikan Josentoki [Taito Best]<br>
+TCPS10147;Zero Shikikan Josentoki Ni<br>
+TCPS10148;Zero Shikikan Josentoki Ni [Limited Edition]<br>
+TCPS10180;Zero Shikikan Josentoki Ni [Taito The Best]<br>
+TCPS10084;Zero Shinkikan Josentoki<br>
+SCPS55015;Zettai Zetsumei Toshi<br>
+SLPS25113;Zettai Zetsumei Toshi<br>
+SCAJ20171;Zettai Zetsumei Toshi 2 - Itetsuita Kioku Tachi<br>
+SLPS25851;Zettai Zetsumei Toshi 2 - Itetsuita Kioku Tachi [Irem Collection]<br>
+SLPS25606;Zettai Zetsumei Toshi 2 - Itetsuita Kioutachi<br>
+SLPS73204;Zettai Zetsumi Toshi [PlayStation 2 The Best]<br>
+SLPM65892;Zill O’ll Infinite<br>
+SLPM66525;Zill O’ll Infinite [Koei The Best]<br>
+SLPS25480;ZIPANG<br>
+SLPM65749;Zoids Infinity<br>
+SLPM66723;Zoids Infinity Fuzors [Tomy Best Collection]<br>
+SLPM65748;Zoids Struggle<br>
+SLPM66725;Zoids Struggle [Tomy Best Collection]<br>
+SLPM66007;Zoids Tactics<br>
+SLPM66724;Zoids Tactics [Tomy Best Collection]<br>
+SCES53592;Zombie Attack<br>
+SLES53592;Zombie Attack<br>
+SCES54461;Zombie Hunters<br>
+SLES54461;Zombie Hunters<br>
+SLES54569;Zombie Hunters 2<br>
+SCES54462;Zombie Virus<br>
+SLES54462;Zombie Virus<br>
+SCES53398;Zombie Zone<br>
+SLES53398;Zombie Zone<br>
+SLPM65019;Zone of Enders<br>
+SLPM65018;Zone of Enders [Limited Edition]<br>
+SCES50111;Zone of the Enders<br>
+SLES50111;Zone of the Enders<br>
+SLUS20148;Zone of the Enders<br>
+SCES51113;Zone of the Enders - The 2nd Runner<br>
+SLES51113;Zone of the Enders - The 2nd Runner<br>
+SLUS20545;Zone of the Enders - The 2nd Runner<br>
+ULKS25470;Zone of the Enders - The 2nd Runner [BigHits Series]<br>
+SLPM65237;Zone of the Enders [PlayStation 2 The Best]<br>
+SCES52533;Zoo Puzzle<br>
+SLES52533;Zoo Puzzle<br>
+SCES54174;Zoocube<br>
+SLES54174;Zoocube<br>
+SLPM62466;Zooo [Superlite 2000 Series]<br>
+SLPM65663;Zwei!!<br>
+SLPM66102;Zwei!! [Taito the Best]<br>
+PBPX95235;zzz_unknown_01<br>
+PBPX95518;zzz_unknown_02<br>
+PTPX97038;zzz_unknown_03<br>
+SCAJ25040;zzz_unknown_04<br>
+SCES53361;zzz_unknown_05<br>
+SCES54147;zzz_unknown_06<br>
+SCKA20088;zzz_unknown_07<br>
+SCPM62115;zzz_unknown_08<br>
+SCPM62116;zzz_unknown_09<br>
+SCPS20039;zzz_unknown_10<br>
+SLAJ25054;zzz_unknown_11<br>
+SLAJ35002;zzz_unknown_12<br>
+SLES51213;zzz_unknown_13<br>
+SLES52615;zzz_unknown_14<br>
+SLKA25260;zzz_unknown_15<br>
+SLKA25314;zzz_unknown_16<br>
+SLKA25402;zzz_unknown_17<br>
+SLPM62024;zzz_unknown_18<br>
+SLPM62089;zzz_unknown_19<br>
+SLPM65147;zzz_unknown_20<br>
+SLPM65188;zzz_unknown_21<br>
+SLPM65351;zzz_unknown_22<br>
+SLPM65814;zzz_unknown_23<br>
+SLPM66048;zzz_unknown_24<br>
+SLPM68010;zzz_unknown_25<br>
+SLPS20014;zzz_unknown_26<br>
+SLPS20049;zzz_unknown_27</p>
