@@ -1,12 +1,4 @@
 Welcome to the PS4-Rich-Presence-for-Discord wiki!  
-
-## Nav:
-- [requirements](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#requirements)
-- [installation](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#installation)
-- [external dependencies](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#external-dependencies)
-- [external config file](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#external-config-file)
-- [custom game images](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#using-your-own-images)
-
 ## Additional Information
 
 ### Requirements
