@@ -5,8 +5,8 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 - PS4 running GoldHEN (Mira compatibility unknown)
 - PS4 and PC on the same network/internet connection
 - Discord open on the PC running this script
-- Windows 7 (untested) or later
 - Python 3.8 or later if using the .py file
+- Windows 8 (untested) or later if using the .exe file
 
 ### Installation
 A compiled executable (.exe) is available, however it will likely be detected as a virus due to how pyinstaller compiles python scripts.  
