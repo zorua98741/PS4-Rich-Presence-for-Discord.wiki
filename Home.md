@@ -11,12 +11,12 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 
 ### Installation
 A compiled executable (.exe) is available, however it will likely be detected as a virus due to how pyinstaller compiles python scripts.  
-Alternatively, the PS4RPD.py file can be used with python 3.8 or higher. However, you will be required to install some [external dependencies](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#external-dependencies) as listed below.
+~~Alternatively, the PS4RPD.py file can be used with python 3.8 or higher. However, you will be required to install some [external dependencies](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#external-dependencies) as listed below.~~
 
 ### External dependencies
 - [pypresence](https://github.com/qwertyquerty/pypresence)
 - [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/)
--  [requests](https://docs.python-requests.org/en/latest/)
+-  [requests](https://docs.python-requests.org/en/latest/)~~
 
 ### External config file
 PS4RPD uses a .txt document to persistently store 5 variables;
