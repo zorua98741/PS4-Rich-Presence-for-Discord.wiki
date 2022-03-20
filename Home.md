@@ -3,6 +3,7 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 
 ### Requirements
 - PS4 running GoldHEN (Mira compatibility unknown)
+- PS4 FTP server enabled
 - PS4 and PC on the same network/internet connection
 - Discord open on the PC running this script
 - Python 3.8 or later if using the .py file
