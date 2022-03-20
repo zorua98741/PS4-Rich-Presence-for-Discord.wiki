@@ -16,15 +16,17 @@ A compiled executable (.exe) is available, however it will likely be detected as
 ### External dependencies
 - [pypresence](https://github.com/qwertyquerty/pypresence)
 - [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/)
--  [requests](https://docs.python-requests.org/en/latest/)~~
+-  [requests](https://docs.python-requests.org/en/latest/)
 
 ### External config file
 PS4RPD uses a .txt document to persistently store 5 variables;
-- IP: the PS4's IPv4 address
-- ID: a Discord developer application ID
-- Refresh time(seconds): how often the program will get new presence data
-- Reset time elapsed on game change: whether to reset time elapsed or to to keep a running total on game change
-- Individual PS1&PS2 covers: whether to use 1 cover for all PS1 and PS2 games, or to use user-uploaded images
+- **IP:** the PS4's IPv4 address
+- **ID:** a Discord developer application ID
+- **Refresh time(seconds):** how often the program will get new presence data
+- **Reset time elapsed on game change:** whether to reset time elapsed or to to keep a running total on game change
+- **Individual PS1&PS2 covers:** whether to use 1 cover for all PS1 and PS2 games, or to use user-uploaded images
 
-### Custom game images
-Current implementation only allows for custom images in PS1 and PS2 games. To be advised.
+### Custom game images (PS2 and PS1 only)
+To display a custom image, you must create a new Discord developer application, and upload the image to https://discord.com/developers/applications.  
+Once created, select it and go to "Rich Presence > Art Assets", on this screen you can upload the image, note that the name of the image must be the same as the games ID using lowercase letters (e.g. "Spyro the Dragon" has a game id of "SCUS94228", thus the image name is "scus94228"), also note the recommended and minimum sizes.  
+remember to copy the "Application ID" and paste it into the config file, replacing the current value of the "**ID**" variable so that the script sends the presence data to your new Discord developer application.  
