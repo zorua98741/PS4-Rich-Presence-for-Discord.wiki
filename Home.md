@@ -26,7 +26,7 @@ PS4RPD uses a .txt document to persistently store 6 variables;
 - **Reset time elapsed on game change:** whether to reset time elapsed or to to keep a running total on game change
 - **Individual PS1&PS2 covers:** whether to use 1 cover for all PS1 and PS2 games, or to use user-uploaded images
 - **Custom PS4 covers:** whether to use orbispatches covers for PS4 games, or to use user-uploaded images
-
+Boolean variables can have values of [True, true] or [False, false]
 ### Custom game images (expanded tutorial coming soon)
 To display a custom image, you must create a new Discord developer application, and upload the image to https://discord.com/developers/applications.  
 Once created, select it and go to "Rich Presence > Art Assets", on this screen you can upload the image, note that the name of the image must be the same as the games ID using lowercase letters (e.g. "Spyro the Dragon" has a game id of "SCUS94228", thus the image name is "scus94228"), also note the recommended and minimum sizes.  
