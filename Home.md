@@ -33,5 +33,6 @@ Boolean variables can have values of [True, true] or [False, false]
 To display a custom image, you must create a new Discord developer application, and upload the image to https://discord.com/developers/applications.  
 Once created, select it and go to "Rich Presence > Art Assets", on this screen you can upload the image, note that the name of the image must be the same as the games ID using lowercase letters (e.g. "Spyro the Dragon" has a game id of "SCUS94228", thus the image name is "scus94228"), also note the recommended and minimum sizes.  
 remember to copy the "Application ID" and paste it into the config file, replacing the current value of the "**ID**" variable so that the script sends the presence data to your new Discord developer application.  
+! You only need to make **1** Discord developer application for all your game covers ! 
   
 Alternatively you can DM me the game ID and I'll be happy to add the image to my Discord developer application.
