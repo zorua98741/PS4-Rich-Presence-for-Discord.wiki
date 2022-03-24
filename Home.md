@@ -26,6 +26,7 @@ PS4RPD uses a .txt document to persistently store 6 variables;
 - **Reset time elapsed on game change:** whether to reset time elapsed or to to keep a running total on game change
 - **Individual PS1&PS2 covers:** whether to use 1 cover for all PS1 and PS2 games, or to use user-uploaded images
 - **Custom PS4 covers:** whether to use orbispatches covers for PS4 games, or to use user-uploaded images  
+
 Boolean variables can have values of [True, true] or [False, false]
 
 ### Custom game images (expanded tutorial coming soon)
