@@ -2,3 +2,4 @@
 - implement secondary external file to hold all previously resolved gameNames so orbispatches and github do not need to be reached every time the program is closed and reopened.
 - clean up unnecessary and bad code
 - release PS4RPD.py
+- write up how the script gets its game names and images, as well as perhaps create diagram on how script works as a whole
