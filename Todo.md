@@ -1,5 +1,6 @@
 - ~~implement way for user to change discord developer applications so Discord can display "playing [gameName]" instead of "playing PS4".~~ **DONE**
 - implement secondary external file to hold all previously resolved gameNames so orbispatches and github do not need to be reached every time the program is closed and reopened.
+   * write guide on how to do this
 - clean up unnecessary and bad code.
 - release PS4RPD.py
     * once released, will have to remove ~~strikethrough~~ text, as well as write better instructions for how to use it (how to get external dependencies, etc).
