@@ -23,10 +23,7 @@ PS4RPD uses a .txt document to persistently store 7 variables;
 - **IP:** the PS4's IPv4 address
 - **ID:** a Discord developer application ID
 - **Refresh time(seconds):** how often the program will get new presence data
-- **Reset time elapsed on game change:** whether to reset time elapsed or to to keep a running total on game change
-- **Individual PS1&PS2 covers:** whether to use 1 cover for all PS1 and PS2 games, or to use user-uploaded images
-- **Custom PS4 covers:** whether to use orbispatches covers for PS4 games, or to use user-uploaded images  
-- **Custom Homebrew covers:** whether to use 1 cover for all Homebrew apps, or to use user-uploaded images  
+- **Reset time elapsed on game change:** whether to reset time elapsed or to to keep a running total on game change  
 
 Boolean variables can have values of [True, true] or [False, false]
 
