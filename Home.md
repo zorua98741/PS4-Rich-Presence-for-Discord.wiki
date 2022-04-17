@@ -17,6 +17,7 @@ Alternatively, the PS4RPD.py file can be used with python 3.8 or higher. However
 - [pypresence](https://github.com/qwertyquerty/pypresence)
 - [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/)
 -  [requests](https://docs.python-requests.org/en/latest/)
+- [urllib3](https://urllib3.readthedocs.io/en/latest/index.html)
 
 ### External config file
 PS4RPD uses a .txt document to persistently store 7 variables;
