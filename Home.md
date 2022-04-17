@@ -29,5 +29,5 @@ Boolean variables can have values of [True, true] or [False, false]
 
 ### Changing image
 To change the image for a game, open it for the first with the script open.  
-In the external config file "PS4RPDconfig.txt, find the new entry for the game, and change the "image: " value to whatever png, gif, or jpg you want to use for that game.  
+In the external config file "PS4RPDconfig.txt", find the new entry for the game, and change the "image: " value to whatever png, gif, or jpg you want to use for that game.  
 You can change the name for a game with the same method, but the titleID must stay the same for it to be used.
