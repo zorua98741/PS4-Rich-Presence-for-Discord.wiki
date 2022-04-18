@@ -32,3 +32,9 @@ Boolean variables can have values of [True, true] or [False, false]
 To change the image for a game, open it for the first with the script open.  
 In the external config file "PS4RPDconfig.txt", find the new entry for the game, and change the "image: " value to whatever png, gif, or jpg you want to use for that game.  
 You can change the name for a game with the same method, but the titleID must stay the same for it to be used.
+
+### Changing "now playing" message
+If you want your presence to display "playing [game name]" instead of "playing PS4", then you must create a [discord developer application](https://discord.com/developers/applications) and copy the "Application ID".  
+Paste this value into the PS4RPDconfig.txt file in the "Developer Application-to-title IDs" section.  
+on a new line directly underneath the Application ID, write the game's titleID.  
+Example: ![adding discord dev app example](https://i.imgur.com/hPm5jy1.png)
