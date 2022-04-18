@@ -20,7 +20,7 @@ Alternatively, the PS4RPD.py file can be used with python 3.8 or higher. However
 - [urllib3](https://urllib3.readthedocs.io/en/latest/index.html)
 
 ### External config file
-PS4RPD uses a .txt document to persistently store 7 variables;
+PS4RPD uses a .txt document to persistently store 4 variables;
 - **IP:** the PS4's IPv4 address
 - **ID:** a Discord developer application ID
 - **Refresh time(seconds):** how often the program will get new presence data
