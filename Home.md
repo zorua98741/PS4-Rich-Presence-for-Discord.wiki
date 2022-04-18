@@ -35,7 +35,7 @@ In the external config file "PS4RPDconfig.txt", find the new entry for the game,
 You can change the name for a game with the same method, but the titleID must stay the same for it to be used.
 
 ### Changing "now playing" message
-If you want your presence to display "playing [game name]" instead of "playing PS4", then you must create a [discord developer application](https://discord.com/developers/applications) and copy the "Application ID".  
+If you want your presence to display "playing [game name]" instead of "playing PS4", then you must create a [discord developer application](https://discord.com/developers/applications), name it what you want your presence to be called, and copy the "Application ID".  
 Paste this value into the PS4RPDconfig.txt file in the "Developer Application-to-title IDs" section.  
 on a new line directly underneath the Application ID, write the game's titleID.  
 Example: ![adding discord dev app example](https://i.imgur.com/hPm5jy1.png)
