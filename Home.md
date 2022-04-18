@@ -26,7 +26,8 @@ PS4RPD uses a .txt document to persistently store 4 variables;
 - **Refresh time(seconds):** how often the program will get new presence data
 - **Reset time elapsed on game change:** whether to reset time elapsed or to to keep a running total on game change  
 
-Boolean variables can have values of [True, true] or [False, false]
+Boolean variables can have values of [True, true] or [False, false]  
+This external config file will also save any game you open so that the tmdb api does not need to be called every time you open the same game.
 
 ### Changing image
 To change the image for a game, open it for the first with the script open.  
