@@ -40,3 +40,4 @@ Paste this value into the PS4RPDconfig.txt file in the "Developer Application-to
 on a new line directly underneath the Application ID, write the game's titleID.  
 Example:  
 ![adding discord dev app example](https://i.imgur.com/hPm5jy1.png)
+[![PS4RPD tutorial](https://img.youtube.com/vi/Fjpq6hljjn0/0.jpg)](https://www.youtube.com/watch?v=Fjpq6hljjn0)
