@@ -51,4 +51,5 @@ If you would like to compile a .exe from the .py file for ease of use, you can f
     * where:
         * ```PS4RPDlogo.ico``` is the name of the supplied icon file
         * ```PS4RPD.py``` is the name of the python file  
+
 The resulting file should have the same MD5 as which is posted on the [release thread](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/releases).
