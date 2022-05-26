@@ -41,3 +41,14 @@ on a new line directly underneath the Application ID, write the game's titleID.
 Example:  
 ![adding discord dev app example](https://i.imgur.com/hPm5jy1.png)
 [![PS4RPD tutorial](https://img.youtube.com/vi/Fjpq6hljjn0/0.jpg)](https://www.youtube.com/watch?v=Fjpq6hljjn0)
+
+### Compiling the exe
+If you would like to compile a .exe from the .py file for ease of use, you can follow the following steps (currently tested on Windows 10 only):
+1. Open a command prompt window
+2. change directory to where you placed the PS4RPD.py file
+    * e.g. ```cd C:\03 Programs\PyCharm\Projects\PS4Discordv2```
+3. use the following pyinstaller command: ```pyinstaller --onefile --icon="PS4RPDlogo.ico" PS4RPD.py```
+    * where:
+        * ```PS4RPD.ico``` is the name of the supplied icon file
+        * ```PS4RPD.py``` is the name of the python file  
+The resulting file should have the same MD5 as which is posted on the release thread.
