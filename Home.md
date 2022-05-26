@@ -49,6 +49,6 @@ If you would like to compile a .exe from the .py file for ease of use, you can f
     * e.g. ```cd C:\03 Programs\PyCharm\Projects\PS4Discordv2```
 3. use the following pyinstaller command: ```pyinstaller --onefile --icon="PS4RPDlogo.ico" PS4RPD.py```
     * where:
-        * ```PS4RPD.ico``` is the name of the supplied icon file
+        * ```PS4RPDlogo.ico``` is the name of the supplied icon file
         * ```PS4RPD.py``` is the name of the python file  
 The resulting file should have the same MD5 as which is posted on the release thread.
