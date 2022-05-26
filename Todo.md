@@ -6,3 +6,5 @@
 - ~~release PS4RPD.py~~ **DONE**
     * once released, will have to remove ~~strikethrough~~ text, as well as write better instructions for how to use it (how to get external dependencies, etc).
 - write up how the script gets its game names and images, as well as perhaps create diagram on how script works as a whole.
+- go back through code and remove confusing import statements ('import x from y' when 'x' is not descriptive)
+- go back through code and reword external file functions so the list variables are not recreated every time a new game is opened
