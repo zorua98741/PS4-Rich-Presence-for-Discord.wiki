@@ -34,6 +34,8 @@ To change the image for a game, open it for the first with the script open.
 In the external config file "PS4RPDconfig.txt", find the new entry for the game, and change the "image: " value to whatever png, gif, or jpg you want to use for that game.  
 You can change the name for a game with the same method, but the titleID must stay the same for it to be used.
 
+**Note:** all images must be publicly (e.g. no login required) hosted on an image sharing platform, images stored locally on a users machine cannot be 'sent' to the Presence (as far as i am aware)
+
 ### Changing "now playing" message
 If you want your presence to display "playing [game name]" instead of "playing PS4", then you must create a [discord developer application](https://discord.com/developers/applications), name it what you want your presence to be called, and copy the "Application ID".  
 Paste this value into the PS4RPDconfig.txt file in the "Developer Application-to-title IDs" section.  
