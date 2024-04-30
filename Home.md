@@ -11,38 +11,45 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 
 ### Installation
 A compiled executable (.exe) is available, however it will likely be detected as a virus due to how pyinstaller compiles python scripts.  
-Alternatively, the PS4RPD.py file can be used with python 3.8 or higher. However, you will be required to install some [external dependencies](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/#external-dependencies) as listed below.
-
-### External dependencies
-- [pypresence](https://github.com/qwertyquerty/pypresence)
-- [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/)
--  [requests](https://docs.python-requests.org/en/latest/)
-- [urllib3](https://urllib3.readthedocs.io/en/latest/index.html)
+Alternatively, the PS4RPD.py file can be used with python 3.8(?) or higher. However, you will be required to install some external dependencies
 
 ### External config file
-PS4RPD uses a .txt document to persistently store 4 variables;
-- **IP:** the PS4's IPv4 address
-- **ID:** a Discord developer application ID
-- **Refresh time(seconds):** how often the program will get new presence data
-- **Reset time elapsed on game change:** whether to reset time elapsed or to to keep a running total on game change  
+PS4RPD uses a .txt document to persistently store some data.
 
-Boolean variables can have values of [True, true] or [False, false]  
-This external config file will also save any game you open so that the tmdb api does not need to be called every time you open the same game.
+    "var": {
+        "ip": The PS4's IP address
+        "client_id": The Discord developer application to be used
+        "wait_time": How long to wait until new data is to be obtained from the PS4. This should never be less than 20.
+        "retro_covers": Whether to use the Discord dev app for images (true), or one shared image (false)
+        "hibernate": Whether to show the IP prompt when the script fails to contact the PS
+        "hibernate_time": How long to wait until contact with the PS4 is attempted again
+        "presence_on_home": Whether the script will connect to Discord when the user is on the home screen of the PS4
+        "use_devapps": Whether to use section below to change what is displayed as the users game ("Playstation 4" by default)
+    },
+    "devapps": [
+        {
+            "devid": The Discord developer application ID
+            "titleid": The titleID/game ID to associate with the dev app
+        }
+    ],
+    "mapped": [
+       {
+          "titleid": The titleID/game ID to associate with a name and image
+          "name": The name of the game
+          "image": The image to be shown in the users presence
+       }
+]
+
 
 ### Changing image
 To change the image for a game, open it for the first with the script open.  
-In the external config file "PS4RPDconfig.txt", find the new entry for the game, and change the "image: " value to whatever png, gif, or jpg you want to use for that game.  
+In the external config file, find the new entry for the game, and change the "image: " value to whatever png, gif, or jpg you want to use for that game.  
 You can change the name for a game with the same method, but the titleID must stay the same for it to be used.
-
-**Note:** all images must be publicly (e.g. no login required) hosted on an image sharing platform, images stored locally on a users machine cannot be 'sent' to the Presence (as far as i am aware)
 
 ### Changing "now playing" message
 If you want your presence to display "playing [game name]" instead of "playing PS4", then you must create a [discord developer application](https://discord.com/developers/applications), name it what you want your presence to be called, and copy the "Application ID".  
-Paste this value into the PS4RPDconfig.txt file in the "Developer Application-to-title IDs" section.  
-on a new line directly underneath the Application ID, write the game's titleID.  
-Example:  
-![adding discord dev app example](https://i.imgur.com/hPm5jy1.png)
-[![PS4RPD tutorial](https://img.youtube.com/vi/Fjpq6hljjn0/0.jpg)](https://www.youtube.com/watch?v=Fjpq6hljjn0)
+Paste this value into the PS4RPDconfig.txt file in the "devapps" section, next to "devid".  
+Underneath the "devid", set the "titleid" to be whatever is shown in the script for that specific game.
 
 ### Compiling the exe
 If you would like to compile a .exe from the .py file for ease of use, you can follow the following steps (currently tested on Windows 10 only):
@@ -53,5 +60,3 @@ If you would like to compile a .exe from the .py file for ease of use, you can f
     * where:
         * ```PS4RPDlogo.ico``` is the name of the supplied icon file
         * ```PS4RPD.py``` is the name of the python file  
-
-The resulting file should have the same MD5 as which is posted on the [release thread](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/releases).
