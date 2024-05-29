@@ -3,7 +3,7 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 
 ### Requirements
 - PS4 running GoldHEN (Mira compatibility unknown)
-- PS4 FTP server enabled
+- GoldHEN FTP server enabled
 - PS4 and PC on the same network/internet connection
 - Discord open on the PC running this script
 - Python 3.8 or later if using the .py file
@@ -13,6 +13,10 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 A compiled executable (.exe) is available, however it will likely be detected as a virus due to how pyinstaller compiles python scripts.  
 Alternatively, the PS4RPD.py file can be used with python 3.8(?) or higher. However, you will be required to install some external dependencies
 
+### Basic Python troubleshooting
+- `python3 --version` to get the version of python being used
+- `pip3 install pypresence --upgrade` to get the latest version of pypresence. May need to be ran as administrator.
+- `pip3 install networkscan` to get the networkscan dependency.
 ### External config file
 PS4RPD uses a .txt document to persistently store some data.
 
