@@ -8,7 +8,7 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 - Discord open on the PC running this script
 - Python 3.8 or later if using the .py file
 - Windows 8 (untested) or later if using the .exe file
-- [FOR PPPWN VIA PC ONLY] Administrator privileges to allow the script through your [firewall](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/Home/allowing-the-script-through-windows-firewall)
+- [FOR PPPWN VIA PC ONLY] Administrator privileges to allow the script through your [firewall](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki#allowing-the-script-through-windows-firewall)
 
 ### Installation
 A compiled executable (.exe) is available, however it will likely be detected as a virus due to how pyinstaller compiles python scripts.  
