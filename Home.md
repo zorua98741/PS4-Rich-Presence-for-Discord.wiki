@@ -8,6 +8,7 @@ Welcome to the PS4-Rich-Presence-for-Discord wiki!
 - Discord open on the PC running this script
 - Python 3.8 or later if using the .py file
 - Windows 8 (untested) or later if using the .exe file
+- [FOR PPPWN VIA PC ONLY] Administrator privileges to allow the script through your [firewall](https://github.com/zorua98741/PS4-Rich-Presence-for-Discord/wiki/Home/allowing-the-script-through-windows-firewall)
 
 ### Installation
 A compiled executable (.exe) is available, however it will likely be detected as a virus due to how pyinstaller compiles python scripts.  
@@ -54,6 +55,14 @@ You can change the name for a game with the same method, but the titleID must st
 If you want your presence to display "playing [game name]" instead of "playing PS4", then you must create a [discord developer application](https://discord.com/developers/applications), name it what you want your presence to be called, and copy the "Application ID".  
 Paste this value into the PS4RPDconfig.txt file in the "devapps" section, next to "devid".  
 Underneath the "devid", set the "titleid" to be whatever is shown in the script for that specific game.
+
+### Allowing the script through Windows firewall
+If the script does not appear to connect to the PS4, you may have to modify your firewall settings as below. credit to Rares for discovering this requirement:
+1. search and select "Allow an app through Windows Firewall".
+2. select "Change settings" if required, then "Allow another app..."
+3. browse to the path/location where PS4RPD.py/exe is and select it.
+4. ensure the script is selected in the "Add an app" window, and click the "Add" button.
+5. allow both private and public connections for the script.
 
 ### Compiling the exe
 If you would like to compile a .exe from the .py file for ease of use, you can follow the following steps (currently tested on Windows 10 only):
